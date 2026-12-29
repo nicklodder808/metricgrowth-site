@@ -371,7 +371,7 @@
 .gf .gf-s-star img { display: block; width: 100%; height: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 26% 80%, transparent), linear-gradient(transparent, #000 12% 74%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 26% 80%, transparent), linear-gradient(transparent, #000 12% 74%, transparent); mask-composite: intersect; }
 .gf .gf-s-row { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 1.9vw, 28px); margin-top: clamp(8px, 1vw, 16px); }
 .gf .gf-s-row img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 10; object-fit: cover; border-radius: 14px; }
-.gf .gf-s-row h3 { margin: 22px 0 12px; color: #fff; font: 400 clamp(24px, 1.9vw, 28px)/1.15 var(--serif); letter-spacing: -.025em; }
+.gf .gf-s-row h3 { margin: 22px 0 12px; text-wrap: balance; color: #fff; font: 400 clamp(24px, 1.9vw, 28px)/1.15 var(--serif); letter-spacing: -.025em; }
 .gf .gf-s-row li { padding: 5px 0; color: #aebde6; font-size: 15.5px; line-height: 1.45; text-wrap: pretty; }
 
 /* ---------- buy ---------- */
@@ -500,6 +500,7 @@
 }
 @media (max-width: 359px) { .gf .gf-brand-name { font-size: 17px; } .gf .gf-header .gf-btn-sm { padding: 0 12px; } .gf .gf-card-name .gf-mark { display: none; } }
 
+@media (min-width: 961px) { .gf .gf-s-row h3 { min-height: 2.3em; } }
 @media (max-width: 960px) { .gf .gf-s-row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 44px; } }
 @media (max-width: 760px) {
   .gf .gf-s-top { grid-template-columns: minmax(0, 1fr); } .gf .gf-s-star { margin: -22px calc(var(--gutter) * -1) -30px; }
