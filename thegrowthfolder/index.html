@@ -39,6 +39,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   <symbol id="gf-down" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="gf-cross" viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
   <symbol id="gf-play" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></symbol>
+  <symbol id="gf-shield" viewBox="0 0 16 16"><path d="M8 1.6l5.2 1.9v4c0 3.2-2.1 5.6-5.2 6.9-3.1-1.3-5.2-3.7-5.2-6.9v-4zM5.6 8l1.7 1.7 3.2-3.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="gf-bolt" viewBox="0 0 16 16"><path d="M9 1.6L3.2 9.2h4.2L7 14.4l5.8-7.6H8.6z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
   <symbol id="gf-mark" viewBox="0 0 34 28"><path d="M1.5 7a4.3 4.3 0 0 1 4.3-4.3h6.6c1.1 0 2.2.4 3 1.2l1.7 1.6c.8.8 1.9 1.2 3 1.2h8.1A4.3 4.3 0 0 1 32.5 11v10.7a4.3 4.3 0 0 1-4.3 4.3H5.8a4.3 4.3 0 0 1-4.3-4.3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 12.2v8.8l7.4-4.4z" stroke-width="2" stroke-linejoin="round" style="fill:var(--gf-last,#2451c7);stroke:var(--gf-last,#2451c7)"/></symbol>
 </svg>
 
@@ -71,6 +73,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
         </div>
       </div>
       <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-buy data-gf-below>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <div class="gf-deal" data-gf-offer hidden><p class="gf-deal-top">€20 off ends 31 December</p><div class="gf-clock" role="timer" aria-label="Time left"><span><b data-gf-d>0</b>days</span><span><b data-gf-h>0</b>hours</span><span><b data-gf-m>0</b>min</span><span><b data-gf-s>0</b>sec</span></div><p>At midnight, Dutch time. It’s already taken off on the payment page.</p></div>
+      <ul class="gf-calms"><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-shield"/></svg>7-day money-back guarantee</li><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-bolt"/></svg>Instant access</li></ul>
     </div>
   </div>
 </section>
@@ -110,7 +114,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     </ul>
     <div class="gf-again" data-gf-in>
       <a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
-      <p>Pay once</p>
+      <p class="gf-left" data-gf-offer hidden>€20 off ends in <b data-gf-short></b></p>
+      <ul class="gf-calms"><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-shield"/></svg>7-day money-back guarantee</li><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-bolt"/></svg>Instant access</li></ul>
     </div>
   </div>
 </section>
@@ -206,20 +211,15 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   </div>
 </section>
 
-<section class="gf-sec gf-found">
+<!-- Five real videos, all made with the folder. They do not play. The one about Venus is also an example inside it -->
+<section class="gf-sec gf-any" id="gf-any">
   <div class="gf-container">
-    <div class="gf-chart" data-gf-chart data-gf-in>
-      <div class="gf-chart-text">
-        <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>53</span></span> <span class="gf-w"><span style="--i:1">reels</span></span> <span class="gf-w"><span style="--i:2">from</span></span> <span class="gf-w"><span style="--i:3">10</span></span> <span class="gf-w"><span style="--i:4">animation</span></span> <span class="gf-w"><span style="--i:5">accounts,</span></span> <em><span class="gf-w"><span style="--i:6">studied</span></span> <span class="gf-w"><span style="--i:7">one</span></span> <span class="gf-w"><span style="--i:8">by</span></span> <span class="gf-w"><span style="--i:9">one.</span></span></em></h2>
-        <p class="gf-intro" data-gf-in style="--d:160ms">The biggest had 59 million views.</p>
-      </div>
-      <p class="gf-sr">Views per reel, from the smallest to the biggest: 1,822 to 59.3 million. 18 of the 53 had more than a million views.</p>
-      <div class="gf-bars" aria-hidden="true"><i data-v="1822" style="--v:0;--b:0"></i><i data-v="2183" style="--v:0;--b:1"></i><i data-v="4067" style="--v:.0001;--b:2"></i><i data-v="4209" style="--v:.0001;--b:3"></i><i data-v="5034" style="--v:.0001;--b:4"></i><i data-v="10500" style="--v:.0002;--b:5"></i><i data-v="13100" style="--v:.0002;--b:6"></i><i data-v="19900" style="--v:.0003;--b:7"></i><i data-v="30100" style="--v:.0005;--b:8"></i><i data-v="37300" style="--v:.0006;--b:9"></i><i data-v="43100" style="--v:.0007;--b:10"></i><i data-v="48500" style="--v:.0008;--b:11"></i><i data-v="55500" style="--v:.0009;--b:12"></i><i data-v="57400" style="--v:.001;--b:13"></i><i data-v="67900" style="--v:.0011;--b:14"></i><i data-v="68700" style="--v:.0012;--b:15"></i><i data-v="118000" style="--v:.002;--b:16"></i><i data-v="171000" style="--v:.0029;--b:17"></i><i data-v="184000" style="--v:.0031;--b:18"></i><i data-v="192000" style="--v:.0032;--b:19"></i><i data-v="261000" style="--v:.0044;--b:20"></i><i data-v="275000" style="--v:.0046;--b:21"></i><i data-v="311000" style="--v:.0052;--b:22"></i><i data-v="315000" style="--v:.0053;--b:23"></i><i data-v="319000" style="--v:.0054;--b:24"></i><i data-v="415000" style="--v:.007;--b:25"></i><i data-v="522000" style="--v:.0088;--b:26"></i><i data-v="552000" style="--v:.0093;--b:27"></i><i data-v="575000" style="--v:.0097;--b:28"></i><i data-v="624000" style="--v:.0105;--b:29"></i><i data-v="635000" style="--v:.0107;--b:30"></i><i data-v="640000" style="--v:.0108;--b:31"></i><i data-v="716000" style="--v:.0121;--b:32"></i><i data-v="745000" style="--v:.0126;--b:33"></i><i data-v="863000" style="--v:.0146;--b:34"></i><i data-v="1200000" style="--v:.0202;--b:35"></i><i data-v="1300000" style="--v:.0219;--b:36"></i><i data-v="1400000" style="--v:.0236;--b:37"></i><i data-v="1600000" style="--v:.027;--b:38"></i><i data-v="1900000" style="--v:.032;--b:39"></i><i data-v="2200000" style="--v:.0371;--b:40"></i><i data-v="3800000" style="--v:.0641;--b:41"></i><i data-v="4100000" style="--v:.0691;--b:42"></i><i data-v="4500000" style="--v:.0759;--b:43"></i><i data-v="4600000" style="--v:.0776;--b:44"></i><i data-v="5500000" style="--v:.0927;--b:45"></i><i data-v="6400000" style="--v:.1079;--b:46"></i><i data-v="6600000" style="--v:.1113;--b:47"></i><i data-v="7500000" style="--v:.1265;--b:48"></i><i data-v="8400000" style="--v:.1417;--b:49"></i><i data-v="15900000" style="--v:.2681;--b:50"></i><i data-v="42700000" style="--v:.7201;--b:51"></i><i data-v="59300000" style="--v:1;--b:52"></i><b class="gf-top">59 million</b><span class="gf-tip" hidden></span></div>
-      <p class="gf-axis" aria-hidden="true"><span>One line for every reel. The taller, the more views.</span></p>
-    </div>
-    <div class="gf-again" data-gf-in>
-      <a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
-      <p>Pay once</p>
+    <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>Any</span></span> <span class="gf-w"><span style="--i:1">niche.</span></span> <em><span class="gf-w"><span style="--i:2">Any</span></span> <span class="gf-w"><span style="--i:3">style.</span></span></em></h2>
+    <p class="gf-intro" data-gf-in style="--d:120ms">Bakeries, online shops, science, space. Every one of these reels was made with this folder.</p>
+    <ul class="gf-fan" data-gf-in><li style="--x:-2"><b>Bakeries</b><img src="assets/pictures/niche-bakeries.jpg" width="480" height="854" loading="lazy" decoding="async" alt="A crowd of tiny paper bacteria with flags, from the video about sourdough bread"></li><li style="--x:-1"><b>Online shops</b><img src="assets/pictures/niche-shops.jpg" width="480" height="854" loading="lazy" decoding="async" alt="Nine shoppers, six of them with hearts in their eyes, from the video about free shipping"></li><li style="--x:0"><b>Science</b><img src="assets/pictures/niche-science.jpg" width="480" height="854" loading="lazy" decoding="async" alt="A golden Nobel Prize medal with two hearts, from the video about dreams"></li><li style="--x:1"><b>Space</b><img src="assets/pictures/niche-space.jpg" width="480" height="854" loading="lazy" decoding="async" alt="The sun and a small smiling planet with a finish flag, from the video about a year on Venus"></li><li style="--x:2"><b>Your product</b><img src="assets/pictures/niche-products.jpg" width="480" height="854" loading="lazy" decoding="async" alt="A blue microphone in a white studio, from the video about The Reel Folder"></li></ul>
+    <div class="gf-again gf-keep" data-gf-in>
+      <a class="gf-btn gf-btn-two" href="#gf-buy" data-gf-buy><span>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></span><small>7-day money-back guarantee</small></a>
+      <p class="gf-left" data-gf-offer hidden>€20 off ends in <b data-gf-short></b></p>
     </div>
   </div>
 </section>
@@ -264,9 +264,9 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
           <li>The creative system</li>
           <li>13 Instagram skills</li>
         </ul>
-        <div class="gf-deal" data-gf-offer hidden><p><strong>€20 off for New Year</strong>It’s already taken off when you get to the payment page.</p><div class="gf-clock" role="timer" aria-label="Time left"><span><b data-gf-d>0</b>days</span><span><b data-gf-h>0</b>hours</span><span><b data-gf-m>0</b>min</span><span><b data-gf-s>0</b>sec</span></div><p class="gf-until">Ends on Thursday 31 December at midnight, Dutch time.</p></div>
-        <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
-        <p class="gf-back">7-day money-back guarantee</p>
+        <div class="gf-deal" data-gf-offer hidden><p class="gf-deal-top">€20 off ends 31 December</p><div class="gf-clock" role="timer" aria-label="Time left"><span><b data-gf-d>0</b>days</span><span><b data-gf-h>0</b>hours</span><span><b data-gf-m>0</b>min</span><span><b data-gf-s>0</b>sec</span></div><p>At midnight, Dutch time. It’s already taken off on the payment page.</p></div>
+        <a class="gf-btn gf-btn-wide gf-btn-two" href="#gf-buy" data-gf-buy><span>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></span><small>Instant download, pay once</small></a>
+        <ul class="gf-calms"><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-shield"/></svg>7-day money-back guarantee</li><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-bolt"/></svg>Instant access</li></ul>
         <p class="gf-note" data-gf-open hidden></p>
         <p class="gf-needs"><strong>What you need:</strong> <span data-gf-needs>the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.</span></p>
       </div>
@@ -323,7 +323,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     </ul>
     <div class="gf-again" data-gf-in>
       <a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
-      <p>Pay once and use it whenever you want</p>
+      <p class="gf-left" data-gf-offer hidden>€20 off ends in <b data-gf-short></b></p>
+      <ul class="gf-calms"><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-shield"/></svg>7-day money-back guarantee</li><li><svg class="gf-ico" aria-hidden="true"><use href="#gf-bolt"/></svg>Instant access</li></ul>
     </div>
   </div>
 </section>
@@ -553,6 +554,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   if (!link) { open.hidden = false; open.innerHTML = '<span class="gf-todo">The payment link isn’t filled in yet.</span>'; }
   /* the discount: every button goes to the page with the discount until the moment it ends, and a clock counts down to it */
   var until = Date.parse(set.offerUntil || ''), deal = (set.offerLink || '').trim(), clock;
+  function put(k, t) { all('[data-gf-' + k + ']').forEach(function (e) { e.textContent = t; }); }
   function two(n) { return (n < 10 ? '0' : '') + n; }
   function offer() {
     var left = Math.floor((until - Date.now()) / 1000), on = !!(link && deal && left > 0), d = Math.floor(left / 86400), h = Math.floor(left / 3600) % 24, m = Math.floor(left / 60) % 60, s = left % 60;
@@ -563,8 +565,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     if (!on) { clearInterval(clock); clock = clock || 1; return; }
     clock = clock || setInterval(offer, 1000);
     var time = two(h) + ':' + two(m) + ':' + two(s);
-    one('[data-gf-left]').textContent = (d ? d + (d === 1 ? ' day ' : ' days ') : '') + time; one('[data-gf-short]').textContent = (d ? d + 'd ' : '') + time;
-    one('[data-gf-d]').textContent = d; one('[data-gf-h]').textContent = two(h); one('[data-gf-m]').textContent = two(m); one('[data-gf-s]').textContent = two(s);
+    put('left', (d ? d + (d === 1 ? ' day ' : ' days ') : '') + time); put('short', (d ? d + 'd ' : '') + time);
+    put('d', two(d)); put('h', two(h)); put('m', two(m)); put('s', two(s));
   }
   offer();
   all('[data-gf-buy]').forEach(function (a) { if (link) return; a.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); });
@@ -589,7 +591,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     if (!('IntersectionObserver' in window)) { fn(); return; }
     var io = new IntersectionObserver(function (e) { if (e[e.length - 1].isIntersecting) { io.disconnect(); fn(); } }, { threshold: part, rootMargin: '0px 0px -7% 0px' }); io.observe(el);
   }
-  all('[data-gf-in]').forEach(function (e) { seen(e, e.matches('.gf-chart, .gf-pack') ? .3 : e.matches('.gf-whole') ? .45 : e.matches('.gf-answer') ? .8 : .1, function () { e.classList.add('gf-seen'); if (e.matches('.gf-pack')) setTimeout(function () { e.classList.add('gf-open'); }, 1700); }); });
+  all('[data-gf-in]').forEach(function (e) { seen(e, e.matches('.gf-fan, .gf-pack') ? .3 : e.matches('.gf-whole') ? .45 : e.matches('.gf-answer') ? .8 : .1, function () { e.classList.add('gf-seen'); if (e.matches('.gf-pack')) setTimeout(function () { e.classList.add('gf-open'); }, 1700); }); });
 
   /* ================= the videos =================
      First the picture. Then the video without sound, if things may move and it's in view. After a press: from the start, with sound.
@@ -795,19 +797,6 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     return P;
   }
 
-  /* ================= point at a line and see how many views that reel had ================= */
-  function chart() {
-    var box = one('.gf-bars'), bars = all('i', box), tip = one('.gf-tip', box), hot = -1;
-    function name(v) { return v >= 1e6 ? String(+(v / 1e6).toFixed(1)) + ' million views' : v.toLocaleString('en-US') + ' views'; }
-    function show(n) {
-      if (n === hot) return; if (hot >= 0) bars[hot].classList.remove('gf-hot'); hot = n; tip.hidden = n < 0; if (n < 0) return;
-      var b = bars[n]; b.classList.add('gf-hot'); tip.textContent = name(+b.getAttribute('data-v')); var x = b.offsetLeft + b.offsetWidth / 2 - tip.offsetWidth / 2; tip.style.transform = 'translate(' + Math.round(clamp(x, 0, box.clientWidth - tip.offsetWidth)) + 'px,' + -Math.round(Math.min(b.offsetHeight + 10, box.clientHeight - tip.offsetHeight - 30)) + 'px)';
-    }
-    function find(e) { var r = box.getBoundingClientRect(); show(clamp(Math.round((e.clientX - r.left) / r.width * bars.length - .5), 0, bars.length - 1)); }
-    box.addEventListener('pointermove', find); box.addEventListener('pointerdown', find); box.addEventListener('pointerleave', function () { show(-1); });
-    document.addEventListener('pointerdown', function (e) { if (!box.contains(e.target)) show(-1); });
-  }
-
   /* the dots light up round the pointer */
   var hero = one('.gf-hero'), dots = one('.gf-hero-bg');
   hero.addEventListener('pointermove', function (e) { if (e.pointerType !== 'mouse' || calm) return; var r = dots.getBoundingClientRect(); dots.style.setProperty('--mx', e.clientX - r.left + 'px'); dots.style.setProperty('--my', e.clientY - r.top + 'px'); dots.style.setProperty('--glow', 1); });
@@ -825,7 +814,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     if (!document.fonts || !document.fonts.load) { run(); return; }
     Promise.all(['40px "GF Serif"', 'italic 40px "GF Serif"', '500 20px "GF Sans"'].map(function (f) { return document.fonts.load(f); })).then(run, run); setTimeout(run, 2500);
   }
-  top(); examples(); chart(); folder(); root.gfReady = true;
+  top(); examples(); folder(); root.gfReady = true;
   ready(function () { table = desk(); });
 })();
 </script>
