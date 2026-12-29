@@ -343,6 +343,31 @@
 /* what still has to be filled in */
 .gf .gf-todo { padding: 1px 6px 2px; border-radius: 5px; outline: 1px dashed var(--blue-xl); color: var(--ink-3); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 
+/* ---------- the button again, further down ---------- */
+.gf .gf-again { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; margin-top: clamp(38px, 4.4vw, 64px); }
+.gf .gf-again .gf-btn { height: 56px; padding: 0 32px; font-size: 17px; }
+.gf .gf-again p { color: var(--ink-2); font-size: 16px; line-height: 1.5; }
+.gf .gf-again [data-gf-now] { color: var(--ink); font-weight: 500; }
+
+/* ---------- a lower price for a while ---------- */
+.gf .gf-price s { margin-right: 6px; color: var(--ink-3); font-size: .56em; text-decoration-thickness: 1.5px; }
+.gf .gf-offer { margin-top: 14px; padding: 11px 15px; border-radius: 12px; background: var(--blue-tint); color: var(--ink-2); font-size: 15px; line-height: 1.5; }
+.gf .gf-offer strong { color: var(--blue); font-weight: 500; }
+
+/* ---------- questions ---------- */
+.gf .gf-faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 104px); align-items: start; }
+.gf .gf-faq-head .gf-intro { margin-top: 22px; } .gf .gf-faq-head .gf-intro a { overflow-wrap: anywhere; }
+.gf .gf-faq-list { border-top: 1px solid var(--line-2); }
+.gf .gf-faq details { border-bottom: 1px solid var(--line-2); }
+.gf .gf-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 19px 2px; font: 500 clamp(17px, 1.35vw, 19px)/1.4 var(--sans); cursor: pointer; list-style: none; transition: color .25s; }
+.gf .gf-faq summary::-webkit-details-marker { display: none; }
+.gf .gf-faq summary i { position: relative; flex: none; width: 14px; height: 14px; color: var(--blue); }
+.gf .gf-faq summary i::before, .gf .gf-faq summary i::after { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 2px; border-radius: 2px; background: currentColor; transition: transform .35s var(--ease); }
+.gf .gf-faq summary i::after { transform: rotate(90deg); } .gf .gf-faq details[open] summary i::after { transform: none; }
+.gf .gf-faq details p { max-width: 620px; padding: 0 34px 22px 2px; color: var(--ink-2); font-size: 16.5px; line-height: 1.65; }
+@media (hover: hover) { .gf .gf-faq summary:hover { color: var(--blue); } }
+@media (max-width: 960px) { .gf .gf-faq-grid { grid-template-columns: minmax(0, 1fr); } }
+
 /* ---------- footer ---------- */
 .gf .gf-footer { position: relative; overflow: clip; background: #fff; color: var(--ink-2); font-size: 15px; }
 .gf .gf-footer-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px clamp(32px, 6vw, 96px); align-items: start; padding: clamp(48px, 5.4vw, 76px) 0 40px; border-bottom: 1px solid var(--line); }

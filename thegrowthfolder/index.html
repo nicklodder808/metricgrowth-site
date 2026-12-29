@@ -23,6 +23,9 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   data-video      the video at the top, as MP4
   data-video-hls  the same video in small pieces (.m3u8). iPhone and Safari need them on this website
   data-needs      what a buyer needs, in one or two sentences
+  data-offer-price, data-offer-link, data-offer-until
+                  a lower price for a while: the price, its own payment link, and the moment it ends, such as 2027-01-11T23:59:59+01:00.
+                  All three filled in = on. After that moment the page goes back to data-price and data-link by itself.
 -->
 <div class="gf" id="gf"
      data-brand="The Growth Folder"
@@ -31,6 +34,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
      data-link="https://buy.stripe.com/7sY14m3Qk4R4crp7s0gEg03"
      data-video="assets/video/page.mp4"
      data-video-hls="assets/video/page/film.m3u8"
+     data-offer-price="" data-offer-link="" data-offer-until=""
      data-needs="the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.">
 <script>(function (r) { r.classList.add('gf-js'); if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('gf-calm'); setTimeout(function () { if (!r.gfReady) r.classList.remove('gf-js'); }, 3000); })(document.getElementById('gf'))</script>
 
@@ -106,6 +110,10 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
         <div class="gf-about"><h3>Cut paper</h3><p>43 seconds. It also took several rounds.</p></div>
       </li>
     </ul>
+    <div class="gf-again" data-gf-in>
+      <a class="gf-btn" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <p><span data-gf-now>€49</span><span data-gf-ends>, pay once</span></p>
+    </div>
   </div>
 </section>
 
@@ -198,6 +206,10 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
       <div class="gf-bars" aria-hidden="true"><i data-v="1822" style="--v:0;--b:0"></i><i data-v="2183" style="--v:0;--b:1"></i><i data-v="4067" style="--v:.0001;--b:2"></i><i data-v="4209" style="--v:.0001;--b:3"></i><i data-v="5034" style="--v:.0001;--b:4"></i><i data-v="10500" style="--v:.0002;--b:5"></i><i data-v="13100" style="--v:.0002;--b:6"></i><i data-v="19900" style="--v:.0003;--b:7"></i><i data-v="30100" style="--v:.0005;--b:8"></i><i data-v="37300" style="--v:.0006;--b:9"></i><i data-v="43100" style="--v:.0007;--b:10"></i><i data-v="48500" style="--v:.0008;--b:11"></i><i data-v="55500" style="--v:.0009;--b:12"></i><i data-v="57400" style="--v:.001;--b:13"></i><i data-v="67900" style="--v:.0011;--b:14"></i><i data-v="68700" style="--v:.0012;--b:15"></i><i data-v="118000" style="--v:.002;--b:16"></i><i data-v="171000" style="--v:.0029;--b:17"></i><i data-v="184000" style="--v:.0031;--b:18"></i><i data-v="192000" style="--v:.0032;--b:19"></i><i data-v="261000" style="--v:.0044;--b:20"></i><i data-v="275000" style="--v:.0046;--b:21"></i><i data-v="311000" style="--v:.0052;--b:22"></i><i data-v="315000" style="--v:.0053;--b:23"></i><i data-v="319000" style="--v:.0054;--b:24"></i><i data-v="415000" style="--v:.007;--b:25"></i><i data-v="522000" style="--v:.0088;--b:26"></i><i data-v="552000" style="--v:.0093;--b:27"></i><i data-v="575000" style="--v:.0097;--b:28"></i><i data-v="624000" style="--v:.0105;--b:29"></i><i data-v="635000" style="--v:.0107;--b:30"></i><i data-v="640000" style="--v:.0108;--b:31"></i><i data-v="716000" style="--v:.0121;--b:32"></i><i data-v="745000" style="--v:.0126;--b:33"></i><i data-v="863000" style="--v:.0146;--b:34"></i><i data-v="1200000" style="--v:.0202;--b:35"></i><i data-v="1300000" style="--v:.0219;--b:36"></i><i data-v="1400000" style="--v:.0236;--b:37"></i><i data-v="1600000" style="--v:.027;--b:38"></i><i data-v="1900000" style="--v:.032;--b:39"></i><i data-v="2200000" style="--v:.0371;--b:40"></i><i data-v="3800000" style="--v:.0641;--b:41"></i><i data-v="4100000" style="--v:.0691;--b:42"></i><i data-v="4500000" style="--v:.0759;--b:43"></i><i data-v="4600000" style="--v:.0776;--b:44"></i><i data-v="5500000" style="--v:.0927;--b:45"></i><i data-v="6400000" style="--v:.1079;--b:46"></i><i data-v="6600000" style="--v:.1113;--b:47"></i><i data-v="7500000" style="--v:.1265;--b:48"></i><i data-v="8400000" style="--v:.1417;--b:49"></i><i data-v="15900000" style="--v:.2681;--b:50"></i><i data-v="42700000" style="--v:.7201;--b:51"></i><i data-v="59300000" style="--v:1;--b:52"></i><b class="gf-top">59 million</b><span class="gf-tip" hidden></span></div>
       <p class="gf-axis" aria-hidden="true"><span>One line for every reel. The taller, the more views.</span></p>
     </div>
+    <div class="gf-again" data-gf-in>
+      <a class="gf-btn" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <p><span data-gf-now>€49</span><span data-gf-ends>, pay once</span></p>
+    </div>
   </div>
 </section>
 
@@ -234,8 +246,9 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
       <div class="gf-card">
         <div class="gf-card-top">
           <p class="gf-card-name"><svg class="gf-mark" aria-hidden="true"><use href="#gf-mark"/></svg><span data-gf-product>The Reel Folder</span></p>
-          <p class="gf-price" data-gf-price>€49</p>
+          <p class="gf-price"><s data-gf-was hidden></s> <span data-gf-price>€49</span></p>
         </div>
+        <p class="gf-offer" data-gf-offer hidden></p>
         <p class="gf-once">Buy it once and use it whenever you want.</p>
         <ul class="gf-gets">
           <li>Animation tools</li>
@@ -248,6 +261,33 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
         <p class="gf-note" data-gf-open hidden></p>
         <p class="gf-needs"><strong>What you need:</strong> <span data-gf-needs>the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.</span></p>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="gf-sec gf-faq" id="gf-faq">
+  <div class="gf-container gf-faq-grid">
+    <div class="gf-faq-head">
+      <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>Good</span></span> <span class="gf-w"><span style="--i:1">to</span></span> <span class="gf-w"><span style="--i:2">know</span></span> <br><em><span class="gf-w"><span style="--i:3">before</span></span> <span class="gf-w"><span style="--i:4">you</span></span> <span class="gf-w"><span style="--i:5">buy.</span></span></em></h2>
+      <p class="gf-intro" data-gf-in style="--d:140ms">Something else you’d like to ask? Email <a href="mailto:thegrowthfolder@metricgrowth.io">thegrowthfolder@metricgrowth.io</a></p>
+    </div>
+    <div class="gf-faq-list" data-gf-in style="--d:120ms">
+        <details><summary>Do I need to know how to edit or code?<i aria-hidden="true"></i></summary><p>No. You type what your video is about, in normal words, and Claude makes it. The short guide in the folder shows you how to start.</p></details>
+        <details><summary>What do I need?<i aria-hidden="true"></i></summary><p>You need <span data-gf-needs>the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.</span> And about 1 GB of free space.</p></details>
+        <details><summary>Does it work on Windows?<i aria-hidden="true"></i></summary><p>Not yet. We’re working on it.</p></details>
+        <details><summary>Do I have to pay for anything else?<i aria-hidden="true"></i></summary><p>Only for your own Claude plan, and making videos uses part of it. The voices, music and drawings are included. The voices speak English. For another language you need your own ElevenLabs account, a voice service that usually costs extra.</p></details>
+        <details><summary>How long does a video take?<i aria-hidden="true"></i></summary><p>About ten minutes. The first one takes a bit longer, because the folder gets its free programs first.</p></details>
+        <details><summary>Can I start from my own text?<i aria-hidden="true"></i></summary><p>Yes. You can give it a topic, an idea, a link or a text of your own.</p></details>
+        <details><summary>What if I want to change something?<i aria-hidden="true"></i></summary><p>Just ask, like you’d ask a person: “make it shorter”, “use another voice” or “start with the pizza”.</p></details>
+        <details><summary>Can I use the videos for my business or clients?<i aria-hidden="true"></i></summary><p>Yes. The videos are yours, and you can earn money with them. Only the folder itself isn’t for sharing or reselling.</p></details>
+        <details><summary>Will my videos go viral?<i aria-hidden="true"></i></summary><p>Nobody can promise that. The folder uses what we learned from 53 reels, so every video starts with a strong opening. The rest depends on your topic, your account and a bit of luck.</p></details>
+        <details><summary>Can I get my money back?<i aria-hidden="true"></i></summary><p>If the folder doesn’t work as described and we can’t fix it, yes. You get the whole folder right away, so we don’t give refunds if you change your mind. In the EU and the UK you can still cancel within 14 days. <a href="info/#refunds">Read more about refunds</a></p></details>
+    </div>
+  </div>
+  <div class="gf-container">
+    <div class="gf-again" data-gf-in>
+      <a class="gf-btn" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <p><span data-gf-now>€49</span><span data-gf-ends>, pay once and use it whenever you want</span></p>
     </div>
   </div>
 </section>
@@ -466,6 +506,9 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   function all(q, el) { return Array.prototype.slice.call((el || root).querySelectorAll(q)); }
 
   /* ================= the settings, from the top of the page ================= */
+  /* a lower price for a while, until the real end. After that everything goes back to the normal price and link */
+  var regular = { price: set.price, link: set.link }, ends = Date.parse(set.offerUntil || ''), offer = !!(set.offerPrice && set.offerLink && ends > Date.now());
+  if (offer) { set.price = set.offerPrice; set.link = set.offerLink; }
   ['brand', 'product', 'price'].forEach(function (k) { if (set[k]) all('[data-gf-' + k + ']').forEach(function (e) { e.textContent = set[k]; }); });
   ['needs'].forEach(function (k) { all('[data-gf-' + k + ']').forEach(function (e) { if ((set[k] || '').trim()) e.textContent = set[k].trim(); else e.innerHTML = '<span class="gf-todo">' + e.innerHTML + '</span>'; }); });
   var title = document.querySelector('title[data-gf-title]');
@@ -473,6 +516,21 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   var link = (set.link || '').trim(), price = /[1-9]/.test(set.price || ''), open = one('[data-gf-open]');
   if (!link || !price) { open.hidden = false; open.innerHTML = '<span class="gf-todo">' + (price ? 'The payment link isn’t filled in yet.' : link ? 'The price isn’t filled in yet.' : 'The price and the payment link aren’t filled in yet.') + '</span>'; }
   all('[data-gf-buy]').forEach(function (a) { if (link) a.href = link; else a.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); });
+
+  all('[data-gf-now]').forEach(function (e) { e.textContent = set.price; });
+  function left() {
+    var m = Math.floor((ends - Date.now()) / 6e4), d = Math.floor(m / 1440), h = Math.floor(m / 60) % 24, n = function (x, w) { return x + ' ' + w + (x === 1 ? '' : 's'); };
+    if (m < 0) { location.reload(); return; }
+    var time = d ? n(d, 'day') + (h ? ' and ' + n(h, 'hour') : '') : h ? n(h, 'hour') + ' and ' + n(m % 60, 'minute') : n(Math.max(1, m), 'minute');
+    one('[data-gf-left]').textContent = time;
+  }
+  if (offer) {
+    var day = new Date(ends).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Europe/Amsterdam' }), was = one('[data-gf-was]'), box = one('[data-gf-offer]');
+    was.textContent = regular.price; was.hidden = false; box.hidden = false;
+    box.innerHTML = '<strong>Launch price until ' + day + '.</strong> <span>Still <span data-gf-left></span> left, then it’s ' + regular.price + '.</span>';
+    all('[data-gf-ends]').forEach(function (e) { e.textContent = ' until ' + day + ', then ' + regular.price; });
+    left(); setInterval(left, 30000);
+  }
 
   /* a longer name gets smaller letters, and a very long one goes over two lines, so it always fits */
   function fit() {
