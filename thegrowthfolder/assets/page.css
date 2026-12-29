@@ -194,7 +194,7 @@
 .gf .gf-typed > i { position: absolute; right: 12px; bottom: 12px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--blue); color: #fff; }
 .gf .gf-typed .gf-ico { width: 14px; height: 14px; }
 .gf .gf-thread { position: relative; justify-self: center; width: 1px; height: 28px; background: var(--blue-xl); }
-.gf .gf-example .gf-film { border-radius: 16px; }
+.gf .gf-example .gf-film { border-radius: 16px; cursor: auto; }
 .gf .gf-about { padding-top: 16px; }
 .gf .gf-about h3 { font: 400 22px/1.2 var(--serif); letter-spacing: -.02em; }
 .gf .gf-about p { margin-top: 5px; color: var(--ink-2); font-size: 15px; line-height: 1.5; text-wrap: pretty; }
@@ -255,7 +255,7 @@
 .gf .gf-round { position: absolute; right: 8px; top: 8px; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--blue); color: #fff; cursor: pointer; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25); transition: background .3s, scale .25s var(--ease); }
 .gf .gf-round.gf-press { scale: .86; background: var(--blue-d); }
 @media (hover: hover) { .gf .gf-round:hover { background: var(--blue-d); } }
-.gf .gf-reel { grid-area: reel; align-self: start; box-shadow: 0 0 0 1px rgba(138, 171, 255, .4), 0 30px 60px -30px rgba(2, 8, 30, 1); }
+.gf .gf-reel { cursor: auto; grid-area: reel; align-self: start; box-shadow: 0 0 0 1px rgba(138, 171, 255, .4), 0 30px 60px -30px rgba(2, 8, 30, 1); }
 .gf .gf-reel > canvas { opacity: 0; }
 .gf .gf-reel.gf-draw > canvas { opacity: 1; }
 .gf .gf-reel.gf-own { cursor: auto; }

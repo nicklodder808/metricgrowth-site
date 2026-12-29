@@ -77,7 +77,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   </div>
 </section>
 
-<!-- Three real videos. What stands next to each one is true for that one: only the first came from a single line without help -->
+<!-- The covers of three real videos. They do not play. What stands next to each one is true for that one: only the first came from a single line without help -->
 <section class="gf-sec gf-made" id="gf-made">
   <div class="gf-container gf-made-grid">
     <div class="gf-made-text">
@@ -88,27 +88,24 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
       <li class="gf-example" data-gf-example>
         <p class="gf-typed"><span data-gf-typed>Make a video about why free shipping makes people spend more.</span><i aria-hidden="true"><svg class="gf-ico"><use href="#gf-arrow"/></svg></i></p>
         <i class="gf-thread" aria-hidden="true"></i>
-        <div class="gf-film" data-gf-film data-hls="assets/video/free-shipping/film.m3u8" data-quiet="assets/video/free-shipping-quiet.mp4" data-quiet-hls="assets/video/free-shipping-quiet/film.m3u8">
+        <div class="gf-film">
           <img src="assets/pictures/free-shipping.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The cover of the video, drawn like a colourful cartoon: Free shipping cost you $8.">
-          <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/free-shipping.mp4" aria-label="Play the video about free shipping, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
         </div>
         <div class="gf-about"><h3>A colourful cartoon</h3><p>40 seconds. Made from this one line in a new chat, without any help.</p></div>
       </li>
       <li class="gf-example" data-gf-example>
         <p class="gf-typed"><span data-gf-typed>Make a calm, cinematic video about why we forget our dreams.</span><i aria-hidden="true"><svg class="gf-ico"><use href="#gf-arrow"/></svg></i></p>
         <i class="gf-thread" aria-hidden="true"></i>
-        <div class="gf-film" data-gf-film data-hls="assets/video/dreams/film.m3u8" data-quiet="assets/video/dreams-quiet.mp4" data-quiet-hls="assets/video/dreams-quiet/film.m3u8">
+        <div class="gf-film">
           <img src="assets/pictures/dreams.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The cover of the video, lit like a film: The dream he couldn’t read.">
-          <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/dreams.mp4" aria-label="Play the video about dreams, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
         </div>
         <div class="gf-about"><h3>Like a film</h3><p>47 seconds. It started with this line and took several rounds of changes.</p></div>
       </li>
       <li class="gf-example" data-gf-example>
         <p class="gf-typed"><span data-gf-typed>I have a small bakery. Make a video about why sourdough bread keeps longer than supermarket bread.</span><i aria-hidden="true"><svg class="gf-ico"><use href="#gf-arrow"/></svg></i></p>
         <i class="gf-thread" aria-hidden="true"></i>
-        <div class="gf-film" data-gf-film data-hls="assets/video/sourdough/film.m3u8" data-quiet="assets/video/sourdough-quiet.mp4" data-quiet-hls="assets/video/sourdough-quiet/film.m3u8">
+        <div class="gf-film">
           <img src="assets/pictures/sourdough.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The cover of the video, made of cut paper: This bread guards itself.">
-          <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/sourdough.mp4" aria-label="Play the video about sourdough bread, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
         </div>
         <div class="gf-about"><h3>Cut paper</h3><p>43 seconds. It also took several rounds.</p></div>
       </li>
@@ -159,10 +156,9 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
           <button class="gf-round" type="submit" aria-label="Show the opening"><svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></button>
         </div>
       </form>
-      <div class="gf-reel gf-film" data-hls="assets/video/dreams/film.m3u8" data-quiet="assets/video/dreams-quiet.mp4" data-quiet-hls="assets/video/dreams-quiet/film.m3u8">
+      <div class="gf-reel gf-film">
         <img src="assets/pictures/dreams-open.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The opening of the video: two hearts drawn on a misted window at night, with the words He dreamed a Nobel Prize.">
         <canvas aria-hidden="true"></canvas>
-        <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/dreams.mp4" aria-label="Play the video about dreams, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
       </div>
       <!-- the words of the real video, each with the seconds at which they are said -->
       <div class="gf-words">
@@ -278,14 +274,6 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   </div>
   <div class="gf-big" aria-hidden="true"><span data-gf-brand data-gf-big>The Growth Folder</span></div>
 </footer>
-
-<!-- On a wide screen an example opens here, large -->
-<dialog class="gf-stage" data-gf-stage>
-  <div class="gf-stage-in">
-    <div class="gf-film"><div class="gf-over"><span class="gf-play"><span>One moment</span></span></div></div>
-    <button type="button" class="gf-close" aria-label="Close"><svg class="gf-ico" aria-hidden="true"><use href="#gf-cross"/></svg></button>
-  </div>
-</dialog>
 
 <script>
 /* base.js
@@ -517,7 +505,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   /* ================= the videos =================
      First the picture. Then the video without sound, if things may move and it's in view. After a press: from the start, with sound.
      Only what plays gets loaded, and only one video has sound at a time. */
-  var web = /^http/.test(location.protocol), lean = !!(navigator.connection && navigator.connection.saveData), players = [], loudest = null, big = null;
+  var web = /^http/.test(location.protocol), lean = !!(navigator.connection && navigator.connection.saveData), players = [], loudest = null;
   /* this website sends a video in one go. iPhone and Safari then refuse it, and Chrome can't jump to another moment, so the small pieces go first where they can play. The MP4 is there for all other browsers, and for the page opened as a file */
   var pieces = web && !!document.createElement('video').canPlayType('application/vnd.apple.mpegurl');
   function from(mp4, hls) { return [pieces && hls, mp4].filter(Boolean); }
@@ -546,13 +534,12 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     var full = from(btn.getAttribute('href'), slot.dataset.hls), small = o.same ? full : from(slot.dataset.quiet, slot.dataset.quietHls);
     P.quiet = function () {
       if (P.loud || !P.ready) return;
-      if (calm || lean || !P.near || loudest && loudest !== P && loudest.loud && (loudest === big || !loudest.loud.paused)) { if (P.soft) P.soft.stop(); return; }
+      if (calm || lean || !P.near || loudest && loudest !== P && loudest.loud && !loudest.loud.paused) { if (P.soft) P.soft.stop(); return; }
       if (!P.soft) { P.soft = clip(slot, small); P.soft.loop = true; P.soft.lost = function () { P.soft.remove(); P.soft = null; P.ready = false; }; if (o.soft) o.soft(P.soft); }
       P.soft.start();
     };
     P.play = function () {
       var v; if (P.loud) { P.loud.start(); return; }
-      if (o.large && big && innerWidth > 699) { o.large(); big.open(slot, full, o.name); return; }
       /* another video goes back to its picture. If that makes the page shorter, this one stays where it was on the screen */
       var y = slot.getBoundingClientRect().top; if (loudest && loudest !== P) loudest.hush(); loudest = P; y = slot.getBoundingClientRect().top - y; if (y) scrollBy({ top: y, behavior: 'instant' });
       var no = one('.gf-cant', slot); if (no) no.remove();
@@ -579,23 +566,6 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     players.push(P); return P;
   }
 
-  /* ---------- on a wide screen an example opens large, in the middle ---------- */
-  function large() {
-    var box = one('[data-gf-stage]'), slot = one('.gf-film', box), S = { loud: null }; if (!box.showModal) return;
-    S.open = function (from, list, name) {
-      var a = from.getBoundingClientRect(), b, v, on; if (loudest) loudest.hush(); loudest = S;
-      slot.insertBefore(one('img', from).cloneNode(), slot.firstChild); box.setAttribute('aria-label', name); box.showModal(); b = slot.getBoundingClientRect();
-      if (!calm && slot.animate) slot.animate([{ transformOrigin: '0 0', transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + a.width / b.width + ')' }, { transformOrigin: '0 0', transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.2,.75,.2,1)' });
-      v = S.loud = clip(slot, list, name); v.controls = true; v.lost = function () { cant(slot); };
-      v.addEventListener('playing', on = function () { v.removeEventListener('playing', on); slot.classList.add('gf-loud'); v.focus({ preventScroll: true }); }); v.start(); tell();
-    };
-    S.hush = function () { box.close(); };
-    box.addEventListener('close', function () { if (S.loud) S.loud.drop(); S.loud = null; slot.classList.remove('gf-loud'); all('img, .gf-cant', slot).forEach(function (e) { e.remove(); }); if (loudest === S) loudest = null; tell(); });
-    box.addEventListener('click', function (e) { if (!slot.contains(e.target)) box.close(); });
-    box.addEventListener('wheel', function (e) { e.preventDefault(); }, { passive: false });
-    big = S;
-  }
-
   /* ---------- the video at the top ---------- */
   function top() {
     var slot = one('[data-gf-film="page"]'), btn = one('[data-gf-play]', slot), below = one('[data-gf-below]'), mp4 = (set.video || '').trim(), hls = (set.videoHls || '').trim();
@@ -610,19 +580,13 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     if (document.readyState === 'complete') go(); else addEventListener('load', go);
   }
 
-  /* ---------- the three examples: the line gets typed, then its video wakes up ---------- */
+  /* ---------- the three examples: the line gets typed, then its cover wakes up. Covers only, they don't play ---------- */
+  var wakers = [];
   function examples() {
     all('[data-gf-example]').forEach(function (box, i) {
-      var line = one('[data-gf-typed]', box), text = line.textContent, slot = one('.gf-film', box), timer, P;
-      function open(on) { /* on a phone the small picture grows to the full width */
-        var a = slot.getBoundingClientRect(); box.classList.toggle('gf-open', on); var b = slot.getBoundingClientRect(); if (a.width === b.width) return;
-        if (on) fill(slot);
-        if (!calm && slot.animate) slot.animate([{ transformOrigin: '0 0', transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + a.width / b.width + ')' }, { transformOrigin: '0 0', transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.2,.75,.2,1)' });
-      }
-      function awake() { clearInterval(timer); line.textContent = text; box.classList.add('gf-woke'); box.classList.remove('gf-typing', 'gf-press'); P.ready = true; P.quiet(); }
-      function now() { if (!box.classList.contains('gf-woke')) awake(); }
-      P = player(slot, { name: one('h3', box).textContent + ': ' + text, large: now, fills: true, play: function () { now(); open(true); }, hush: function () { open(false); } });
-      P.wake = awake;
+      var line = one('[data-gf-typed]', box), text = line.textContent, timer;
+      function awake() { clearInterval(timer); line.textContent = text; box.classList.add('gf-woke'); box.classList.remove('gf-typing', 'gf-press'); }
+      wakers.push(awake);
       if (calm) { awake(); return; }
       line.innerHTML = '<span></span><i></i>'; one('i', line).textContent = text; /* the words that still have to come keep their place */
       seen(box, .3, function () {
@@ -666,12 +630,12 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   }
 
   /* ================= a topic goes in, and everything a video needs gets made =================
-     It shows the real video "Dreams": its line, its words, its scenes and its sound. Then the video plays, and everything follows it.
+     It shows the real video "Dreams": its line, its words, its scenes and its sound. Then its scenes pass by as still pictures, and everything follows them.
      A topic that a visitor types gets a quick drawing of an opening. */
   function desk() {
     var box = one('[data-gf-desk]'), form = one('form', box), input = one('input', box), auto = one('.gf-auto', box), go = one('.gf-round', box), slot = one('.gf-reel', box), lines = all('[data-gf-line]', box), hook = one('mark', box), roll = one('[data-gf-roll]', box), steps = all('[data-gf-step]'), say = one('[data-gf-say]', box), beds = all('.gf-bed', box);
     var D = GF.DREAMS, LEN = D.len, TOPIC = auto.textContent, HOOK = hook.textContent, HINT = say.textContent, AT = [.1, .6, 1.3, 2, 3.7, 4.5], MADE = 5.4, STILL = 2.6;
-    var s = { is: calm ? 'still' : 'type', k: 0, end: 0, own: '' }, keep = {}, room = [], pics = [], frames = new Image(), soft = null, bare = false, mine = false, tracks, reel, P, was = '';
+    var s = { is: calm ? 'still' : 'type', k: 0, end: 0, own: '' }, keep = {}, room = [], pics = [], frames = new Image(), soft = null, bare = true, mine = false, tracks, reel, P, was = '';
     var rows = lines.map(function (e) { var t = e.getAttribute('data-gf-line').split(' '); return { a: +t[0], b: +t[1], text: e.textContent }; }); D.fill(rows);
     function rolling() { return soft && !soft.over && soft.classList.contains('gf-on') && s.film; }
     function now() { return s.is === 'still' ? STILL : s.is === 'loud' ? (P.loud ? P.loud.currentTime : 0) : s.is === 'play' ? Math.min(LEN, rolling() ? soft.currentTime : s.k) : -1; }
@@ -722,7 +686,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
       say.textContent = own ? 'That’s just a quick drawing. The folder makes the whole video.' : HINT; say.classList.toggle('gf-loudly', loud);
     }
     function redraw() { words(); tracks.draw(); reel.draw(); }
-    P = player(slot, { name: 'Dreams, the whole video', shut: function () { return s.is === 'own'; }, play: function () { turn('loud'); auto.textContent = TOPIC; reel.play(true); }, hush: function () { if (s.is !== 'loud') return; if (calm) { reel.play(false); turn('still'); redraw(); } else { s.is = ''; turn('play'); } } });
+    P = { loud: null, hush: function () {} }; /* the scenes pass by as still pictures: the video itself isn't on the page */
     P.start = function () { if (P.loud) return; if (!calm) { get(); if (!mine) turn('type'); reel.play(true); } else { reel.play(false); if (soft) { soft.drop(); soft = null; } auto.textContent = TOPIC; if (s.is !== 'own') turn('still'); else s.k = 4; redraw(); } };
     if (calm) redraw(); else { auto.textContent = ''; turn('type'); redraw(); seen(box, .25, function () { if (!calm && !P.loud) { get(); reel.play(true); } }); }
 
@@ -761,7 +725,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   /* ================= movement on or off, for the whole page ================= */
   var toggle = one('[data-gf-motion]'), table = null;
   function label() { toggle.textContent = calm ? 'Play the animations' : 'Stop the animations'; }
-  toggle.addEventListener('click', function () { calm = !calm; root.classList.toggle('gf-calm', calm); label(); players.forEach(function (p) { if (calm && p.wake) p.wake(); p.quiet(); }); if (table) table.start(); });
+  toggle.addEventListener('click', function () { calm = !calm; root.classList.toggle('gf-calm', calm); label(); if (calm) wakers.forEach(function (f) { f(); }); players.forEach(function (p) { p.quiet(); }); if (table) table.start(); });
   label();
 
   /* the drawings have letters in them, so they wait for the fonts, but never long */
@@ -770,7 +734,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     if (!document.fonts || !document.fonts.load) { run(); return; }
     Promise.all(['40px "GF Serif"', 'italic 40px "GF Serif"', '500 20px "GF Sans"'].map(function (f) { return document.fonts.load(f); })).then(run, run); setTimeout(run, 2500);
   }
-  large(); top(); examples(); chart(); folder(); root.gfReady = true;
+  top(); examples(); chart(); folder(); root.gfReady = true;
   ready(function () { table = desk(); });
 })();
 </script>
