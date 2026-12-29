@@ -311,6 +311,20 @@
 .gf .gf-half + .gf-half p { margin-left: 53.9%; }
 .gf .gf-whole figcaption { grid-column: 1 / -1; margin-top: 22px; color: var(--ink-3); font-size: 15px; }
 
+/* ---------- how it works ---------- */
+.gf .gf-how { text-align: center; }
+.gf .gf-how .gf-intro { max-width: none; margin-top: 16px; }
+.gf .gf-how ol { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.5vw, 22px); margin-top: clamp(30px, 3.4vw, 50px); text-align: left; }
+.gf .gf-how li { display: flex; flex-direction: column; padding: clamp(24px, 2.2vw, 32px); border-radius: 22px; background: rgba(5, 12, 38, .5); box-shadow: inset 0 0 0 1px rgba(169, 191, 244, .2); }
+.gf .gf-step { color: var(--signal); font: 500 15px/1.3 var(--sans); }
+.gf .gf-how h3 { margin-top: 14px; text-wrap: balance; font: 400 clamp(25px, 2vw, 29px)/1.15 var(--serif); letter-spacing: -.025em; }
+.gf .gf-how h3 + p { margin: 12px 0 24px; color: var(--on-deep); font-size: 16.5px; line-height: 1.55; text-wrap: pretty; }
+.gf .gf-how code { display: block; margin-top: auto; padding: 14px 16px; border-radius: 11px; background: #040a20; box-shadow: inset 0 0 0 1px rgba(169, 191, 244, .13); color: #fff; font: 500 13.5px/1.45 var(--mono); overflow-wrap: break-word; }
+.gf .gf-how .gf-done { color: #8fe0b0; }
+
+/* ---------- the button that stays, on a phone ---------- */
+.gf .gf-stay { display: none; }
+
 /* ---------- 13 skills, with scenes from the 3D video ---------- */
 .gf .gf-s13 { background: #02063a; padding-top: 0; }
 .gf .gf-s13::before { display: none; } .gf .gf-s13::after { top: 30%; opacity: .55; }
@@ -341,7 +355,6 @@
 .gf .gf-card :focus-visible { outline-color: var(--blue); }
 .gf .gf-card-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
 .gf .gf-card-name { display: flex; align-items: center; gap: 12px; font: 400 clamp(25px, 2.2vw, 30px)/1.1 var(--serif); letter-spacing: -.025em; }
-.gf .gf-price { font: 400 clamp(38px, 3.5vw, 50px)/1 var(--serif); letter-spacing: -.035em; }
 .gf .gf-once { margin-top: 12px; color: var(--ink-2); font-size: 16.5px; text-wrap: balance; }
 .gf .gf-gets { margin: 20px 0 24px; border-top: 1px solid var(--line); }
 .gf .gf-gets li { padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.4; }
@@ -355,12 +368,7 @@
 .gf .gf-again { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 20px; margin-top: clamp(38px, 4.4vw, 64px); }
 .gf .gf-again .gf-btn { height: 56px; padding: 0 32px; font-size: 17px; }
 .gf .gf-again p { color: var(--ink-2); font-size: 16px; line-height: 1.5; }
-.gf .gf-again [data-gf-now] { color: var(--ink); font-weight: 500; }
 
-/* ---------- a lower price for a while ---------- */
-.gf .gf-price s { margin-right: 6px; color: var(--ink-3); font-size: .56em; text-decoration-thickness: 1.5px; }
-.gf .gf-offer { margin-top: 14px; padding: 11px 15px; border-radius: 12px; background: var(--blue-tint); color: var(--ink-2); font-size: 15px; line-height: 1.5; }
-.gf .gf-offer strong { color: var(--blue); font-weight: 500; }
 
 /* ---------- questions ---------- */
 .gf .gf-faq-grid { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 6vw, 104px); align-items: start; }
@@ -434,7 +442,6 @@
   .gf .gf-whole figcaption { margin-top: 0; }
   .gf .gf-card-name { gap: 10px; font-size: clamp(18px, 5.4vw, 25px); }
   .gf .gf-card-name .gf-mark { width: 28px; height: 23px; }
-  .gf .gf-price { font-size: clamp(28px, 8.8vw, 40px); }
   .gf .gf-top { font-size: 19px; }
   .gf .gf-footer-top { grid-template-columns: minmax(0, 1fr); }
   .gf .gf-footer-info ul { grid-template-columns: 1fr 1fr; } .gf .gf-footer-info a { padding: 10px 0; }
@@ -465,6 +472,16 @@
 @media (max-width: 760px) {
   .gf .gf-s-top { grid-template-columns: minmax(0, 1fr); } .gf .gf-s-star { margin: -22px calc(var(--gutter) * -1) -30px; }
   .gf .gf-s-row { grid-template-columns: minmax(0, 1fr); row-gap: 46px; } .gf .gf-s-row li { font-size: 16.5px; }
+}
+
+@media (max-width: 960px) { .gf .gf-how ol { grid-template-columns: minmax(0, 1fr); max-width: 620px; margin-inline: auto; } }
+@media (max-width: 760px) {
+  .gf .gf-stay { position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px var(--gutter) calc(11px + env(safe-area-inset-bottom, 0px)); border-radius: 20px 20px 0 0; background: var(--deep); color: #fff; box-shadow: inset 0 1px 0 rgba(169, 191, 244, .25), 0 -14px 34px -14px rgba(3, 10, 36, .55); }
+  .gf .gf-stay p { min-width: 0; line-height: 1.3; } .gf .gf-stay span { display: block; color: var(--on-deep); font-size: 13.5px; white-space: nowrap; } .gf .gf-stay b { font-weight: 500; font-size: 17px; }
+  .gf .gf-stay .gf-btn { flex: none; height: 50px; padding: 0 26px; } .gf .gf-stay :focus-visible { outline-color: #fff; }
+  /* it's always there, so the same button further up isn't needed */
+  .gf .gf-header .gf-btn, .gf .gf-again { display: none; }
+  .gf .gf-footer { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
 }
 
 /* ==========================================================================

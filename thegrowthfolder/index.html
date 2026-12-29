@@ -18,23 +18,17 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   THE SETTINGS, all in one place. Whatever is still empty shows a dashed note on the page, and the note goes away by itself.
   data-brand      the name of the brand
   data-product    the name of this folder
-  data-price      the price, with its currency sign
-  data-link       the payment link
+  data-link       the payment link. Every button goes there. The price is only on the payment page, not here
   data-video      the video at the top, as MP4
   data-video-hls  the same video in small pieces (.m3u8). iPhone and Safari need them on this website
   data-needs      what a buyer needs, in one or two sentences
-  data-offer-price, data-offer-link, data-offer-until
-                  a lower price for a while: the price, its own payment link, and the moment it ends, such as 2027-01-11T23:59:59+01:00.
-                  All three filled in = on. After that moment the page goes back to data-price and data-link by itself.
 -->
 <div class="gf" id="gf"
      data-brand="The Growth Folder"
      data-product="The Reel Folder"
-     data-price="€49"
-     data-link="https://buy.stripe.com/7sY14m3Qk4R4crp7s0gEg03"
+     data-link="https://buy.stripe.com/6oU4gybiMbfs0IH8w4gEg07"
      data-video="assets/video/page-2.mp4"
      data-video-hls="assets/video/page-2/film.m3u8"
-     data-offer-price="" data-offer-link="" data-offer-until=""
      data-needs="the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.">
 <script>(function (r) { r.classList.add('gf-js'); if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('gf-calm'); setTimeout(function () { if (!r.gfReady) r.classList.remove('gf-js'); }, 3000); })(document.getElementById('gf'))</script>
 
@@ -49,7 +43,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
 <header class="gf-header" data-gf-header>
   <div class="gf-container gf-header-in">
     <a class="gf-brand" href="#gf"><svg class="gf-mark" aria-hidden="true"><use href="#gf-mark"/></svg><span class="gf-brand-name" data-gf-brand>The Growth Folder</span></a>
-    <a class="gf-btn gf-btn-sm" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+    <a class="gf-btn gf-btn-sm" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
   </div>
 </header>
 
@@ -72,7 +66,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
           <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/page-2.mp4"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
         </div>
       </div>
-      <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-below>Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-buy data-gf-below>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -111,9 +105,22 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
       </li>
     </ul>
     <div class="gf-again" data-gf-in>
-      <a class="gf-btn" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
-      <p><span data-gf-now>€49</span><span data-gf-ends>, pay once</span></p>
+      <a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <p>Pay once</p>
     </div>
+  </div>
+</section>
+
+<!-- How it works, in three steps -->
+<section class="gf-sec gf-panel gf-dark gf-how" id="gf-how">
+  <div class="gf-container">
+    <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>How</span></span> <span class="gf-w"><span style="--i:1">it</span></span> <em><span class="gf-w"><span style="--i:2">works</span></span></em></h2>
+    <p class="gf-intro" data-gf-in style="--d:120ms">No editing skills. No code. Three steps.</p>
+    <ol>
+      <li data-gf-in><p class="gf-step">Step 1</p><h3>Add the skill</h3><p>Open the folder in the Claude app and type “get the tools”. Claude sets up the rest. You only do this once.</p><code>✓ skill ready</code></li>
+      <li data-gf-in style="--d:110ms"><p class="gf-step">Step 2</p><h3>Type what the reel is about</h3><p>One line is enough, or paste your own text. Your product, a story, something that surprised you.</p><code>why do we forget our dreams?</code></li>
+      <li data-gf-in style="--d:220ms"><p class="gf-step">Step 3</p><h3>Get the reel</h3><p>Claude writes the script, makes the voiceover, animates every scene and adds music and captions.</p><code class="gf-done">→ video.mp4 · ready to post</code></li>
+    </ol>
   </div>
 </section>
 
@@ -143,7 +150,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   </div>
 </section>
 
-<section class="gf-sec gf-panel gf-dark" id="gf-how">
+<section class="gf-sec gf-panel gf-dark" id="gf-topic">
   <div class="gf-container">
     <div class="gf-head">
       <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>All</span></span> <span class="gf-w"><span style="--i:1">you</span></span> <span class="gf-w"><span style="--i:2">have</span></span> <span class="gf-w"><span style="--i:3">to</span></span> <span class="gf-w"><span style="--i:4">do</span></span> <span class="gf-w"><span style="--i:5">is</span></span> <br class="gf-room"><em><span class="gf-w"><span style="--i:6">enter</span></span> <span class="gf-w"><span style="--i:7">your</span></span> <span class="gf-w"><span style="--i:8">topic.</span></span></em></h2>
@@ -207,8 +214,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
       <p class="gf-axis" aria-hidden="true"><span>One line for every reel. The taller, the more views.</span></p>
     </div>
     <div class="gf-again" data-gf-in>
-      <a class="gf-btn" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
-      <p><span data-gf-now>€49</span><span data-gf-ends>, pay once</span></p>
+      <a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <p>Pay once</p>
     </div>
   </div>
 </section>
@@ -244,9 +251,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
       <div class="gf-card">
         <div class="gf-card-top">
           <p class="gf-card-name"><svg class="gf-mark" aria-hidden="true"><use href="#gf-mark"/></svg><span data-gf-product>The Reel Folder</span></p>
-          <p class="gf-price"><s data-gf-was hidden></s> <span data-gf-price>€49</span></p>
         </div>
-        <p class="gf-offer" data-gf-offer hidden></p>
         <p class="gf-once">Buy it once and use it whenever you want.</p>
         <ul class="gf-gets">
           <li>Animation tools</li>
@@ -255,7 +260,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
           <li>The creative system</li>
           <li>13 Instagram skills</li>
         </ul>
-        <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-buy>Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+        <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
         <p class="gf-note" data-gf-open hidden></p>
         <p class="gf-needs"><strong>What you need:</strong> <span data-gf-needs>the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.</span></p>
       </div>
@@ -284,13 +289,16 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   </div>
   <div class="gf-container">
     <div class="gf-again" data-gf-in>
-      <a class="gf-btn" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
-      <p><span data-gf-now>€49</span><span data-gf-ends>, pay once and use it whenever you want</span></p>
+      <a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+      <p>Pay once and use it whenever you want</p>
     </div>
   </div>
 </section>
 
 </main>
+
+<!-- On a phone this button is always at the bottom of the screen -->
+<div class="gf-stay"><p><span data-gf-product>The Reel Folder</span><b>Pay once</b></p><a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill</a></div>
 
 <footer class="gf-footer">
   <div class="gf-container">
@@ -504,31 +512,13 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   function all(q, el) { return Array.prototype.slice.call((el || root).querySelectorAll(q)); }
 
   /* ================= the settings, from the top of the page ================= */
-  /* a lower price for a while, until the real end. After that everything goes back to the normal price and link */
-  var regular = { price: set.price, link: set.link }, ends = Date.parse(set.offerUntil || ''), offer = !!(set.offerPrice && set.offerLink && ends > Date.now());
-  if (offer) { set.price = set.offerPrice; set.link = set.offerLink; }
-  ['brand', 'product', 'price'].forEach(function (k) { if (set[k]) all('[data-gf-' + k + ']').forEach(function (e) { e.textContent = set[k]; }); });
+  ['brand', 'product'].forEach(function (k) { if (set[k]) all('[data-gf-' + k + ']').forEach(function (e) { e.textContent = set[k]; }); });
   ['needs'].forEach(function (k) { all('[data-gf-' + k + ']').forEach(function (e) { if ((set[k] || '').trim()) e.textContent = set[k].trim(); else e.innerHTML = '<span class="gf-todo">' + e.innerHTML + '</span>'; }); });
   var title = document.querySelector('title[data-gf-title]');
   if (title && set.product && set.brand) title.textContent = set.product + ' by ' + set.brand;
-  var link = (set.link || '').trim(), price = /[1-9]/.test(set.price || ''), open = one('[data-gf-open]');
-  if (!link || !price) { open.hidden = false; open.innerHTML = '<span class="gf-todo">' + (price ? 'The payment link isn’t filled in yet.' : link ? 'The price isn’t filled in yet.' : 'The price and the payment link aren’t filled in yet.') + '</span>'; }
+  var link = (set.link || '').trim(), open = one('[data-gf-open]');
+  if (!link) { open.hidden = false; open.innerHTML = '<span class="gf-todo">The payment link isn’t filled in yet.</span>'; }
   all('[data-gf-buy]').forEach(function (a) { if (link) a.href = link; else a.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); });
-
-  all('[data-gf-now]').forEach(function (e) { e.textContent = set.price; });
-  function left() {
-    var m = Math.floor((ends - Date.now()) / 6e4), d = Math.floor(m / 1440), h = Math.floor(m / 60) % 24, n = function (x, w) { return x + ' ' + w + (x === 1 ? '' : 's'); };
-    if (m < 0) { location.reload(); return; }
-    var time = d ? n(d, 'day') + (h ? ' and ' + n(h, 'hour') : '') : h ? n(h, 'hour') + ' and ' + n(m % 60, 'minute') : n(Math.max(1, m), 'minute');
-    one('[data-gf-left]').textContent = time;
-  }
-  if (offer) {
-    var day = new Date(ends).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'Europe/Amsterdam' }), was = one('[data-gf-was]'), box = one('[data-gf-offer]');
-    was.textContent = regular.price; was.hidden = false; box.hidden = false;
-    box.innerHTML = '<strong>Launch price until ' + day + '.</strong> <span>Still <span data-gf-left></span> left, then it’s ' + regular.price + '.</span>';
-    all('[data-gf-ends]').forEach(function (e) { e.textContent = ' until ' + day + ', then ' + regular.price; });
-    left(); setInterval(left, 30000);
-  }
 
   /* a longer name gets smaller letters, and a very long one goes over two lines, so it always fits */
   function fit() {
