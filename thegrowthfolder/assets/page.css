@@ -50,7 +50,7 @@
 .gf em { font-style: italic; }
 /* the blue words stay together on one line */
 .gf .gf-h1 em, .gf .gf-h2 em { white-space: nowrap; }
-@media (min-width: 560px) and (max-width: 699px) { .gf .gf-tall { display: none; } }
+@media (min-width: 600px) { .gf .gf-tall { display: none; } }
 @media (max-width: 960px) { .gf .gf-wide { display: none; } }
 /* a link inside the page stops a little higher, so the heading isn't behind the bar */
 @media (max-width: 1180px) { .gf #gf-how, .gf #gf-buy { scroll-margin-top: 40px; } }
@@ -110,17 +110,18 @@
 .gf .gf-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background-image: var(--grain-ink); -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }
 .gf .gf-hero-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); }
 .gf .gf-hero-bg::before, .gf .gf-hero-bg::after { content: ""; position: absolute; inset: 0; background-size: 26px 26px; }
-.gf .gf-hero-bg::before { background-image: radial-gradient(circle at 1px 1px, rgba(36, 81, 199, .2) 1px, transparent 1.4px); -webkit-mask-image: radial-gradient(ellipse 62% 72% at 72% 46%, #000 22%, transparent 78%); mask-image: radial-gradient(ellipse 62% 72% at 72% 46%, #000 22%, transparent 78%); }
-.gf .gf-hero-bg::after { background-image: radial-gradient(circle at 1px 1px, rgba(36, 81, 199, .8) 1.2px, transparent 1.7px); -webkit-mask-image: radial-gradient(230px circle at var(--mx, 72%) var(--my, 45%), #000, transparent 72%); mask-image: radial-gradient(230px circle at var(--mx, 72%) var(--my, 45%), #000, transparent 72%); opacity: var(--glow, 0); transition: opacity .5s var(--ease); }
+.gf .gf-hero-bg::before { background-image: radial-gradient(circle at 1px 1px, rgba(36, 81, 199, .2) 1px, transparent 1.4px); -webkit-mask-image: radial-gradient(ellipse 62% 62% at 50% 58%, #000 22%, transparent 78%); mask-image: radial-gradient(ellipse 62% 62% at 50% 58%, #000 22%, transparent 78%); }
+.gf .gf-hero-bg::after { background-image: radial-gradient(circle at 1px 1px, rgba(36, 81, 199, .8) 1.2px, transparent 1.7px); -webkit-mask-image: radial-gradient(230px circle at var(--mx, 50%) var(--my, 45%), #000, transparent 72%); mask-image: radial-gradient(230px circle at var(--mx, 50%) var(--my, 45%), #000, transparent 72%); opacity: var(--glow, 0); transition: opacity .5s var(--ease); }
 /* the glow stays behind the video, also on a very wide screen */
-.gf .gf-aura { position: absolute; left: calc(50% - 90px); top: -22%; width: min(1000px, 85vw); aspect-ratio: 1; background: radial-gradient(closest-side, rgba(92, 130, 240, .24), rgba(92, 130, 240, .08) 52%, transparent 72%); }
+.gf .gf-aura { position: absolute; left: calc(50% - min(500px, 42.5vw)); top: 12%; width: min(1000px, 85vw); aspect-ratio: 1; background: radial-gradient(closest-side, rgba(92, 130, 240, .24), rgba(92, 130, 240, .08) 52%, transparent 72%); }
 .gf .gf-aura-b { left: max(-24%, calc(50% - 1065px)); top: auto; bottom: -46%; width: min(760px, 75vw); background: radial-gradient(closest-side, rgba(169, 191, 244, .28), transparent 70%); }
-.gf .gf-hero-grid { display: grid; grid-template-columns: minmax(0, 1.16fr) minmax(0, .84fr); column-gap: clamp(28px, 4vw, 64px); align-items: center; }
-.gf .gf-sub { max-width: 540px; margin-top: clamp(20px, 2.1vw, 30px); color: var(--ink-2); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55; text-wrap: pretty; }
+/* everything in the middle: headline, subheadline, video, button, link */
+.gf .gf-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+.gf .gf-hero-text { display: contents; } .gf .gf-h1 { order: 0; } .gf .gf-sub { order: 1; } .gf .gf-show { order: 2; } .gf .gf-more { order: 3; }
+.gf .gf-sub { max-width: 600px; margin-top: clamp(16px, 1.7vw, 24px); color: var(--ink-2); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.5; text-wrap: balance; }
 .gf .gf-more { margin-top: clamp(14px, 1.7vw, 24px); }
-.gf .gf-hero-text { position: relative; z-index: 1; }
 /* the video is as tall as the screen allows, so the button under it is in view too */
-.gf .gf-show { position: relative; isolation: isolate; justify-self: center; width: min(100%, clamp(236px, (100vh - 206px) * .5625, 404px)); }
+.gf .gf-show { position: relative; isolation: isolate; margin-top: clamp(26px, 2.8vw, 40px); width: min(100%, clamp(236px, (100vh - 206px) * .5625, 404px)); }
 .gf .gf-show .gf-btn { margin-top: 20px; }
 /* thin frames behind it: more videos where this one came from */
 .gf .gf-ghosts { position: absolute; z-index: -1; left: 0; right: 0; top: 0; aspect-ratio: 9 / 16; pointer-events: none; }
@@ -438,10 +439,7 @@
 @media (max-width: 699px) {
   .gf .gf-hero { padding-top: calc(var(--header-h) + 18px); }
   .gf-watch .gf-header { translate: 0 -120%; }
-  .gf .gf-hero-grid { grid-template-columns: minmax(0, 1fr); }
-  .gf .gf-sub { max-width: 560px; margin-top: 16px; }
-  .gf .gf-hero-text { display: contents; } .gf .gf-h1 { order: 0; } .gf .gf-sub { order: 1; } .gf .gf-show { order: 2; } .gf .gf-more { order: 3; justify-self: center; }
-  .gf .gf-show { width: min(100%, 420px); margin-top: 26px; }
+  .gf .gf-show { width: min(100%, 420px); }
   .gf .gf-ghosts { display: none; }
   .gf .gf-plate::before { inset: -7px; }
   .gf .gf-show .gf-play { bottom: 20px; }
