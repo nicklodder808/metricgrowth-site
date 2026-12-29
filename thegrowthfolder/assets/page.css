@@ -345,12 +345,11 @@
 
 /* ---------- footer ---------- */
 .gf .gf-footer { position: relative; overflow: clip; background: #fff; color: var(--ink-2); font-size: 15px; }
-.gf .gf-footer-top { display: grid; grid-template-columns: auto minmax(0, 1.3fr) minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px clamp(28px, 3.4vw, 56px); align-items: start; padding: clamp(48px, 5.4vw, 76px) 0 40px; border-bottom: 1px solid var(--line); }
-@media (max-width: 1240px) { .gf .gf-footer-top { grid-template-columns: repeat(3, minmax(0, 1fr)); } .gf .gf-footer-top .gf-brand { grid-column: 1 / -1; } }
-.gf .gf-footer-col h3 { color: var(--ink); font: 500 15px/1.4 var(--sans); }
-.gf .gf-footer-col p { margin-top: 8px; white-space: pre-line; overflow-wrap: anywhere; }
-.gf .gf-footer-col p a { color: var(--blue); text-underline-offset: 3px; }
-.gf .gf-footer-next { margin-top: 26px !important; }
+.gf .gf-footer-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 32px clamp(32px, 6vw, 96px); align-items: start; padding: clamp(48px, 5.4vw, 76px) 0 40px; border-bottom: 1px solid var(--line); }
+.gf .gf-footer-info h3 { color: var(--ink); font: 500 15px/1.4 var(--sans); }
+.gf .gf-footer-info ul { display: grid; grid-template-columns: repeat(3, auto); gap: 0 clamp(28px, 4vw, 56px); margin-top: 8px; }
+.gf .gf-footer-info a { display: inline-block; padding: 6px 0; text-decoration: none; transition: color .25s; }
+@media (hover: hover) { .gf .gf-footer-info a:hover { color: var(--blue); } }
 .gf .gf-footer-end { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding-top: 14px; }
 .gf .gf-footer-end a, .gf .gf-footer-end button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink); font: 500 14px/1 var(--sans); text-decoration: none; cursor: pointer; transition: color .25s; }
 .gf .gf-footer-end a .gf-ico { transform: rotate(180deg); }
@@ -408,6 +407,7 @@
   .gf .gf-price { font-size: clamp(28px, 8.8vw, 40px); }
   .gf .gf-top { font-size: 19px; }
   .gf .gf-footer-top { grid-template-columns: minmax(0, 1fr); }
+  .gf .gf-footer-info ul { grid-template-columns: 1fr 1fr; } .gf .gf-footer-info a { padding: 10px 0; }
 }
 /* a phone: the headline, the video as wide as the screen, and the button right under it */
 @media (max-width: 699px) {

@@ -23,8 +23,6 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   data-video      the video at the top, as MP4
   data-video-hls  the same video in small pieces (.m3u8). iPhone and Safari need them on this website
   data-needs      what a buyer needs, in one or two sentences
-  data-company    company details: name, address, email and registration numbers
-  data-refund     when a buyer can get the money back
 -->
 <div class="gf" id="gf"
      data-brand="The Growth Folder"
@@ -33,9 +31,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
      data-link=""
      data-video="assets/video/page.mp4"
      data-video-hls="assets/video/page/film.m3u8"
-     data-needs="the Claude desktop app with a paid plan (Pro is enough) and a Mac with macOS 13.5 or newer."
-     data-company="Metric Growth&#10;Hertogdom Gelresingel 19&#10;6071 XM Swalmen&#10;The Netherlands&#10;KvK 42136499&#10;VAT NL002467735B63"
-     data-refund="You get the whole folder right away, so we don’t give refunds if you change your mind. If you live in the EU or the UK, you can still cancel within 14 days after buying. And if the folder doesn’t work as described and we can’t fix it, you get your money back. Ask through the receipt you got from Link, or email thegrowthfolder@metricgrowth.io.">
+     data-needs="the Claude desktop app with a paid plan (Pro is enough) and a Mac with macOS 13.5 or newer.">
 <script>(function (r) { r.classList.add('gf-js'); if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('gf-calm'); setTimeout(function () { if (!r.gfReady) r.classList.remove('gf-js'); }, 3000); })(document.getElementById('gf'))</script>
 
 <svg class="gf-sprite" aria-hidden="true" focusable="false">
@@ -262,12 +258,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   <div class="gf-container">
     <div class="gf-footer-top">
       <a class="gf-brand" href="#gf"><svg class="gf-mark" aria-hidden="true"><use href="#gf-mark"/></svg><span class="gf-brand-name" data-gf-brand>The Growth Folder</span></a>
-      <div class="gf-footer-col"><h3>Refunds</h3><p data-gf-refund>You get the whole folder right away, so we don’t give refunds if you change your mind. If you live in the EU or the UK, you can still cancel within 14 days after buying. And if the folder doesn’t work as described and we can’t fix it, you get your money back. Ask through the receipt you got from Link, or email thegrowthfolder@metricgrowth.io.</p></div>
-      <div class="gf-footer-col"><h3>Using the folder</h3>
-        <p>Use The Reel Folder for yourself, your business and your clients. The videos you make with it are yours, and you can earn money with them. Please don’t resell, share or give away the folder itself. Some parts were made by others and have their own licence. You’ll find those in the folder, under licences.</p>
-        <p>Check the facts in a video before you post it. You need your own paid Claude plan, which isn’t included in the price.</p></div>
-      <div class="gf-footer-col"><h3>Questions</h3><p>Email <a href="mailto:thegrowthfolder@metricgrowth.io">thegrowthfolder<wbr>@metricgrowth.io</a>.</p>
-        <h3 class="gf-footer-next">Company details</h3><p data-gf-company>Metric Growth&#10;Hertogdom Gelresingel 19&#10;6071 XM Swalmen&#10;The Netherlands&#10;KvK 42136499&#10;VAT NL002467735B63</p></div>
+      <nav class="gf-footer-info" aria-label="More information"><h3><a href="info/">More information</a></h3>
+        <ul><li><a href="info/#using">Using the folder</a></li><li><a href="info/#refunds">Refunds</a></li><li><a href="info/#questions">Questions</a></li><li><a href="info/#company">Company details</a></li><li><a href="info/#terms">Terms &amp; conditions</a></li><li><a href="info/#privacy">Privacy policy</a></li></ul></nav>
     </div>
     <div class="gf-footer-end">
       <button type="button" data-gf-motion>Stop the animations</button>
@@ -475,7 +467,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
 
   /* ================= the settings, from the top of the page ================= */
   ['brand', 'product', 'price'].forEach(function (k) { if (set[k]) all('[data-gf-' + k + ']').forEach(function (e) { e.textContent = set[k]; }); });
-  ['needs', 'company', 'refund'].forEach(function (k) { all('[data-gf-' + k + ']').forEach(function (e) { if ((set[k] || '').trim()) e.textContent = set[k].trim(); else e.innerHTML = '<span class="gf-todo">' + e.innerHTML + '</span>'; }); });
+  ['needs'].forEach(function (k) { all('[data-gf-' + k + ']').forEach(function (e) { if ((set[k] || '').trim()) e.textContent = set[k].trim(); else e.innerHTML = '<span class="gf-todo">' + e.innerHTML + '</span>'; }); });
   var title = document.querySelector('title[data-gf-title]');
   if (title && set.product && set.brand) title.textContent = set.product + ' by ' + set.brand;
   var link = (set.link || '').trim(), price = /[1-9]/.test(set.price || ''), open = one('[data-gf-open]');
