@@ -1,0 +1,779 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-gf-title>The Reel Folder by The Growth Folder</title>
+<meta name="description" content="A folder for Claude that turns one topic into a finished video: script, voice, pictures and sound.">
+<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<script>/* the letters of the headline start loading right away, but not when the page is opened as a file: Safari would then drop them */
+if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = ''; l.href = 'assets/' + f + '.woff2'; document.head.appendChild(l); });</script>
+<link rel="stylesheet" href="assets/page.css">
+</head>
+<body style="margin:0">
+
+<!--
+  THE SETTINGS, all in one place. Whatever is still empty shows a dashed note on the page, and the note goes away by itself.
+  data-brand      the name of the brand
+  data-product    the name of this folder
+  data-price      the price, with its currency sign
+  data-link       the payment link
+  data-video      the video at the top, as MP4
+  data-video-hls  the same video in small pieces (.m3u8). iPhone and Safari need them on this website
+  data-needs      what a buyer needs, in one or two sentences
+  data-company    company details: name, address, email and registration numbers
+  data-refund     when a buyer can get the money back
+-->
+<div class="gf" id="gf"
+     data-brand="The Growth Folder"
+     data-product="The Reel Folder"
+     data-price="€00"
+     data-link=""
+     data-video="assets/video/page.mp4"
+     data-video-hls="assets/video/page/film.m3u8"
+     data-needs="the Claude desktop app with a paid plan (Pro is enough) and a Mac with macOS 13.5 or newer."
+     data-company=""
+     data-refund="">
+<script>(function (r) { r.classList.add('gf-js'); if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('gf-calm'); setTimeout(function () { if (!r.gfReady) r.classList.remove('gf-js'); }, 3000); })(document.getElementById('gf'))</script>
+
+<svg class="gf-sprite" aria-hidden="true" focusable="false">
+  <symbol id="gf-arrow" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="gf-down" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="gf-cross" viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="gf-play" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></symbol>
+  <symbol id="gf-mark" viewBox="0 0 34 28"><path d="M1.5 7a4.3 4.3 0 0 1 4.3-4.3h6.6c1.1 0 2.2.4 3 1.2l1.7 1.6c.8.8 1.9 1.2 3 1.2h8.1A4.3 4.3 0 0 1 32.5 11v10.7a4.3 4.3 0 0 1-4.3 4.3H5.8a4.3 4.3 0 0 1-4.3-4.3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 12.2v8.8l7.4-4.4z" stroke-width="2" stroke-linejoin="round" style="fill:var(--gf-last,#2451c7);stroke:var(--gf-last,#2451c7)"/></symbol>
+</svg>
+
+<header class="gf-header" data-gf-header>
+  <div class="gf-container gf-header-in">
+    <a class="gf-brand" href="#gf"><svg class="gf-mark" aria-hidden="true"><use href="#gf-mark"/></svg><span class="gf-brand-name" data-gf-brand>The Growth Folder</span></a>
+    <a class="gf-btn gf-btn-sm" href="#gf-buy">Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+  </div>
+</header>
+
+<main>
+
+<!-- 1, 2 and 3: headline, subheadline, video. The video ends with "Get access below.", so the button sits right under it -->
+<section class="gf-hero">
+  <div class="gf-hero-bg" aria-hidden="true"><i class="gf-aura"></i><i class="gf-aura gf-aura-b"></i></div>
+  <div class="gf-container gf-hero-grid">
+    <div class="gf-hero-text">
+      <h1 class="gf-h1"><span class="gf-w"><span>Make</span></span> <span class="gf-w"><span style="--i:1">the</span></span> <span class="gf-w"><span style="--i:2">kind</span></span> <br class="gf-tall"><span class="gf-w"><span style="--i:3">of</span></span> <span class="gf-w"><span style="--i:4">video</span></span> <span class="gf-w"><span style="--i:5">that</span></span> <span class="gf-w"><span style="--i:6">gets</span></span> <br><em><span class="gf-w"><span style="--i:7">millions</span></span> <span class="gf-w"><span style="--i:8">of</span></span> <span class="gf-w"><span style="--i:9">views.</span></span></em> <br class="gf-tall"><span class="gf-w"><span style="--i:10">Just</span></span> <span class="gf-w"><span style="--i:11">type</span></span> <span class="gf-w"><span style="--i:12">a</span></span> <span class="gf-w"><span style="--i:13">topic.</span></span></h1>
+      <p class="gf-sub">It’s a folder for Claude that makes the whole video for&nbsp;you: script, voice, pictures and sound.</p>
+      <p class="gf-more"><a class="gf-link" href="#gf-how">See how it works <svg class="gf-ico" aria-hidden="true"><use href="#gf-down"/></svg></a></p>
+    </div>
+    <div class="gf-show">
+      <div class="gf-ghosts" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="gf-plate">
+        <div class="gf-film" data-gf-film="page">
+          <img src="assets/pictures/page.webp" width="720" height="1280" fetchpriority="high" alt="The start of the video: a blue folder called The Reel Folder with three finished videos sticking out of it. Above it: Just one prompt and a finished video.">
+          <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/page.mp4"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
+        </div>
+      </div>
+      <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-below>Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- Three real videos. What stands next to each one is true for that one: only the first came from a single line without help -->
+<section class="gf-sec gf-made" id="gf-made">
+  <div class="gf-container gf-made-grid">
+    <div class="gf-made-text">
+      <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>Each</span></span> <span class="gf-w"><span style="--i:1">of</span></span> <span class="gf-w"><span style="--i:2">these</span></span> <br class="gf-wide"><span class="gf-w"><span style="--i:3">started</span></span> <span class="gf-w"><span style="--i:4">with</span></span> <br class="gf-room"><em><span class="gf-w"><span style="--i:5">one</span></span> <span class="gf-w"><span style="--i:6">line.</span></span></em></h2>
+      <p class="gf-intro" data-gf-in style="--d:160ms">A video takes about ten minutes, the first one a bit longer. Want something changed? Just ask.</p>
+    </div>
+    <ul class="gf-examples">
+      <li class="gf-example" data-gf-example>
+        <p class="gf-typed"><span data-gf-typed>Make a video about why free shipping makes people spend more.</span><i aria-hidden="true"><svg class="gf-ico"><use href="#gf-arrow"/></svg></i></p>
+        <i class="gf-thread" aria-hidden="true"></i>
+        <div class="gf-film" data-gf-film data-hls="assets/video/free-shipping/film.m3u8" data-quiet="assets/video/free-shipping-quiet.mp4" data-quiet-hls="assets/video/free-shipping-quiet/film.m3u8">
+          <img src="assets/pictures/free-shipping.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The cover of the video, drawn like a colourful cartoon: Free shipping cost you $8.">
+          <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/free-shipping.mp4" aria-label="Play the video about free shipping, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
+        </div>
+        <div class="gf-about"><h3>A colourful cartoon</h3><p>40 seconds. Made from this one line in a new chat, without any help.</p></div>
+      </li>
+      <li class="gf-example" data-gf-example>
+        <p class="gf-typed"><span data-gf-typed>Make a calm, cinematic video about why we forget our dreams.</span><i aria-hidden="true"><svg class="gf-ico"><use href="#gf-arrow"/></svg></i></p>
+        <i class="gf-thread" aria-hidden="true"></i>
+        <div class="gf-film" data-gf-film data-hls="assets/video/dreams/film.m3u8" data-quiet="assets/video/dreams-quiet.mp4" data-quiet-hls="assets/video/dreams-quiet/film.m3u8">
+          <img src="assets/pictures/dreams.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The cover of the video, lit like a film: The dream he couldn’t read.">
+          <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/dreams.mp4" aria-label="Play the video about dreams, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
+        </div>
+        <div class="gf-about"><h3>Like a film</h3><p>47 seconds. It started with this line and took several rounds of changes.</p></div>
+      </li>
+      <li class="gf-example" data-gf-example>
+        <p class="gf-typed"><span data-gf-typed>I have a small bakery. Make a video about why sourdough bread keeps longer than supermarket bread.</span><i aria-hidden="true"><svg class="gf-ico"><use href="#gf-arrow"/></svg></i></p>
+        <i class="gf-thread" aria-hidden="true"></i>
+        <div class="gf-film" data-gf-film data-hls="assets/video/sourdough/film.m3u8" data-quiet="assets/video/sourdough-quiet.mp4" data-quiet-hls="assets/video/sourdough-quiet/film.m3u8">
+          <img src="assets/pictures/sourdough.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The cover of the video, made of cut paper: This bread guards itself.">
+          <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/sourdough.mp4" aria-label="Play the video about sourdough bread, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
+        </div>
+        <div class="gf-about"><h3>Cut paper</h3><p>43 seconds. It also took several rounds.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 4: the page text starts here -->
+<section class="gf-sec gf-panel gf-light">
+  <div class="gf-container gf-inside">
+    <div class="gf-inside-text">
+      <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>Everything</span></span> <span class="gf-w"><span style="--i:1">you</span></span> <span class="gf-w"><span style="--i:2">need</span></span> <span class="gf-w"><span style="--i:3">to</span></span> <span class="gf-w"><span style="--i:4">create</span></span> <span class="gf-w"><span style="--i:5">high-quality</span></span> <span class="gf-w"><span style="--i:6">reels</span></span> <span class="gf-w"><span style="--i:7">is</span></span> <span class="gf-w"><span style="--i:8">packed</span></span> <span class="gf-w"><span style="--i:9">into</span></span> <em><span class="gf-w"><span style="--i:10">one</span></span> <span class="gf-w"><span style="--i:11">folder:</span></span></em></h2>
+      <ul class="gf-list">
+        <li data-gf-in data-gf-item style="--d:80ms">powerful animation tools,</li>
+        <li data-gf-in data-gf-item style="--d:170ms">a library of ready-made elements,</li>
+        <li data-gf-in data-gf-item style="--d:260ms">pre-built scenes,</li>
+        <li data-gf-in data-gf-item style="--d:350ms">and the creative system I use to produce attention-grabbing content.</li>
+      </ul>
+    </div>
+    <div class="gf-pack" data-gf-pack data-gf-in aria-hidden="true">
+      <i class="gf-pack-shadow"></i>
+      <svg class="gf-pack-back" viewBox="0 0 540 380" preserveAspectRatio="none"><defs><linearGradient id="gf-g-back" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2450c4"/><stop offset=".35" stop-color="#1a3d9e"/><stop offset="1" stop-color="#132f82"/></linearGradient></defs><path d="M0 26Q0 0 26 0h134q14 0 23 11l13 16q9 11 23 11h295q26 0 26 26v290q0 26-26 26H26Q0 380 0 354z" fill="url(#gf-g-back)"/><path d="M1 26Q1 1 26 1h134q13.5 0 22.5 11l13 16q9 11 23.5 11h295" fill="none" stroke="#8aabff" stroke-opacity=".7" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+      <div class="gf-sheet" data-gf-sheet style="--n:0">
+        <svg viewBox="0 0 220 290"><path class="gf-s-grid" d="M18 22H202M18 48H202M18 74H202M18 100H202M18 126H202M18 152H202M18 178H202M18 204H202M32 10V270M58 10V270M84 10V270M110 10V270M136 10V270M162 10V270M188 10V270"/><path class="gf-s-soft" d="M32 152H112M188 35H96"/><path class="gf-s-blue" d="M32 152C112 152 96 35 188 35"/><g class="gf-s-ghost"><circle cx="58" cy="148" r="4" opacity=".16"/><circle cx="82" cy="129" r="4" opacity=".28"/><circle cx="104" cy="94" r="4" opacity=".42"/><circle cx="127" cy="59" r="4" opacity=".58"/><circle cx="155" cy="40" r="4" opacity=".78"/></g><g class="gf-s-dot"><circle cx="112" cy="152" r="4.5"/><circle cx="96" cy="35" r="4.5"/></g><path class="gf-s-ink" d="M32 145l7 7-7 7-7-7zM188 28l7 7-7 7-7-7z"/></svg>
+      </div>
+      <div class="gf-sheet" data-gf-sheet style="--n:1"><img src="assets/pictures/sheet-parts.webp" width="440" height="580" loading="lazy" decoding="async" alt=""></div>
+      <div class="gf-sheet" data-gf-sheet style="--n:2"><img src="assets/pictures/sheet-scenes.webp" width="440" height="580" loading="lazy" decoding="async" alt=""></div>
+      <div class="gf-sheet gf-sheet-script" data-gf-sheet style="--n:3"><p><b>Start with the question.</b></p><p>A scientist once dreamed up a Nobel Prize, and forgot it by breakfast.</p><p><b>Then build up to it.</b></p><p>But the next night, his dream came back.</p><p><b>Keep the answer for the end.</b></p></div>
+      <div class="gf-pack-front"><svg class="gf-mark"><use href="#gf-mark"/></svg><span data-gf-product>The Reel Folder</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="gf-sec gf-panel gf-dark" id="gf-how">
+  <div class="gf-container">
+    <div class="gf-head">
+      <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>All</span></span> <span class="gf-w"><span style="--i:1">you</span></span> <span class="gf-w"><span style="--i:2">have</span></span> <span class="gf-w"><span style="--i:3">to</span></span> <span class="gf-w"><span style="--i:4">do</span></span> <span class="gf-w"><span style="--i:5">is</span></span> <br class="gf-room"><em><span class="gf-w"><span style="--i:6">enter</span></span> <span class="gf-w"><span style="--i:7">your</span></span> <span class="gf-w"><span style="--i:8">topic.</span></span></em></h2>
+      <p class="gf-intro gf-steps" data-gf-in style="--d:160ms">It takes care of the creative process, including the <span data-gf-step>opening hook</span>, <span data-gf-step>script</span>, <span data-gf-step>voiceover</span>, <span data-gf-step>visuals</span>, <span data-gf-step>animations</span>, and <span data-gf-step>finishing touches</span>.</p>
+    </div>
+
+    <!-- What a visitor types stays in the browser: nothing is sent or saved -->
+    <div class="gf-desk" data-gf-desk data-gf-in="rise">
+      <form class="gf-ask" action="#" novalidate>
+        <label for="gf-topic">Try your own topic</label>
+        <div class="gf-ask-box">
+          <input id="gf-topic" type="text" maxlength="110" autocomplete="off" spellcheck="false" enterkeyhint="go" placeholder="Type any topic">
+          <span class="gf-auto" aria-hidden="true">Make a calm, cinematic video about why we forget our dreams.</span>
+          <button class="gf-round" type="submit" aria-label="Show the opening"><svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></button>
+        </div>
+      </form>
+      <div class="gf-reel gf-film" data-hls="assets/video/dreams/film.m3u8" data-quiet="assets/video/dreams-quiet.mp4" data-quiet-hls="assets/video/dreams-quiet/film.m3u8">
+        <img src="assets/pictures/dreams-open.webp" width="648" height="1152" loading="lazy" decoding="async" alt="The opening of the video: two hearts drawn on a misted window at night, with the words He dreamed a Nobel Prize.">
+        <canvas aria-hidden="true"></canvas>
+        <div class="gf-over"><a class="gf-play" data-gf-play href="assets/video/dreams.mp4" aria-label="Play the video about dreams, with sound"><svg class="gf-ico" aria-hidden="true"><use href="#gf-play"/></svg><span>Play with sound</span></a></div>
+      </div>
+      <!-- the words of the real video, each with the seconds at which they are said -->
+      <div class="gf-words">
+        <p class="gf-lane">Opening hook</p>
+        <p class="gf-line gf-line-hook" data-gf-line="0.2 4.2"><mark>A scientist once dreamed up a Nobel Prize, and forgot it by breakfast.</mark></p>
+        <p class="gf-lane">Script</p>
+        <div class="gf-script"><div data-gf-roll>
+          <p class="gf-line" data-gf-line="5.1 8">He even wrote it down that night, on a scrap of paper.</p>
+          <p class="gf-line" data-gf-line="8.6 11.3">But in the morning, he couldn’t read his own handwriting.</p>
+          <p class="gf-line" data-gf-line="12 15.9">While you dream, the part of your brain that stores memories is half asleep.</p>
+          <p class="gf-line" data-gf-line="16.5 19.4">What’s left can hold a dream for about thirty seconds.</p>
+          <p class="gf-line" data-gf-line="20.4 22.6">If you don’t wake up in time, it’s gone.</p>
+          <p class="gf-line" data-gf-line="23.1 25.4">But the next night, his dream came back.</p>
+          <p class="gf-line" data-gf-line="25.95 28.1">And this time, he went straight to his lab.</p>
+          <p class="gf-line" data-gf-line="28.7 33.1">He slowed down one beating frog heart, and poured its liquid over another.</p>
+          <p class="gf-line" data-gf-line="33.7 35.2">That one slowed down too.</p>
+          <p class="gf-line" data-gf-line="35.9 40">It meant that nerves talk with chemicals, and it won him the Nobel Prize.</p>
+          <p class="gf-line" data-gf-line="40.6 45.6">So tomorrow, before you move, think of your dream, and write it down. Neatly.</p>
+        </div></div>
+      </div>
+      <div class="gf-tracks" data-frames="assets/pictures/dreams-seconds.webp">
+        <canvas aria-hidden="true"></canvas>
+        <p class="gf-lane">Voiceover</p><i class="gf-bed"></i>
+        <p class="gf-lane">Visuals</p><i class="gf-bed"></i>
+        <p class="gf-lane">Animations</p><i class="gf-bed"></i>
+        <p class="gf-lane">Finishing touches</p><i class="gf-bed"></i>
+      </div>
+      <p class="gf-foot-note" role="status" data-gf-say>You do this in Claude. What you see here is Dreams, a real video made with the folder.</p>
+    </div>
+  </div>
+</section>
+
+<section class="gf-sec gf-found">
+  <div class="gf-container">
+    <div class="gf-chart" data-gf-chart data-gf-in>
+      <div class="gf-chart-text">
+        <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>53</span></span> <span class="gf-w"><span style="--i:1">reels</span></span> <span class="gf-w"><span style="--i:2">from</span></span> <span class="gf-w"><span style="--i:3">10</span></span> <span class="gf-w"><span style="--i:4">animation</span></span> <span class="gf-w"><span style="--i:5">accounts,</span></span> <em><span class="gf-w"><span style="--i:6">studied</span></span> <span class="gf-w"><span style="--i:7">one</span></span> <span class="gf-w"><span style="--i:8">by</span></span> <span class="gf-w"><span style="--i:9">one.</span></span></em></h2>
+        <p class="gf-intro" data-gf-in style="--d:160ms">The biggest had 59 million views.</p>
+      </div>
+      <p class="gf-sr">Views per reel, from the smallest to the biggest: 1,822 to 59.3 million. 18 of the 53 had more than a million views.</p>
+      <div class="gf-bars" aria-hidden="true"><i data-v="1822" style="--v:0;--b:0"></i><i data-v="2183" style="--v:0;--b:1"></i><i data-v="4067" style="--v:.0001;--b:2"></i><i data-v="4209" style="--v:.0001;--b:3"></i><i data-v="5034" style="--v:.0001;--b:4"></i><i data-v="10500" style="--v:.0002;--b:5"></i><i data-v="13100" style="--v:.0002;--b:6"></i><i data-v="19900" style="--v:.0003;--b:7"></i><i data-v="30100" style="--v:.0005;--b:8"></i><i data-v="37300" style="--v:.0006;--b:9"></i><i data-v="43100" style="--v:.0007;--b:10"></i><i data-v="48500" style="--v:.0008;--b:11"></i><i data-v="55500" style="--v:.0009;--b:12"></i><i data-v="57400" style="--v:.001;--b:13"></i><i data-v="67900" style="--v:.0011;--b:14"></i><i data-v="68700" style="--v:.0012;--b:15"></i><i data-v="118000" style="--v:.002;--b:16"></i><i data-v="171000" style="--v:.0029;--b:17"></i><i data-v="184000" style="--v:.0031;--b:18"></i><i data-v="192000" style="--v:.0032;--b:19"></i><i data-v="261000" style="--v:.0044;--b:20"></i><i data-v="275000" style="--v:.0046;--b:21"></i><i data-v="311000" style="--v:.0052;--b:22"></i><i data-v="315000" style="--v:.0053;--b:23"></i><i data-v="319000" style="--v:.0054;--b:24"></i><i data-v="415000" style="--v:.007;--b:25"></i><i data-v="522000" style="--v:.0088;--b:26"></i><i data-v="552000" style="--v:.0093;--b:27"></i><i data-v="575000" style="--v:.0097;--b:28"></i><i data-v="624000" style="--v:.0105;--b:29"></i><i data-v="635000" style="--v:.0107;--b:30"></i><i data-v="640000" style="--v:.0108;--b:31"></i><i data-v="716000" style="--v:.0121;--b:32"></i><i data-v="745000" style="--v:.0126;--b:33"></i><i data-v="863000" style="--v:.0146;--b:34"></i><i data-v="1200000" style="--v:.0202;--b:35"></i><i data-v="1300000" style="--v:.0219;--b:36"></i><i data-v="1400000" style="--v:.0236;--b:37"></i><i data-v="1600000" style="--v:.027;--b:38"></i><i data-v="1900000" style="--v:.032;--b:39"></i><i data-v="2200000" style="--v:.0371;--b:40"></i><i data-v="3800000" style="--v:.0641;--b:41"></i><i data-v="4100000" style="--v:.0691;--b:42"></i><i data-v="4500000" style="--v:.0759;--b:43"></i><i data-v="4600000" style="--v:.0776;--b:44"></i><i data-v="5500000" style="--v:.0927;--b:45"></i><i data-v="6400000" style="--v:.1079;--b:46"></i><i data-v="6600000" style="--v:.1113;--b:47"></i><i data-v="7500000" style="--v:.1265;--b:48"></i><i data-v="8400000" style="--v:.1417;--b:49"></i><i data-v="15900000" style="--v:.2681;--b:50"></i><i data-v="42700000" style="--v:.7201;--b:51"></i><i data-v="59300000" style="--v:1;--b:52"></i><b class="gf-top">59 million</b><span class="gf-tip" hidden></span></div>
+      <p class="gf-axis" aria-hidden="true"><span>One line for every reel. The taller, the more views.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="gf-sec gf-panel gf-light">
+  <div class="gf-container gf-skills">
+    <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>It</span></span> <span class="gf-w"><span style="--i:1">also</span></span> <span class="gf-w"><span style="--i:2">comes</span></span> <span class="gf-w"><span style="--i:3">with</span></span> <br><em><span class="gf-w"><span style="--i:4">13</span></span> <span class="gf-w"><span style="--i:5">Instagram</span></span> <span class="gf-w"><span style="--i:6">skills.</span></span></em></h2>
+    <ol>
+      <li data-gf-in>Finds the reels going viral in your niche</li>
+      <li data-gf-in>Writes your reel scripts</li>
+      <li data-gf-in>Writes your captions</li>
+      <li data-gf-in>Plans your content week</li>
+      <li data-gf-in>Writes your carousels</li>
+      <li data-gf-in>Writes your stories</li>
+      <li data-gf-in>Answers the comments under your posts</li>
+      <li data-gf-in>Writes comments for other people’s posts</li>
+      <li data-gf-in>Writes your DMs</li>
+      <li data-gf-in>Improves your profile</li>
+      <li data-gf-in>Shows which of your posts worked, and why</li>
+      <li data-gf-in>Turns a podcast into reels</li>
+      <li data-gf-in>Takes the robot tone out of your text</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 5: the button -->
+<section class="gf-panel gf-buy" id="gf-buy">
+  <svg class="gf-threads" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path d="M-40 90C280 110 560 300 1000 380"/><path d="M-40 250C300 250 600 340 1000 380"/><path d="M-40 430C320 420 620 400 1000 380"/><path d="M-40 610C340 580 640 450 1000 380"/><path d="M-40 740C420 720 700 500 1000 380"/><path d="M1480 60C1300 120 1160 260 1000 380"/><path d="M1480 700C1300 640 1150 500 1000 380"/><path class="gf-comet" pathLength="1" d="M-40 90C280 110 560 300 1000 380" style="animation-delay:-0.4s;animation-duration:6s"/><path class="gf-comet" pathLength="1" d="M-40 250C300 250 600 340 1000 380" style="animation-delay:-3.1s;animation-duration:7s"/><path class="gf-comet" pathLength="1" d="M-40 430C320 420 620 400 1000 380" style="animation-delay:-1.7s;animation-duration:6s"/><path class="gf-comet" pathLength="1" d="M-40 610C340 580 640 450 1000 380" style="animation-delay:-4.6s;animation-duration:6.5s"/><path class="gf-comet" pathLength="1" d="M-40 740C420 720 700 500 1000 380" style="animation-delay:-2.3s;animation-duration:7.5s"/><path class="gf-comet" pathLength="1" d="M1480 60C1300 120 1160 260 1000 380" style="animation-delay:-5.2s;animation-duration:5.5s"/><path class="gf-comet" pathLength="1" d="M1480 700C1300 640 1150 500 1000 380" style="animation-delay:-0.9s;animation-duration:6.8s"/></svg>
+  <div class="gf-container gf-buy-grid">
+    <div class="gf-buy-text">
+      <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>Everything</span></span> <span class="gf-w"><span style="--i:1">is</span></span> <br><span class="gf-w"><span style="--i:2">ready</span></span> <span class="gf-w"><span style="--i:3">for</span></span> <span class="gf-w"><span style="--i:4">you</span></span> <span class="gf-w"><span style="--i:5">to</span></span> <br><em><span class="gf-w"><span style="--i:6">start</span></span> <span class="gf-w"><span style="--i:7">creating.</span></span></em></h2>
+      <p class="gf-small" data-gf-in style="--d:260ms">This is an independent product. It isn’t made by Anthropic, the company behind Claude, or by Instagram. How many people watch a video is never certain, so nobody can promise you views.</p>
+    </div>
+    <div class="gf-card-wrap" data-gf-in="rise" style="--d:140ms">
+      <div class="gf-card">
+        <div class="gf-card-top">
+          <p class="gf-card-name"><svg class="gf-mark" aria-hidden="true"><use href="#gf-mark"/></svg><span data-gf-product>The Reel Folder</span></p>
+          <p class="gf-price" data-gf-price>€00</p>
+        </div>
+        <p class="gf-once">Buy it once and use it whenever you want.</p>
+        <ul class="gf-gets">
+          <li>Animation tools</li>
+          <li>Ready-made elements</li>
+          <li>Pre-built scenes</li>
+          <li>The creative system</li>
+          <li>13 Instagram skills</li>
+        </ul>
+        <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-buy>Get the folder <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+        <p class="gf-note" data-gf-open hidden></p>
+        <p class="gf-needs"><strong>What you need:</strong> <span data-gf-needs>the Claude desktop app with a paid plan (Pro is enough) and a Mac with macOS 13.5 or newer.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="gf-footer">
+  <div class="gf-container">
+    <div class="gf-footer-top">
+      <a class="gf-brand" href="#gf"><svg class="gf-mark" aria-hidden="true"><use href="#gf-mark"/></svg><span class="gf-brand-name" data-gf-brand>The Growth Folder</span></a>
+      <!-- FILL IN before selling, in the setting data-company -->
+      <div class="gf-footer-col"><h3>Company details</h3><p data-gf-company>Name, address, email and registration numbers come here.</p></div>
+      <!-- FILL IN before selling, in the setting data-refund -->
+      <div class="gf-footer-col"><h3>Refunds</h3><p data-gf-refund>When a buyer can get the money back comes here.</p></div>
+    </div>
+    <div class="gf-footer-end">
+      <button type="button" data-gf-motion>Stop the animations</button>
+      <a href="#gf">Back to top <svg class="gf-ico" aria-hidden="true"><use href="#gf-down"/></svg></a>
+    </div>
+  </div>
+  <div class="gf-big" aria-hidden="true"><span data-gf-brand data-gf-big>The Growth Folder</span></div>
+</footer>
+
+<!-- On a wide screen an example opens here, large -->
+<dialog class="gf-stage" data-gf-stage>
+  <div class="gf-stage-in">
+    <div class="gf-film"><div class="gf-over"><span class="gf-play"><span>One moment</span></span></div></div>
+    <button type="button" class="gf-close" aria-label="Close"><svg class="gf-ico" aria-hidden="true"><use href="#gf-cross"/></svg></button>
+  </div>
+</dialog>
+
+<script>
+/* base.js
+   Colours, small sums, and the fine lines behind a topic that a visitor types. */
+(function () {
+  'use strict';
+  var GF = window.GF = window.GF || {};
+  var C = GF.C = { deep: '#0a1b47', mid: '#0c2159', blue: '#2451c7', blueD: '#1b3fa3', light: '#5c82f0', signal: '#8aabff', pale: '#c5d2f0', ink: '#0b1733', soft: '#5e6d8c', white: '#ffffff' };
+  var clamp = GF.clamp = function (v, a, b) { a = a === undefined ? 0 : a; b = b === undefined ? 1 : b; return v < a ? a : v > b ? b : v; };
+  var seg = GF.seg = function (t, a, b) { return clamp((t - a) / (b - a)); };
+  var out = GF.out = function (t) { return 1 - Math.pow(1 - clamp(t), 3); };
+  var io = GF.io = function (t) { t = clamp(t); return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+  var mix = GF.mix = function (a, b, t) { return a + (b - a) * t; };
+  var rnd = GF.rnd = function (i) { var x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+  var SERIF = GF.SERIF = '"GF Serif", Georgia, "Times New Roman", serif', SANS = GF.SANS = '"GF Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif', MONO = GF.MONO = '"GF Mono", ui-monospace, Menlo, Consolas, monospace';
+
+  /* ---------- a set of lines, each with the time it takes to travel along it ---------- */
+  function Lines(list) { this.list = list; }
+  Lines.prototype.path = function (c, X, Y, S) {
+    c.beginPath();
+    this.list.forEach(function (l) { for (var i = 0; i < l.x.length; i += 2) { var x = X + l.x[i] * S, y = Y - l.y[i] * S; if (i) c.lineTo(x, y); else c.moveTo(x, y); } });
+  };
+  function at(l, t) {
+    var a = 0, b = l.t.length - 1; while (b - a > 1) { var m = a + b >> 1; if (l.t[m] <= t) a = m; else b = m; }
+    var f = l.t[b] > l.t[a] ? clamp((t - l.t[a]) / (l.t[b] - l.t[a])) : 0; return [mix(l.x[a], l.x[b], f), mix(l.y[a], l.y[b], f)];
+  }
+  /* bits of light that travel along the lines, each with a tail that fades */
+  Lines.prototype.comets = function (c, X, Y, S, t, o) {
+    var N = 7, tail = o.tail || .9, k, self = this, k2 = o.width || 1.6;
+    c.lineCap = 'round';
+    for (k = 0; k < N; k++) {
+      c.beginPath();
+      this.list.forEach(function (l, i) {
+        for (var q = 0; q < (o.each || 1); q++) {
+          var span = l.T + tail, now = (t * (o.speed || 1) + (rnd(i * 7.3 + q * 31 + (o.seed || 0)) + q / (o.each || 1)) * span) % span, a = now - tail * (N - k) / N, b = now - tail * (N - k - 1) / N;
+          if (b <= 0 || a >= l.T) continue; var p = at(l, clamp(a, 0, l.T)), m = at(l, clamp((a + b) / 2, 0, l.T)), r = at(l, clamp(b, 0, l.T));
+          c.moveTo(X + p[0] * S, Y - p[1] * S); c.lineTo(X + m[0] * S, Y - m[1] * S); c.lineTo(X + r[0] * S, Y - r[1] * S);
+        }
+      });
+      c.globalAlpha = (o.alpha || 1) * Math.pow((k + 1) / N, 1.7); c.strokeStyle = o.color || '#dfe8ff'; c.lineWidth = k2 * mix(.55, 1, k / (N - 1)); c.stroke();
+    }
+    c.globalAlpha = 1; return self;
+  };
+
+  /* ---------- lines that bend round a ball, as air or water does ---------- */
+  function flow(o) {
+    function vel(x, y) { var r2 = x * x + y * y, a = x / r2, b = -y / r2; return [1 - (a * a - b * b), 2 * a * b]; }
+    var list = [], n = o.lines, i, k;
+    for (i = 0; i < n; i++) {
+      var x = -o.left, y = mix(o.low, o.high, i / (n - 1)), ds = .055, xs = [], ys = [], ts = [], T = 0, last = null;
+      for (k = 0; k < 420; k++) {
+        xs.push(x); ys.push(y);
+        var v = vel(x, y), s = Math.hypot(v[0], v[1]) || 1e-6, u = vel(x + v[0] / s * ds / 2, y + v[1] / s * ds / 2), w = Math.hypot(u[0], u[1]) || 1e-6;
+        if (last) T += Math.hypot(x - last[0], y - last[1]) / clamp(s, .22, 2.6);
+        ts.push(T); last = [x, y]; if (x > o.right) break; x += u[0] / w * ds; y += u[1] / w * ds;
+      }
+      list.push({ x: xs, y: ys, t: ts, T: T });
+    }
+    return new Lines(list);
+  }
+  var kept = {}; GF.lines = function (o) { var k = JSON.stringify(o); return kept[k] || (kept[k] = flow(o)); };
+
+  /* ---------- the navy the drawings sit on: a soft glow and a fine grid, as in a technical drawing ---------- */
+  GF.ground = function (c, W, H, gx, gy, step) {
+    c.fillStyle = C.deep; c.fillRect(0, 0, W, H);
+    var r = Math.max(W, H) * .78, g = c.createRadialGradient(gx, gy, 0, gx, gy, r); g.addColorStop(0, 'rgba(36,81,199,.78)'); g.addColorStop(.45, 'rgba(29,66,166,.4)'); g.addColorStop(1, 'rgba(36,81,199,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+    if (!step) return; c.beginPath(); for (var x = (gx % step) - step; x < W + step; x += step) { c.moveTo(Math.round(x) + .5, 0); c.lineTo(Math.round(x) + .5, H); } for (var y = (gy % step) - step; y < H + step; y += step) { c.moveTo(0, Math.round(y) + .5); c.lineTo(W, Math.round(y) + .5); }
+    c.strokeStyle = 'rgba(255,255,255,.045)'; c.lineWidth = 1; c.stroke();
+  };
+  /* light around a round thing */
+  GF.glow = function (c, x, y, r, R, color, a) { var g = c.createRadialGradient(x, y, r * .9, x, y, R); g.addColorStop(0, 'rgba(' + color + ',' + a + ')'); g.addColorStop(.18, 'rgba(' + color + ',' + a * .6 + ')'); g.addColorStop(.42, 'rgba(' + color + ',' + a * .27 + ')'); g.addColorStop(.7, 'rgba(' + color + ',' + a * .08 + ')'); g.addColorStop(1, 'rgba(' + color + ',0)'); c.fillStyle = g; c.beginPath(); c.arc(x, y, R, 0, 7); c.fill(); };
+  /* lines fade towards the sides of the frame */
+  function fade(c, W, a, color) { var g = c.createLinearGradient(0, 0, W, 0), k = color || '138,171,255'; g.addColorStop(0, 'rgba(' + k + ',0)'); g.addColorStop(.14, 'rgba(' + k + ',' + a + ')'); g.addColorStop(.86, 'rgba(' + k + ',' + a + ')'); g.addColorStop(1, 'rgba(' + k + ',' + a * .15 + ')'); return g; }
+  GF.fade = fade;
+
+  /* words over several lines, and a box with round corners */
+  GF.wrap = function (c, text, max) { var o = ['']; text.split(' ').forEach(function (x) { var i = o.length - 1, n = o[i] ? o[i] + ' ' + x : x; if (o[i] && c.measureText(n).width > max) o.push(x); else o[i] = n; }); return o; };
+  GF.box = function (c, x, y, w, h, r) { r = Math.max(0, Math.min(r, w / 2, h / 2)); c.beginPath(); c.moveTo(x + r, y); c.arcTo(x + w, y, x + w, y + h, r); c.arcTo(x + w, y + h, x, y + h, r); c.arcTo(x, y + h, x, y, r); c.arcTo(x, y, x + w, y, r); c.closePath(); };
+})();
+/* own.js
+   The opening for a topic: the words as large as they fit, above lines that bend round a ball. t = seconds. */
+(function () {
+  'use strict';
+  var GF = window.GF, C = GF.C, seg = GF.seg, out = GF.out, io = GF.io;
+
+  /* ---------- the opening for any topic ---------- */
+  GF.own = function (c, W, H, t, text) {
+    GF.ground(c, W, H, W * .5, H * .74, Math.round(W / 7)); var S = W * .2, X = W * .5, Y = H * .8, L = GF.lines({ lines: 37, low: -2.2, high: 7.4, left: 3.4, right: 3 }), p = io(seg(t, 0, 1.3)), i;
+    var zoom = 1 + .05 * out(seg(t, 0, 5)); c.save(); c.translate(W / 2, H / 2); c.scale(zoom, zoom); c.translate(-W / 2, -H / 2);
+    c.save(); c.beginPath(); c.rect(-W, -H, W * (1 + 1.05 * p), H * 3); c.clip(); L.path(c, X, Y, S); c.strokeStyle = GF.fade(c, W, .34); c.lineWidth = 1; c.stroke(); L.comets(c, X, Y, S, t + 2, { tail: 1, each: 1, width: 1.7, alpha: .8 * seg(t, .4, 1.2) }); c.restore();
+    var r = S * .93 * out(seg(t, .1, 1)); if (r > 0) { c.save(); GF.glow(c, X, Y, r, r * 2, '92,130,240', .75); var g = c.createRadialGradient(X - r * .4, Y - r * .5, r * .05, X, Y, r * 1.15); g.addColorStop(0, '#6d93fb'); g.addColorStop(.5, C.blue); g.addColorStop(1, '#132f82'); c.fillStyle = g; c.beginPath(); c.arc(X, Y, r, 0, 7); c.fill(); c.restore(); }
+    /* the topic, as large as it fits */
+    var d = c.createLinearGradient(0, 0, 0, H * .62); d.addColorStop(0, 'rgba(10,27,71,.75)'); d.addColorStop(.75, 'rgba(10,27,71,.6)'); d.addColorStop(1, 'rgba(10,27,71,0)'); c.fillStyle = d; c.fillRect(-W, -H * .2, W * 3, H * .82);
+    var z = W * .215, words = text.split(' '), rows; function font(it) { c.font = (it ? 'italic ' : '') + '400 ' + z + 'px ' + GF.SERIF; if ('letterSpacing' in c) c.letterSpacing = -.03 * z + 'px'; }
+    for (; z > W * .07; z *= .95) { font(); rows = GF.wrap(c, text, W * .84); if (rows.length * z * 1.04 < H * .5 && words.every(function (w) { return c.measureText(w).width < W * .84; })) break; }
+    font(true); var wide = Math.max.apply(null, words.map(function (w) { return c.measureText(w).width; })); if (wide > W * .84) { z *= W * .84 / wide; font(); rows = GF.wrap(c, text, W * .86); }
+    var y = H * .1 + z * .86, n = 0, lag = Math.min(.16, 1.3 / words.length); c.textAlign = 'left'; c.textBaseline = 'alphabetic';
+    rows.forEach(function (row, k) { var x = W * .08; row.split(' ').forEach(function (w) { var last = n === words.length - 1, e = out(seg(t, .25 + n * lag, .25 + n * lag + .6)), base = y + k * z * 1.04; n++; font(last); var ww = c.measureText(w).width; c.save(); c.beginPath(); c.rect(x - z * .1, base - z * .92, ww + z * .3, z * 1.22); c.clip(); if (last) { c.fillStyle = 'rgba(138,171,255,.3)'; c.fillRect(x, base + z * .02, ww * out(seg(t, .9 + n * lag, 1.6 + n * lag)), z * .13); } c.fillStyle = last ? '#a9c4ff' : '#fff'; c.fillText(w, x, base + (1 - e) * z * 1.15); c.restore(); font(); x += c.measureText(w + ' ').width - (last ? 0 : 0); }); });
+    if ('letterSpacing' in c) c.letterSpacing = '0px'; c.restore();
+  };
+})();
+/* tracks.js
+   The layers under the video, on one line of time: voice, pictures, movement, captions and music.
+   The numbers are measured in the real video "Dreams". */
+(function () {
+  'use strict';
+  var GF = window.GF, C = GF.C, seg = GF.seg, io = GF.io, mix = GF.mix, rnd = GF.rnd, clamp = GF.clamp;
+  var D = GF.DREAMS = {
+    len: 46.63,
+    /* where a new scene starts */
+    cuts: [0, 4.87, 8.37, 11.8, 16.33, 22.93, 25.83, 28.57, 35.7, 40.43, 46.63],
+    /* how loud the voice is, 8 times a second; how much moves, every .3 seconds; how loud the music is, 4 times a second. 0 to 9 */
+    voice: '0478451741766556577400055854656130000005776957775641064283363300000567974104855643757471100000397585305957775427475410448334300000082955575674127816446231000000115697566475152762000011685584105286455841000017758526628535674100001589575655351837620063853554655300100006783685674263000001684547731743754300267755454737310000007489742855400547465305742740000005948510011100000',
+    move: '112234322135775399744566547895778995553211122333443321133333344444444444476126544543432466579864358986322233221124699643333333333443444222345432233334432256',
+    music: '647748897827667540056869856778610386755778754336686777868837775214459884757661024755886672046571789941275775688521656988665386579822246587873027387567616799875011466795477878751266943321',
+    /* the lines that are said, filled in from the page */
+    said: []
+  };
+  var L = D.len;
+  function read(row, rate, t) { var i = clamp(t * rate - .5, 0, row.length - 1), a = Math.floor(i), b = Math.min(row.length - 1, a + 1); return mix(+row[a], +row[b], i - a) / 9; }
+  function moves(t) { return (read(D.move, 1 / .3, t - .3) + 2 * read(D.move, 1 / .3, t) + read(D.move, 1 / .3, t + .3)) / 4; }
+  /* captions come in small groups of words */
+  D.fill = function (rows) {
+    D.said = rows.map(function (r) {
+      var w = r.text.split(' '), all = r.text.length + 1, at = 0, groups = [], now = 0;
+      w.forEach(function (x, i) { now += x.length + 1; if (/[,.]$/.test(x) || now > 11 || i === w.length - 1) { groups.push([mix(r.a, r.b, at / all), mix(r.a, r.b, (at + now) / all)]); at += now; now = 0; } });
+      return { a: r.a, b: r.b, groups: groups };
+    });
+  };
+  /* for a topic that a visitor types: small frames of the drawing, next to each other */
+  function strip(b, dpr, paint) {
+    var cv = document.createElement('canvas'), c = cv.getContext('2d'), n = Math.max(1, Math.round(b.w / Math.max(20, b.h * .82))), th = b.w / n, i, fw = 90, fh = 160, f = document.createElement('canvas'); cv.width = Math.max(1, Math.round(b.w * dpr)); cv.height = Math.max(1, Math.round(b.h * dpr)); f.width = fw * dpr; f.height = fh * dpr; var g = f.getContext('2d');
+    for (i = 0; i < n; i++) { g.setTransform(dpr, 0, 0, dpr, 0, 0); paint(g, fw, fh, (i + .5) / n); var ch = fw * b.h / th, sy = clamp(fh * .37 - ch / 2, 0, Math.max(0, fh - ch)); c.drawImage(f, 0, sy * dpr, fw * dpr, ch * dpr, i * th * dpr, 0, th * dpr, b.h * dpr); }
+    return cv;
+  }
+  function diamond(c, x, y, r) { c.beginPath(); c.moveTo(x, y - r); c.lineTo(x + r, y); c.lineTo(x, y + r); c.lineTo(x - r, y); c.closePath(); }
+
+  /* beds: the four empty strips on the page, measured. made: how far each one is. o.own: a topic of the visitor, so only an opening */
+  GF.tracks = function (c, beds, t, made, o) {
+    var own = o.own, OWN = 6.4, now = t >= 0 ? t : -1, small = beds[0] && beds[0].w < 420;
+    beds.forEach(function (b, i) {
+      var x = function (s) { return b.x + s / L * b.w; }, m = made[i], k, full = own ? b.x + b.w * .27 : b.x + b.w; if (m <= 0) return;
+      c.save(); if (i !== 1 || own) { c.beginPath(); c.rect(b.x - 6, b.y - 4, (full - b.x) * io(m) + (m >= 1 ? 12 : 6), b.h + 8); c.clip(); }
+      if (i === 0) { /* voiceover */
+        var step = small ? 3.4 : 4.4, mid = b.y + b.h / 2; c.lineCap = 'round'; c.lineWidth = small ? 1.6 : 2;
+        [0, 1].forEach(function (done) {
+          c.beginPath();
+          for (k = b.x + 2; k < full - 1; k += step) { var s = (k - b.x) / b.w * L; if ((s <= now) !== !!done) continue; var a = own ? Math.abs(Math.sin(k * .19)) * (.45 + .55 * rnd(Math.round(k))) * (1 - seg(k, full - 26, full - 8)) : read(D.voice, 8, s) * (.78 + .22 * rnd(Math.round(k * 3))), h = Math.max(.6, a * b.h * .43); c.moveTo(k, mid - h); c.lineTo(k, mid + h); }
+          c.strokeStyle = done ? '#ffffff' : 'rgba(138,171,255,.78)'; c.stroke();
+        });
+      } else if (i === 1) { /* visuals: the scenes, each with frames from the video */
+        if (own) {
+          var bx = { x: b.x, y: b.y, w: full - b.x, h: b.h }, key = own + Math.round(bx.w) + 'x' + Math.round(b.h);
+          if (!o.keep[key]) o.keep[key] = strip(bx, o.dpr, function (g, W, H, p) { GF.own(g, W, H, 1 + p * 3, own); });
+          GF.box(c, bx.x, bx.y, bx.w, bx.h, 7); c.save(); c.clip(); c.drawImage(o.keep[key], bx.x, bx.y, bx.w, bx.h); c.restore(); GF.box(c, bx.x + .5, bx.y + .5, bx.w - 1, bx.h - 1, 6.5); c.strokeStyle = 'rgba(138,171,255,.5)'; c.lineWidth = 1; c.stroke();
+        } else D.cuts.slice(0, -1).forEach(function (a, n) {
+          var e = D.cuts[n + 1], gap = small ? 1.5 : 3, X = x(a) + (n ? gap / 2 : 0), w = x(e) - x(a) - (n ? gap / 2 : 0) - (n < D.cuts.length - 2 ? gap / 2 : 0), p = io(clamp(m * 11 - n)), hot = now >= a && now < e, th = b.h * 72 / 88, q; if (p <= 0) return;
+          c.save(); c.globalAlpha = p; c.translate(0, (1 - p) * 7); GF.box(c, X, b.y, w, b.h, Math.min(small ? 4 : 7, w / 2)); c.fillStyle = '#0c2159'; c.fill(); c.save(); c.clip();
+          if (o.frames && o.frames.naturalWidth) for (q = 0; q * th < w; q++) { var f = clamp(Math.floor(a + (q + .5) * th / b.w * L), Math.ceil(a - .1), Math.floor(e - .55)); c.drawImage(o.frames, clamp(f, 0, 46) * 72, 0, 72, 88, X + q * th, b.y, th + .5, b.h); }
+          if (now >= 0 && !hot) { c.fillStyle = now >= e ? 'rgba(10,27,71,.18)' : 'rgba(10,27,71,.42)'; c.fillRect(X, b.y, w, b.h); }
+          c.restore(); GF.box(c, X + .5, b.y + .5, w - 1, b.h - 1, Math.min(small ? 3.5 : 6.5, w / 2)); c.strokeStyle = hot ? '#fff' : 'rgba(138,171,255,.45)'; c.lineWidth = hot ? 1.6 : 1; c.stroke(); c.restore();
+        });
+      } else if (i === 2) { /* animations: how much moves, with a mark where a scene starts */
+        var Y = function (s) { return b.y + b.h * mix(.88, .16, own ? .2 + .62 * io(seg(s, 0, .45)) * (1 - .3 * io(seg(s, .6, 1))) : clamp(moves(s) * 1.05)); }, end = own ? 1 : L, go = own ? function (s) { return b.x + s * (full - b.x); } : x, d = end / 200;
+        c.beginPath(); for (k = 0; k <= end + .001; k += d) { if (k) c.lineTo(go(k), Y(k)); else c.moveTo(go(k), Y(k)); }
+        c.strokeStyle = C.signal; c.lineWidth = 1.6; c.lineJoin = 'round'; c.stroke();
+        c.lineTo(full, b.y + b.h); c.lineTo(b.x, b.y + b.h); c.closePath(); var g = c.createLinearGradient(0, b.y, 0, b.y + b.h); g.addColorStop(0, 'rgba(92,130,240,.42)'); g.addColorStop(1, 'rgba(92,130,240,0)'); c.fillStyle = g; c.fill();
+        (own ? [0, .45, 1] : D.cuts).forEach(function (s) { var near = now >= 0 && Math.abs(now - s) < .3, r = (small ? 3 : 4) * (near ? 1.4 : 1), X = clamp(go(s), b.x + r + 1, full - r - 1), on = now >= s; diamond(c, X, Y(s), r); c.fillStyle = on ? '#fff' : '#12296b'; c.fill(); c.strokeStyle = on ? '#fff' : C.signal; c.lineWidth = 1.4; c.stroke(); });
+      } else { /* finishing touches: captions above, music below */
+        var hh = b.h * .38;
+        if (own) { GF.box(c, b.x, b.y, full - b.x, hh, 4); c.fillStyle = 'rgba(138,171,255,.6)'; c.fill(); }
+        else D.said.forEach(function (r) { r.groups.forEach(function (q) { var X = x(q[0]) + .75, w = x(q[1]) - x(q[0]) - 1.5, hot = now >= q[0] && now < q[1]; if (w < 1) return; GF.box(c, X, b.y, w, hh, Math.min(4, w / 2)); c.fillStyle = hot ? '#fff' : now >= q[1] ? 'rgba(138,171,255,.85)' : 'rgba(138,171,255,.42)'; c.fill(); }); });
+        var base = b.y + b.h * .78, amp = function (k) { return own ? b.h * .17 * (.35 + .65 * Math.abs(Math.sin((k - b.x) * .09))) : b.h * (.03 + .17 * read(D.music, 4, (k - b.x) / b.w * L)); };
+        c.beginPath(); for (k = b.x; k <= full; k += 2) { if (k === b.x) c.moveTo(k, base - amp(k)); else c.lineTo(k, base - amp(k)); } for (; k >= b.x; k -= 2) c.lineTo(Math.min(k, full), base + amp(k)); c.closePath(); c.fillStyle = 'rgba(92,130,240,.8)'; c.fill();
+        if (now >= 0) { c.save(); c.beginPath(); c.rect(b.x, b.y + hh, x(now) - b.x, b.h - hh + 4); c.clip(); c.beginPath(); for (k = b.x; k <= full; k += 2) { if (k === b.x) c.moveTo(k, base - amp(k)); else c.lineTo(k, base - amp(k)); } for (; k >= b.x; k -= 2) c.lineTo(Math.min(k, full), base + amp(k)); c.closePath(); c.fillStyle = '#c9d8ff'; c.fill(); c.restore(); }
+      }
+      c.restore();
+      if (own && m >= 1) { c.save(); GF.box(c, full + 4, b.y + .5, b.x + b.w - full - 4.5, b.h - 1, 7); c.setLineDash([4, 4]); c.strokeStyle = 'rgba(138,171,255,.38)'; c.lineWidth = 1; c.stroke(); c.restore(); }
+    });
+    if (now < 0 || !beds.length) return;
+    var f = beds[0], l = beds[beds.length - 1], X = Math.round(f.x + clamp(own ? now / OWN * .27 : now / L) * f.w) + .5, top = f.y - 10; c.strokeStyle = '#fff'; c.lineWidth = 1.5; c.beginPath();
+    /* on a phone the names stand above the lanes, so the line leaves them alone */
+    if (f.x < 60) { beds.forEach(function (b) { c.moveTo(X, b.y - 5); c.lineTo(X, b.y + b.h + 5); }); c.stroke(); return; }
+    c.moveTo(X, top); c.lineTo(X, l.y + l.h + 6); c.stroke(); c.beginPath(); c.moveTo(X - 5, top - 4); c.lineTo(X + 5, top - 4); c.lineTo(X + 5, top + 1.5); c.lineTo(X, top + 7); c.lineTo(X - 5, top + 1.5); c.closePath(); c.fillStyle = '#fff'; c.fill();
+  };
+})();
+/* page.js
+   Runs the page: the settings, the videos, the topic box and what arrives while you scroll.
+   Nothing is sent or saved, and nothing comes from anywhere else. */
+(function () {
+  'use strict';
+  var GF = window.GF, root = document.getElementById('gf');
+  if (!root) return;
+  var calm = root.classList.contains('gf-calm'), set = root.dataset, clamp = GF.clamp, seg = GF.seg;
+  function one(q, el) { return (el || root).querySelector(q); }
+  function all(q, el) { return Array.prototype.slice.call((el || root).querySelectorAll(q)); }
+
+  /* ================= the settings, from the top of the page ================= */
+  ['brand', 'product', 'price'].forEach(function (k) { if (set[k]) all('[data-gf-' + k + ']').forEach(function (e) { e.textContent = set[k]; }); });
+  ['needs', 'company', 'refund'].forEach(function (k) { all('[data-gf-' + k + ']').forEach(function (e) { if ((set[k] || '').trim()) e.textContent = set[k].trim(); else e.innerHTML = '<span class="gf-todo">' + e.innerHTML + '</span>'; }); });
+  var title = document.querySelector('title[data-gf-title]');
+  if (title && set.product && set.brand) title.textContent = set.product + ' by ' + set.brand;
+  var link = (set.link || '').trim(), price = /[1-9]/.test(set.price || ''), open = one('[data-gf-open]');
+  if (!link || !price) { open.hidden = false; open.innerHTML = '<span class="gf-todo">' + (price ? 'The payment link isn’t filled in yet.' : link ? 'The price isn’t filled in yet.' : 'The price and the payment link aren’t filled in yet.') + '</span>'; }
+  all('[data-gf-buy]').forEach(function (a) { if (link) a.href = link; else a.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); });
+
+  /* a longer name gets smaller letters, and a very long one goes over two lines, so it always fits */
+  function fit() {
+    var name = one('.gf-header .gf-brand-name'), big = one('[data-gf-big]'), w;
+    name.style.cssText = ''; var bar = one('.gf-header-in'), room = bar.getBoundingClientRect().right - parseFloat(getComputedStyle(bar).paddingRight) - one('.gf-btn', bar).offsetWidth - 14 - name.getBoundingClientRect().left; w = name.scrollWidth;
+    if (w > room) { var size = Math.floor(parseFloat(getComputedStyle(name).fontSize) * room / w * 10) / 10; name.style.fontSize = Math.max(14, size) + 'px'; if (size < 14) { name.style.whiteSpace = 'normal'; name.style.maxWidth = Math.floor(room) + 'px'; } }
+    big.parentNode.style.fontSize = '100px'; w = big.offsetWidth; big.parentNode.style.fontSize = Math.min(236, 100 * root.clientWidth * .985 / w) + 'px';
+  }
+  fit(); addEventListener('resize', fit); if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+
+  /* ================= the bar at the top, and links inside the page ================= */
+  var head = one('[data-gf-header]');
+  function bar() { head.classList.toggle('gf-stuck', root.getBoundingClientRect().top < -24); }
+  addEventListener('scroll', bar, { passive: true }); bar();
+  all('a[href^="#gf"]').forEach(function (a) { a.addEventListener('click', function (e) { var id = a.getAttribute('href').slice(1), to = document.getElementById(id); if (!to) return; e.preventDefault(); if (id === 'gf') scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' }); else to.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' }); }); });
+
+  /* ================= what arrives when it comes into view ================= */
+  function seen(el, part, fn) {
+    if (!('IntersectionObserver' in window)) { fn(); return; }
+    var io = new IntersectionObserver(function (e) { if (e[e.length - 1].isIntersecting) { io.disconnect(); fn(); } }, { threshold: part, rootMargin: '0px 0px -7% 0px' }); io.observe(el);
+  }
+  all('[data-gf-in]').forEach(function (e) { seen(e, e.matches('.gf-chart, .gf-pack') ? .3 : e.matches('.gf-whole') ? .45 : e.matches('.gf-answer') ? .8 : .1, function () { e.classList.add('gf-seen'); if (e.matches('.gf-pack')) setTimeout(function () { e.classList.add('gf-open'); }, 1700); }); });
+
+  /* ================= the videos =================
+     First the picture. Then the video without sound, if things may move and it's in view. After a press: from the start, with sound.
+     Only what plays gets loaded, and only one video has sound at a time. */
+  var web = /^http/.test(location.protocol), lean = !!(navigator.connection && navigator.connection.saveData), players = [], loudest = null, big = null;
+  /* this website sends a video in one go. iPhone and Safari then refuse it, and Chrome can't jump to another moment, so the small pieces go first where they can play. The MP4 is there for all other browsers, and for the page opened as a file */
+  var pieces = web && !!document.createElement('video').canPlayType('application/vnd.apple.mpegurl');
+  function from(mp4, hls) { return [pieces && hls, mp4].filter(Boolean); }
+  function clip(slot, list, name) { /* no name: a video without sound */
+    var v = document.createElement('video'), n = 0;
+    v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
+    if (name) v.setAttribute('aria-label', name); else { v.muted = v.defaultMuted = true; v.setAttribute('aria-hidden', 'true'); v.tabIndex = -1; v.disablePictureInPicture = true; }
+    v.start = function () { v.wants = true; var p = v.play(); if (p) p.catch(function () {}); };
+    v.stop = function () { v.wants = false; v.pause(); };
+    v.drop = function () { n = list.length; v.over = true; v.wants = false; v.pause(); v.removeAttribute('src'); v.load(); v.remove(); };
+    function next() { if (v.over) return; if (n < list.length) { v.src = list[n++]; if (v.wants) v.start(); } else { v.over = true; if (v.lost) v.lost(); } }
+    v.addEventListener('error', next); v.addEventListener('playing', function () { v.classList.add('gf-on'); });
+    slot.insertBefore(v, one('.gf-over', slot)); next(); return v;
+  }
+  /* who may move now, and on a phone the bar at the top makes room while somebody watches */
+  function tell() { players.forEach(function (p) { p.quiet(); }); root.classList.toggle('gf-watch', !!(loudest && loudest.fills && loudest.loud && !loudest.loud.paused)); }
+  /* what plays with sound comes fully into the screen */
+  function fill(el) {
+    var r = el.getBoundingClientRect(), h = innerHeight, top = innerWidth < 700 ? 8 : 84; if (r.top >= top && r.bottom <= h - 8) return;
+    scrollBy({ top: r.top - (r.height > h - top - 8 ? h - 8 - r.height : Math.max(top, (h - r.height) / 2)), behavior: calm ? 'auto' : 'smooth' });
+  }
+  function floats(v) { return document.pictureInPictureElement === v || v.webkitPresentationMode === 'picture-in-picture' || document.fullscreenElement === v; }
+  function cant(slot) { var no = document.createElement('p'); no.className = 'gf-cant'; no.setAttribute('role', 'alert'); no.textContent = 'This video can’t play here. Open the page in Chrome or Safari.'; slot.appendChild(no); }
+  function player(slot, o) {
+    var btn = one('[data-gf-play]', slot), word = one('span', btn), said = word.textContent, P = { slot: slot, near: false, ready: false, soft: null, loud: null, fills: o.fills };
+    var full = from(btn.getAttribute('href'), slot.dataset.hls), small = o.same ? full : from(slot.dataset.quiet, slot.dataset.quietHls);
+    P.quiet = function () {
+      if (P.loud || !P.ready) return;
+      if (calm || lean || !P.near || loudest && loudest !== P && loudest.loud && (loudest === big || !loudest.loud.paused)) { if (P.soft) P.soft.stop(); return; }
+      if (!P.soft) { P.soft = clip(slot, small); P.soft.loop = true; P.soft.lost = function () { P.soft.remove(); P.soft = null; P.ready = false; }; if (o.soft) o.soft(P.soft); }
+      P.soft.start();
+    };
+    P.play = function () {
+      var v; if (P.loud) { P.loud.start(); return; }
+      if (o.large && big && innerWidth > 699) { o.large(); big.open(slot, full, o.name); return; }
+      /* another video goes back to its picture. If that makes the page shorter, this one stays where it was on the screen */
+      var y = slot.getBoundingClientRect().top; if (loudest && loudest !== P) loudest.hush(); loudest = P; y = slot.getBoundingClientRect().top - y; if (y) scrollBy({ top: y, behavior: 'instant' });
+      var no = one('.gf-cant', slot); if (no) no.remove();
+      function on() { v.removeEventListener('playing', on); if (P.loud !== v) return; slot.classList.remove('gf-wait'); word.textContent = said; slot.classList.add('gf-loud'); v.controls = true; if (P.soft) { P.soft.drop(); P.soft = null; } if (document.activeElement === btn) v.focus({ preventScroll: true }); tell(); }
+      if (o.same && P.soft) { /* the same video, now with sound */
+        v = P.loud = P.soft; P.soft = null; v.muted = v.defaultMuted = false; v.loop = false; v.removeAttribute('aria-hidden'); v.removeAttribute('tabindex'); v.disablePictureInPicture = false; v.setAttribute('aria-label', o.name);
+        try { v.currentTime = 0; } catch (e) {} if (!v.classList.contains('gf-on')) { slot.classList.add('gf-wait'); word.textContent = 'One moment'; v.addEventListener('playing', on); } else on();
+      } else { v = P.loud = clip(slot, full, o.name); if (o.soft && o.same) o.soft(v); slot.classList.add('gf-wait'); word.textContent = 'One moment'; v.addEventListener('playing', on); }
+      v.lost = function () { P.hush(true); cant(slot); };
+      ['play', 'pause', 'ended'].forEach(function (n) { v.addEventListener(n, tell); });
+      v.start(); if (o.play) o.play(v);
+    };
+    /* back to the picture. The video at the top only pauses, so it can go on where it was */
+    P.hush = function (all) {
+      var v = P.loud; if (!v) return; if (o.same && !all) { v.stop(); return; }
+      P.loud = null; slot.classList.remove('gf-loud', 'gf-wait'); word.textContent = said; v.drop(); if (loudest === P) loudest = null; if (o.hush) o.hush(); tell();
+    };
+    btn.setAttribute('role', 'button'); btn.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); btn.click(); } });
+    btn.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); P.play(); });
+    slot.addEventListener('click', function (e) { if (!P.loud && !(o.shut && o.shut())) { e.preventDefault(); P.play(); } });
+    /* scrolled out of view: then it pauses. It looks again half a second later, because while the page is still moving to a video it can seem out of view for a moment */
+    function gone() { var v = P.loud, b = slot.getBoundingClientRect(); if (v && !v.paused && !floats(v) && (b.bottom < 1 || b.top > innerHeight - 1)) v.stop(); }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (e) { var r = e[e.length - 1]; P.near = r.isIntersecting && r.intersectionRatio > .15; if (!r.isIntersecting && P.loud) setTimeout(gone, 500); P.quiet(); }, { threshold: [0, .16, .3] }).observe(slot);
+    players.push(P); return P;
+  }
+
+  /* ---------- on a wide screen an example opens large, in the middle ---------- */
+  function large() {
+    var box = one('[data-gf-stage]'), slot = one('.gf-film', box), S = { loud: null }; if (!box.showModal) return;
+    S.open = function (from, list, name) {
+      var a = from.getBoundingClientRect(), b, v, on; if (loudest) loudest.hush(); loudest = S;
+      slot.insertBefore(one('img', from).cloneNode(), slot.firstChild); box.setAttribute('aria-label', name); box.showModal(); b = slot.getBoundingClientRect();
+      if (!calm && slot.animate) slot.animate([{ transformOrigin: '0 0', transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + a.width / b.width + ')' }, { transformOrigin: '0 0', transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.2,.75,.2,1)' });
+      v = S.loud = clip(slot, list, name); v.controls = true; v.lost = function () { cant(slot); };
+      v.addEventListener('playing', on = function () { v.removeEventListener('playing', on); slot.classList.add('gf-loud'); v.focus({ preventScroll: true }); }); v.start(); tell();
+    };
+    S.hush = function () { box.close(); };
+    box.addEventListener('close', function () { if (S.loud) S.loud.drop(); S.loud = null; slot.classList.remove('gf-loud'); all('img, .gf-cant', slot).forEach(function (e) { e.remove(); }); if (loudest === S) loudest = null; tell(); });
+    box.addEventListener('click', function (e) { if (!slot.contains(e.target)) box.close(); });
+    box.addEventListener('wheel', function (e) { e.preventDefault(); }, { passive: false });
+    big = S;
+  }
+
+  /* ---------- the video at the top ---------- */
+  function top() {
+    var slot = one('[data-gf-film="page"]'), btn = one('[data-gf-play]', slot), below = one('[data-gf-below]'), mp4 = (set.video || '').trim(), hls = (set.videoHls || '').trim();
+    if (!mp4 && !hls) { btn.remove(); return; }
+    btn.setAttribute('href', mp4 || hls); slot.dataset.hls = hls;
+    /* when it says "Get access below." and points down, the button underneath lights up */
+    var ends = false, P = player(slot, { same: true, fills: true, name: 'The video', play: function () { fill(slot); }, soft: function (v) { v.addEventListener('timeupdate', function () {
+      var end = !v.over && v.duration > 30 && v.currentTime > v.duration - 2.9; if (end === ends) return; ends = end; slot.classList.toggle('gf-ends', end); below.classList.toggle('gf-lit', end);
+      var low = below.getBoundingClientRect().bottom + 20 - innerHeight; if (end && P.loud === v && !calm && low > 0 && P.near && !floats(v)) scrollBy({ top: low, behavior: 'smooth' });
+    }); } });
+    function go() { setTimeout(function () { P.ready = true; P.quiet(); }, 350); }
+    if (document.readyState === 'complete') go(); else addEventListener('load', go);
+  }
+
+  /* ---------- the three examples: the line gets typed, then its video wakes up ---------- */
+  function examples() {
+    all('[data-gf-example]').forEach(function (box, i) {
+      var line = one('[data-gf-typed]', box), text = line.textContent, slot = one('.gf-film', box), timer, P;
+      function open(on) { /* on a phone the small picture grows to the full width */
+        var a = slot.getBoundingClientRect(); box.classList.toggle('gf-open', on); var b = slot.getBoundingClientRect(); if (a.width === b.width) return;
+        if (on) fill(slot);
+        if (!calm && slot.animate) slot.animate([{ transformOrigin: '0 0', transform: 'translate(' + (a.left - b.left) + 'px,' + (a.top - b.top) + 'px) scale(' + a.width / b.width + ')' }, { transformOrigin: '0 0', transform: 'none' }], { duration: 520, easing: 'cubic-bezier(.2,.75,.2,1)' });
+      }
+      function awake() { clearInterval(timer); line.textContent = text; box.classList.add('gf-woke'); box.classList.remove('gf-typing', 'gf-press'); P.ready = true; P.quiet(); }
+      function now() { if (!box.classList.contains('gf-woke')) awake(); }
+      P = player(slot, { name: one('h3', box).textContent + ': ' + text, large: now, fills: true, play: function () { now(); open(true); }, hush: function () { open(false); } });
+      P.wake = awake;
+      if (calm) { awake(); return; }
+      line.innerHTML = '<span></span><i></i>'; one('i', line).textContent = text; /* the words that still have to come keep their place */
+      seen(box, .3, function () {
+        if (box.classList.contains('gf-woke')) return; var n = 0, wait = innerWidth > 700 ? i * 14 : 2; box.classList.add('gf-typing');
+        timer = setInterval(function () {
+          if (wait-- > 0) return; n += 2; if (n < text.length) { if (line.children.length === 2) { line.children[0].textContent = text.slice(0, n); line.children[1].textContent = text.slice(n); } return; }
+          clearInterval(timer); line.textContent = text; box.classList.add('gf-press'); setTimeout(awake, 380);
+        }, 30);
+      });
+    });
+  }
+
+  /* ================= drawings: a canvas that only draws while it can be seen ================= */
+  var films = [], ticking = false, last = 0;
+  function film(cv, paint, o) {
+    var c = cv.getContext('2d'), f = { run: false, near: !('IntersectionObserver' in window), W: 0, H: 0, q: 1, n: 0, sum: 0, step: o.step };
+    f.fit = function () { var w = cv.clientWidth, h = cv.clientHeight; if (!w || !h) return; f.W = w; f.H = h; f.dpr = Math.min(window.devicePixelRatio || 1, 2) * f.q; cv.width = Math.round(w * f.dpr); cv.height = Math.round(h * f.dpr); if (o.resized) o.resized(); f.draw(); };
+    f.draw = function () { if (!f.W) return; c.setTransform(cv.width / f.W, 0, 0, cv.height / f.H, 0, 0); paint(c, f.W, f.H); };
+    f.play = function (on) { f.run = on; wake(); };
+    if ('ResizeObserver' in window) new ResizeObserver(f.fit).observe(cv); else addEventListener('resize', f.fit);
+    if (!f.near) new IntersectionObserver(function (e) { f.near = e[e.length - 1].isIntersecting; if (o.near) o.near(f.near); wake(); }).observe(o.watch || cv);
+    films.push(f); f.fit(); return f;
+  }
+  function wake() { if (!ticking && films.some(function (f) { return f.run && f.near; })) { ticking = true; last = 0; requestAnimationFrame(tick); } }
+  function tick(now) {
+    var dt = last ? Math.min(.05, (now - last) / 1000) : 0, any = false; last = now;
+    films.forEach(function (f) {
+      if (!f.run || !f.near) return; any = true; if (f.step) f.step(dt); f.draw();
+      /* an older phone gets fewer pixels, so it keeps moving smoothly. 30 frames a second is fine: phones do that to save power */
+      f.sum += dt; if (++f.n === 40) { if (f.sum / 40 > .04 && f.q > .55) { f.q *= .8; f.fit(); } f.n = 0; f.sum = 0; }
+    });
+    if (any && !document.hidden) requestAnimationFrame(tick); else ticking = false;
+  }
+  document.addEventListener('visibilitychange', wake);
+
+  /* ================= the folder: a sheet comes up when you point at its line ================= */
+  function folder() {
+    var items = all('[data-gf-item]'), sheets = all('[data-gf-sheet]');
+    function hot(n) { items.forEach(function (e, i) { e.classList.toggle('gf-hot', i === n); }); sheets.forEach(function (e, i) { e.classList.toggle('gf-hot', i === n); }); }
+    items.concat(sheets).forEach(function (e) { var i = Math.max(items.indexOf(e), sheets.indexOf(e)); e.addEventListener('pointerenter', function (p) { if (p.pointerType === 'mouse') hot(i); }); e.addEventListener('pointerleave', function () { hot(-1); }); });
+  }
+
+  /* ================= a topic goes in, and everything a video needs gets made =================
+     It shows the real video "Dreams": its line, its words, its scenes and its sound. Then the video plays, and everything follows it.
+     A topic that a visitor types gets a quick drawing of an opening. */
+  function desk() {
+    var box = one('[data-gf-desk]'), form = one('form', box), input = one('input', box), auto = one('.gf-auto', box), go = one('.gf-round', box), slot = one('.gf-reel', box), lines = all('[data-gf-line]', box), hook = one('mark', box), roll = one('[data-gf-roll]', box), steps = all('[data-gf-step]'), say = one('[data-gf-say]', box), beds = all('.gf-bed', box);
+    var D = GF.DREAMS, LEN = D.len, TOPIC = auto.textContent, HOOK = hook.textContent, HINT = say.textContent, AT = [.1, .6, 1.3, 2, 3.7, 4.5], MADE = 5.4, STILL = 2.6;
+    var s = { is: calm ? 'still' : 'type', k: 0, end: 0, own: '' }, keep = {}, room = [], pics = [], frames = new Image(), soft = null, bare = false, mine = false, tracks, reel, P, was = '';
+    var rows = lines.map(function (e) { var t = e.getAttribute('data-gf-line').split(' '); return { a: +t[0], b: +t[1], text: e.textContent }; }); D.fill(rows);
+    function rolling() { return soft && !soft.over && soft.classList.contains('gf-on') && s.film; }
+    function now() { return s.is === 'still' ? STILL : s.is === 'loud' ? (P.loud ? P.loud.currentTime : 0) : s.is === 'play' ? Math.min(LEN, rolling() ? soft.currentTime : s.k) : -1; }
+    function get() { /* the pictures load when somebody gets close */
+      if (pics.length) return; for (var i = 0; i < 10; i++) { pics[i] = new Image(); pics[i].src = 'assets/pictures/dreams-' + (i + 1) + '.webp'; } frames.onload = function () { if (tracks) tracks.draw(); }; frames.src = one('.gf-tracks').getAttribute('data-frames');
+    }
+    function empty(c, W, H) { GF.ground(c, W, H, W * .5, H * .5, Math.round(W / 7)); var m = W * .09, l = W * .07, p = [[m, m, 1, 1], [W - m, m, -1, 1], [m, H - m, 1, -1], [W - m, H - m, -1, -1]]; c.beginPath(); p.forEach(function (q) { c.moveTo(q[0] + l * q[2], q[1]); c.lineTo(q[0], q[1]); c.lineTo(q[0], q[1] + l * q[3]); }); c.strokeStyle = 'rgba(138,171,255,.55)'; c.lineWidth = 1; c.stroke(); }
+    function pic(c, W, H, i, zoom, x) { var m = pics[i]; if (!m || !m.naturalWidth) return; c.save(); c.beginPath(); c.rect(x || 0, 0, W, H); c.clip(); c.translate(W / 2 + (x || 0) * .4, H / 2); c.scale(zoom, zoom); c.drawImage(m, -W / 2, -H / 2, W, H); c.restore(); }
+    function scene(t) { var i = 9; while (i > 0 && t < D.cuts[i]) i--; return i; }
+
+    tracks = film(one('.gf-tracks canvas', box), function (c, W, H) {
+      var k = s.k, m = [0, 1, 2, 3].map(function (i) { return s.is === 'type' ? 0 : s.is === 'make' ? seg(k, AT[i + 2], AT[i + 2] + (i === 1 ? 1.75 : .95)) : s.is === 'own' ? seg(k, .5 + i * .3, 1.2 + i * .3) : 1; });
+      c.clearRect(0, 0, W, H); GF.tracks(c, room, s.is === 'own' ? (k > 2 ? Math.min(k - 2, 6.2) : -1) : now(), m, { own: s.is === 'own' ? s.own : '', keep: keep, frames: frames, dpr: tracks ? tracks.dpr : 1 });
+    }, { watch: box, near: function (on) { if (on) get(); if (!soft) return; if (!on) soft.stop(); else if (s.film && s.is === 'play') soft.start(); }, resized: function () { keep = {}; room = beds.map(function (b) { return { x: b.offsetLeft + 6, y: b.offsetTop + 5, w: b.offsetWidth - 12, h: b.offsetHeight - 10 }; }); } });
+    reel = film(one('canvas', slot), function (c, W, H) {
+      var k = s.k;
+      if (s.is === 'own') { GF.own(c, W, H, k, s.own); return; }
+      if (s.is === 'type') { empty(c, W, H); return; }
+      if (s.is === 'make') { /* first an empty frame, then the ten scenes one after another, then back to the first */
+        var q = (k - AT[3]) / .17, n = Math.floor(q); if (n < 0) { empty(c, W, H); return; }
+        if (n < 10) { if (n) pic(c, W, H, n - 1, 1); else empty(c, W, H); pic(c, W, H, n, 1, W * (1 - GF.out((q - n) * 1.25))); } else pic(c, W, H, 0, 1.05 - .05 * seg(k, AT[3] + 1.7, MADE)); return;
+      }
+      if (s.is === 'play') { var t = now(), i = scene(t); pic(c, W, H, i, 1.02 + .05 * seg(t, D.cuts[i], D.cuts[i + 1])); }
+    }, { watch: box, step: function (dt) {
+      s.k += dt; var k = s.k;
+      if (s.is === 'type' && !mine) {
+        var n = Math.floor(seg(k, .35, 2.15) * TOPIC.length); auto.textContent = TOPIC.slice(0, n); go.classList.toggle('gf-press', k > 2.4 && k < 2.57); if (k > 2.65) turn('make');
+      } else if (s.is === 'make') {
+        if (!soft && !lean && !bare && k > .5) { soft = clip(slot, from(slot.dataset.quiet, slot.dataset.quietHls)); soft.lost = function () { soft.remove(); soft = null; bare = true; }; }
+        if (k > MADE && (!soft || soft.readyState > 2 || k > MADE + 2.5)) turn('play');
+      } else if (s.is === 'play' && (rolling() ? soft.ended : now() >= LEN)) { s.end += dt; if (s.end > 2.4 && !mine) turn('type'); }
+      words(); tracks.draw();
+    } });
+    function turn(to) {
+      s.is = to; s.k = 0; s.end = 0; s.film = false;
+      if (soft) { if (to === 'play' && soft.readyState > 2) { s.film = true; soft.start(); } else { soft.stop(); soft.classList.remove('gf-on'); if (soft.currentTime) try { soft.currentTime = 0; } catch (e) {} } }
+      slot.classList.toggle('gf-draw', to !== 'still' && to !== 'loud'); slot.classList.toggle('gf-own', to === 'own'); words();
+    }
+    /* the words next to the video, and the six words in the sentence above */
+    function words() {
+      var k = s.k, t = now(), own = s.is === 'own', on = lines.map(function (e, i) { return s.is === 'type' ? 0 : s.is === 'make' ? +(k > (i ? AT[1] + (i - 1) * .16 : AT[0])) : own ? +!i : 1; }).join(''), at = own || s.is === 'make' ? 0 : -1, made = s.is === 'type' ? 0 : s.is === 'make' ? AT.filter(function (a) { return k > a; }).length : own ? 1 : 6;
+      rows.forEach(function (r, i) { if (t >= r.a - .12) at = i; });
+      var loud = own && (k > 2.4 || calm), key = [s.is, on, at, made, loud, s.own].join('|'); if (key === was) return; was = key;
+      hook.textContent = own ? s.own : HOOK; lines.forEach(function (e, i) { e.classList.toggle('gf-now', i === at); e.classList.toggle('gf-said', i < at); e.classList.toggle('gf-blank', on[i] === '0'); });
+      /* the script moves up with the voice */
+      var up = at > 1 ? Math.min(lines[at].offsetTop - lines[1].offsetTop, Math.max(0, roll.offsetHeight - roll.parentNode.clientHeight + 26)) : 0; roll.style.transform = up ? 'translateY(' + -up + 'px)' : ''; roll.parentNode.classList.toggle('gf-moved', up > 0);
+      steps.forEach(function (e, i) { e.classList.toggle('gf-made', i < made); }); slot.classList.toggle('gf-empty', made < 4 && !own);
+      say.textContent = own ? 'That’s just a quick drawing. The folder makes the whole video.' : HINT; say.classList.toggle('gf-loudly', loud);
+    }
+    function redraw() { words(); tracks.draw(); reel.draw(); }
+    P = player(slot, { name: 'Dreams, the whole video', shut: function () { return s.is === 'own'; }, play: function () { turn('loud'); auto.textContent = TOPIC; reel.play(true); }, hush: function () { if (s.is !== 'loud') return; if (calm) { reel.play(false); turn('still'); redraw(); } else { s.is = ''; turn('play'); } } });
+    P.start = function () { if (P.loud) return; if (!calm) { get(); if (!mine) turn('type'); reel.play(true); } else { reel.play(false); if (soft) { soft.drop(); soft = null; } auto.textContent = TOPIC; if (s.is !== 'own') turn('still'); else s.k = 4; redraw(); } };
+    if (calm) redraw(); else { auto.textContent = ''; turn('type'); redraw(); seen(box, .25, function () { if (!calm && !P.loud) { get(); reel.play(true); } }); }
+
+    input.addEventListener('focus', function () { mine = true; auto.hidden = true; });
+    input.addEventListener('blur', function () { if (input.value.trim()) return; setTimeout(function () { if (document.activeElement === input || input.value.trim()) return; mine = false; auto.hidden = false; if (P.loud) return; if (reel.run && !calm) { if (s.is === 'type' || s.is === 'own') turn('type'); } else { reel.play(false); auto.textContent = TOPIC; turn('still'); redraw(); } }, 500); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault(); var text = input.value.replace(/\s+/g, ' ').trim(), same = text.toLowerCase().replace(/[?.!]+$/, '') === TOPIC.toLowerCase().slice(0, -1);
+      if (!text) { if (mine) input.focus(); else if (reel.run && !calm) { auto.textContent = TOPIC; turn('make'); } return; }
+      /* "Make a video about ..." is what you type in Claude. The drawing only needs the topic */
+      var topic = text.replace(/^(please\s+)?(can you\s+)?(make|create)\s+(me\s+)?(a|an)\s+([\w-]+,?\s+){0,3}?(video|reel)\s+(about|on)\s+/i, ''); text = topic.charAt(0).toUpperCase() + topic.slice(1);
+      input.blur(); if (P.loud) P.hush(); s.own = same ? '' : text; keep = {};
+      if (calm) { reel.play(false); turn(same ? 'still' : 'own'); s.k = 4; redraw(); } else { turn(same ? 'make' : 'own'); reel.play(true); }
+      var b = slot.getBoundingClientRect(), h = innerHeight; if (b.top < 70 || b.bottom > h + b.height * .35) setTimeout(function () { form.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'start' }); }, 60);
+    });
+    return P;
+  }
+
+  /* ================= point at a line and see how many views that reel had ================= */
+  function chart() {
+    var box = one('.gf-bars'), bars = all('i', box), tip = one('.gf-tip', box), hot = -1;
+    function name(v) { return v >= 1e6 ? String(+(v / 1e6).toFixed(1)) + ' million views' : v.toLocaleString('en-US') + ' views'; }
+    function show(n) {
+      if (n === hot) return; if (hot >= 0) bars[hot].classList.remove('gf-hot'); hot = n; tip.hidden = n < 0; if (n < 0) return;
+      var b = bars[n]; b.classList.add('gf-hot'); tip.textContent = name(+b.getAttribute('data-v')); var x = b.offsetLeft + b.offsetWidth / 2 - tip.offsetWidth / 2; tip.style.transform = 'translate(' + Math.round(clamp(x, 0, box.clientWidth - tip.offsetWidth)) + 'px,' + -Math.round(Math.min(b.offsetHeight + 10, box.clientHeight - tip.offsetHeight - 30)) + 'px)';
+    }
+    function find(e) { var r = box.getBoundingClientRect(); show(clamp(Math.round((e.clientX - r.left) / r.width * bars.length - .5), 0, bars.length - 1)); }
+    box.addEventListener('pointermove', find); box.addEventListener('pointerdown', find); box.addEventListener('pointerleave', function () { show(-1); });
+    document.addEventListener('pointerdown', function (e) { if (!box.contains(e.target)) show(-1); });
+  }
+
+  /* the dots light up round the pointer */
+  var hero = one('.gf-hero'), dots = one('.gf-hero-bg');
+  hero.addEventListener('pointermove', function (e) { if (e.pointerType !== 'mouse' || calm) return; var r = dots.getBoundingClientRect(); dots.style.setProperty('--mx', e.clientX - r.left + 'px'); dots.style.setProperty('--my', e.clientY - r.top + 'px'); dots.style.setProperty('--glow', 1); });
+  hero.addEventListener('pointerleave', function () { dots.style.setProperty('--glow', 0); });
+
+  /* ================= movement on or off, for the whole page ================= */
+  var toggle = one('[data-gf-motion]'), table = null;
+  function label() { toggle.textContent = calm ? 'Play the animations' : 'Stop the animations'; }
+  toggle.addEventListener('click', function () { calm = !calm; root.classList.toggle('gf-calm', calm); label(); players.forEach(function (p) { if (calm && p.wake) p.wake(); p.quiet(); }); if (table) table.start(); });
+  label();
+
+  /* the drawings have letters in them, so they wait for the fonts, but never long */
+  function ready(fn) {
+    var done = false; function run() { if (!done) { done = true; fn(); } }
+    if (!document.fonts || !document.fonts.load) { run(); return; }
+    Promise.all(['40px "GF Serif"', 'italic 40px "GF Serif"', '500 20px "GF Sans"'].map(function (f) { return document.fonts.load(f); })).then(run, run); setTimeout(run, 2500);
+  }
+  large(); top(); examples(); chart(); folder(); root.gfReady = true;
+  ready(function () { table = desk(); });
+})();
+</script>
+</div>
+</body>
+</html>
