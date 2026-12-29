@@ -311,14 +311,19 @@
 .gf .gf-half + .gf-half p { margin-left: 53.9%; }
 .gf .gf-whole figcaption { grid-column: 1 / -1; margin-top: 22px; color: var(--ink-3); font-size: 15px; }
 
-/* ---------- 13 skills ---------- */
-.gf .gf-skills { display: grid; grid-template-columns: minmax(0, .5fr) minmax(0, 1fr); gap: clamp(32px, 4.6vw, 66px); align-items: start; }
-.gf .gf-skills .gf-h2 { font-size: clamp(34px, 3.4vw, 49px); }
-.gf .gf-skills ol { columns: 2; column-gap: clamp(28px, 2.9vw, 42px); counter-reset: n; }
-.gf .gf-skills li { position: relative; counter-increment: n; display: grid; grid-template-columns: 32px minmax(0, 1fr); align-items: baseline; padding: 13px 0 12px; border-bottom: 1px solid var(--line-2); break-inside: avoid; color: var(--ink); font-size: 16.5px; line-height: 1.45; }
-.gf .gf-skills li::before { content: counter(n, decimal-leading-zero); color: var(--blue); font: 500 12px/1 var(--mono); }
-.gf .gf-skills li::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: var(--blue); transform: scaleX(0); transform-origin: left; transition: transform .5s var(--ease); }
-@media (hover: hover) { .gf .gf-skills li:hover::after { transform: none; } }
+/* ---------- 13 skills, with scenes from the 3D video ---------- */
+.gf .gf-s13 { background: #02063a; padding-top: 0; }
+.gf .gf-s13::before { display: none; } .gf .gf-s13::after { top: 30%; opacity: .55; }
+.gf .gf-s-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+.gf .gf-s-text { position: relative; z-index: 1; padding-top: var(--sec-y); }
+.gf .gf-s13 .gf-s-lead { max-width: 460px; margin-top: 30px; color: #fff; font: 400 clamp(23px, 2vw, 29px)/1.25 var(--serif); letter-spacing: -.02em; text-wrap: balance; }
+.gf .gf-s13 .gf-intro { margin-top: 14px; } .gf .gf-s13 b { color: #fff; font-weight: 500; }
+.gf .gf-s-star { margin: 0 calc(var(--gutter) * -1) 0 -8%; }
+.gf .gf-s-star img { display: block; width: 100%; height: auto; -webkit-mask: linear-gradient(90deg, transparent, #000 26% 80%, transparent), linear-gradient(transparent, #000 12% 74%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(90deg, transparent, #000 26% 80%, transparent), linear-gradient(transparent, #000 12% 74%, transparent); mask-composite: intersect; }
+.gf .gf-s-row { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 1.9vw, 28px); margin-top: clamp(8px, 1vw, 16px); }
+.gf .gf-s-row img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 10; object-fit: cover; border-radius: 14px; }
+.gf .gf-s-row h3 { margin: 22px 0 12px; color: #fff; font: 400 clamp(24px, 1.9vw, 28px)/1.15 var(--serif); letter-spacing: -.025em; }
+.gf .gf-s-row li { padding: 5px 0; color: #aebde6; font-size: 15.5px; line-height: 1.45; text-wrap: pretty; }
 
 /* ---------- buy ---------- */
 .gf .gf-buy { isolation: isolate; margin-top: clamp(10px, 1.1vw, 16px); padding: clamp(64px, 7.6vw, 116px) 0; color: #fff; background: var(--grain-light), radial-gradient(110% 90% at 85% 10%, #2a5cdd 0%, #173c9f 32%, #0c2159 62%, var(--deep) 100%); }
@@ -396,12 +401,11 @@
   .gf .gf-inside-text { display: contents; }
   .gf .gf-inside .gf-h2 { order: 0; } .gf .gf-pack { order: 1; } .gf .gf-list { order: 2; margin-top: 0; }
   .gf .gf-inside { gap: 34px; }
-  .gf .gf-head, .gf .gf-skills, .gf .gf-buy-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .gf .gf-head, .gf .gf-buy-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
   .gf .gf-buy-grid { gap: 36px; }
   /* on a phone the small print comes after the button */
   .gf .gf-buy-text { display: contents; } .gf .gf-buy-text .gf-h2 { order: 0; } .gf .gf-card-wrap { order: 1; } .gf .gf-small { order: 2; margin-top: 0; }
   .gf .gf-intro { max-width: 560px; }
-  .gf .gf-skills { gap: 26px; }
   .gf .gf-chart-text { max-width: 640px; }
   .gf .gf-bars { margin-top: 26px; height: clamp(230px, 42vw, 340px); }
 }
@@ -421,8 +425,6 @@
   .gf .gf-lane { font-size: 12.5px; }
   .gf .gf-tracks { grid-template-columns: minmax(0, 1fr); gap: 5px; padding-top: 6px; } .gf .gf-tracks .gf-lane:not(:first-of-type) { margin-top: 7px; }
   .gf .gf-bed { height: 34px; }
-  .gf .gf-skills ol { columns: 1; }
-  .gf .gf-skills li { padding: 11px 0 10px; }
   .gf .gf-answer { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .gf .gf-answer p { text-wrap: balance; }
   .gf .gf-whole { grid-template-columns: minmax(0, 1fr); gap: 22px; }
@@ -458,6 +460,12 @@
   .gf .gf-example.gf-open .gf-about { padding-top: 0; }
 }
 @media (max-width: 359px) { .gf .gf-brand-name { font-size: 17px; } .gf .gf-header .gf-btn-sm { padding: 0 12px; } .gf .gf-card-name .gf-mark { display: none; } }
+
+@media (max-width: 960px) { .gf .gf-s-row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 44px; } }
+@media (max-width: 760px) {
+  .gf .gf-s-top { grid-template-columns: minmax(0, 1fr); } .gf .gf-s-star { margin: -22px calc(var(--gutter) * -1) -30px; }
+  .gf .gf-s-row { grid-template-columns: minmax(0, 1fr); row-gap: 46px; } .gf .gf-s-row li { font-size: 16.5px; }
+}
 
 /* ==========================================================================
    Movement. Only with .gf-js, and never with .gf-calm
