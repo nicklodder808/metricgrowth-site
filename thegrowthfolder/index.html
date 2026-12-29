@@ -563,8 +563,10 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   /* who may move now, and on a phone the bar at the top makes room while somebody watches */
   function tell() { players.forEach(function (p) { p.quiet(); }); root.classList.toggle('gf-watch', !!(loudest && loudest.fills && loudest.loud && !loudest.loud.paused)); }
   /* what plays with sound comes fully into the screen */
+  /* how much of the screen is free: on a phone the button at the bottom takes a strip */
+  function free() { return innerHeight - one('.gf-stay').offsetHeight; }
   function fill(el) {
-    var r = el.getBoundingClientRect(), h = innerHeight, top = innerWidth < 700 ? 8 : 84; if (r.top >= top && r.bottom <= h - 8) return;
+    var r = el.getBoundingClientRect(), h = free(), top = innerWidth < 700 ? 8 : 84; if (r.top >= top && r.bottom <= h - 8) return;
     scrollBy({ top: r.top - (r.height > h - top - 8 ? h - 8 - r.height : Math.max(top, (h - r.height) / 2)), behavior: calm ? 'auto' : 'smooth' });
   }
   function floats(v) { return document.pictureInPictureElement === v || v.webkitPresentationMode === 'picture-in-picture' || document.fullscreenElement === v; }
@@ -614,7 +616,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
     /* when it says "Get access below." and points down, the button underneath lights up */
     var ends = false, P = player(slot, { same: true, fills: true, name: 'The video', play: function () { fill(slot); }, soft: function (v) { v.addEventListener('timeupdate', function () {
       var end = !v.over && v.duration > 30 && v.currentTime > v.duration - 2.9; if (end === ends) return; ends = end; slot.classList.toggle('gf-ends', end); below.classList.toggle('gf-lit', end);
-      var low = below.getBoundingClientRect().bottom + 20 - innerHeight; if (end && P.loud === v && !calm && low > 0 && P.near && !floats(v)) scrollBy({ top: low, behavior: 'smooth' });
+      var low = below.getBoundingClientRect().bottom + 20 - free(); if (end && P.loud === v && !calm && low > 0 && P.near && !floats(v)) scrollBy({ top: low, behavior: 'smooth' });
     }); } });
     function go() { setTimeout(function () { P.ready = true; P.quiet(); }, 350); }
     if (document.readyState === 'complete') go(); else addEventListener('load', go);

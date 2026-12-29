@@ -479,6 +479,7 @@
   .gf .gf-stay { position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px var(--gutter) calc(11px + env(safe-area-inset-bottom, 0px)); border-radius: 20px 20px 0 0; background: var(--deep); color: #fff; box-shadow: inset 0 1px 0 rgba(169, 191, 244, .25), 0 -14px 34px -14px rgba(3, 10, 36, .55); }
   .gf .gf-stay p { min-width: 0; line-height: 1.3; } .gf .gf-stay span { display: block; color: var(--on-deep); font-size: 13.5px; white-space: nowrap; } .gf .gf-stay b { font-weight: 500; font-size: 17px; }
   .gf .gf-stay .gf-btn { flex: none; height: 50px; padding: 0 26px; } .gf .gf-stay :focus-visible { outline-color: #fff; }
+  .gf .gf-show .gf-play { bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
   /* it's always there, so the same button further up isn't needed */
   .gf .gf-header .gf-btn, .gf .gf-again { display: none; }
   .gf .gf-footer { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
