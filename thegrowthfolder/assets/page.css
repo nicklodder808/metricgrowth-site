@@ -322,6 +322,38 @@
 .gf .gf-how code { display: block; margin-top: auto; padding: 14px 16px; border-radius: 11px; background: #040a20; box-shadow: inset 0 0 0 1px rgba(169, 191, 244, .13); color: #fff; font: 500 13.5px/1.45 var(--mono); overflow-wrap: break-word; }
 .gf .gf-how .gf-done { color: #8fe0b0; }
 
+/* ---------- the discount: a strip at the top, a clock in the card, and the bar on a phone ---------- */
+.gf .gf-strip { display: flex; align-items: center; justify-content: center; gap: 8px 22px; height: 44px; padding: 0 var(--gutter); background: var(--deep); color: var(--on-deep); font-size: 15px; }
+.gf .gf-strip strong { color: #fff; font-weight: 500; } .gf .gf-strip b { color: #fff; font: 500 14px/1 var(--mono); }
+.gf .gf-header { transition: top .4s var(--ease); } .gf.gf-offered .gf-header:not(.gf-stuck) { top: 44px; }
+.gf .gf-deal { margin: 0 0 18px; padding: 18px 20px 16px; border-radius: 14px; background: var(--blue-tint); color: var(--ink-2); font-size: 14.5px; line-height: 1.5; }
+.gf .gf-gets + .gf-deal { margin-top: -2px; }
+.gf .gf-deal strong { display: block; color: var(--ink); font: 400 23px/1.2 var(--serif); letter-spacing: -.02em; margin-bottom: 3px; }
+.gf .gf-clock { display: grid; grid-template-columns: repeat(4, 1fr); margin: 14px 0 12px; border-block: 1px solid rgba(36, 81, 199, .18); }
+.gf .gf-clock span { padding: 10px 0 9px; text-align: center; font-size: 12.5px; line-height: 1.3; } .gf .gf-clock span + span { border-left: 1px solid rgba(36, 81, 199, .18); }
+.gf .gf-clock b { display: block; color: var(--blue); font: 500 24px/1.15 var(--mono); }
+.gf .gf-until { font-size: 13.5px; }
+.gf .gf-back { margin-top: 14px; text-align: center; color: var(--ink); font-size: 15px; font-weight: 500; }
+
+/* ---------- the guarantee ---------- */
+.gf .gf-sure { text-align: center; }
+.gf .gf-ring { position: relative; padding-top: 8px; display: grid; align-content: center; justify-items: center; width: 148px; height: 148px; margin: 0 auto 30px; color: var(--blue); }
+.gf .gf-ring svg { position: absolute; inset: 0; transform: rotate(-90deg); } .gf .gf-ring circle { fill: none; stroke: var(--blue-tint); stroke-width: 7; }
+.gf .gf-ring circle + circle { stroke: var(--blue); stroke-linecap: round; stroke-dasharray: 100; }
+.gf .gf-ring b { font: 400 76px/.82 var(--serif); letter-spacing: -.03em; } .gf .gf-ring span { margin-top: 8px; font-size: 16px; font-weight: 500; line-height: 1; }
+.gf-js:not(.gf-calm) .gf-ring circle + circle { stroke-dashoffset: 100; transition: stroke-dashoffset 1.6s .25s var(--ease-io); } .gf-js:not(.gf-calm) .gf-ring.gf-seen circle + circle { stroke-dashoffset: 0; }
+.gf .gf-sure .gf-intro { max-width: 580px; margin: 22px auto 0; text-wrap: balance; } .gf .gf-fine { margin-top: 16px; color: var(--ink-3); font-size: 14.5px; }
+
+/* ---------- the last part: everything in one list ---------- */
+.gf .gf-all .gf-h2 { margin-top: 14px; } .gf .gf-all .gf-intro { max-width: 640px; margin-top: 20px; }
+.gf .gf-all ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(32px, 6vw, 96px); margin-top: clamp(32px, 3.6vw, 52px); }
+.gf .gf-all li { position: relative; padding: 24px 0 26px 38px; border-top: 1px solid rgba(169, 191, 244, .2); }
+.gf .gf-all li svg { position: absolute; left: 0; top: 29px; width: 20px; height: 20px; color: var(--signal); }
+.gf .gf-all h3 { font: 400 clamp(23px, 1.9vw, 27px)/1.2 var(--serif); letter-spacing: -.02em; }
+.gf .gf-all li p { margin-top: 8px; color: var(--on-deep); font-size: 16.5px; line-height: 1.55; text-wrap: pretty; }
+.gf .gf-all .gf-again p { color: var(--on-deep); }
+.gf .gf-all + .gf-footer, .gf main + .gf-stay + .gf-footer { margin-top: 0; }
+
 /* ---------- the button that stays, on a phone ---------- */
 .gf .gf-stay { display: none; }
 
@@ -480,6 +512,10 @@
   .gf .gf-stay p { min-width: 0; line-height: 1.3; } .gf .gf-stay span { display: block; color: var(--on-deep); font-size: 13.5px; white-space: nowrap; } .gf .gf-stay b { font-weight: 500; font-size: 17px; }
   .gf .gf-stay .gf-btn { flex: none; height: 50px; padding: 0 26px; } .gf .gf-stay :focus-visible { outline-color: #fff; }
   .gf .gf-show .gf-play { bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+  .gf .gf-stay b i { font: 500 14.5px/1 var(--mono); letter-spacing: -.03em; white-space: nowrap; }
+  /* the bar has the discount too, so the strip isn't needed */
+  .gf .gf-strip { display: none; } .gf.gf-offered .gf-header:not(.gf-stuck) { top: 0; }
+  .gf .gf-all ul { grid-template-columns: minmax(0, 1fr); }
   /* it's always there, so the same button further up isn't needed */
   .gf .gf-header .gf-btn, .gf .gf-again { display: none; }
   .gf .gf-footer { padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }

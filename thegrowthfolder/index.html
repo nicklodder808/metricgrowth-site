@@ -19,6 +19,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   data-brand      the name of the brand
   data-product    the name of this folder
   data-link       the payment link. Every button goes there. The price is only on the payment page, not here
+  data-offer-link, data-offer-until   the payment link with the discount, and the moment it ends. After that moment the countdown disappears and the buttons go back to the normal link, both by themselves. Switch the discount link off in Stripe then
   data-video      the video at the top, as MP4
   data-video-hls  the same video in small pieces (.m3u8). iPhone and Safari need them on this website
   data-needs      what a buyer needs, in one or two sentences
@@ -27,6 +28,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
      data-brand="The Growth Folder"
      data-product="The Reel Folder"
      data-link="https://buy.stripe.com/6oU4gybiMbfs0IH8w4gEg07"
+     data-offer-link="https://buy.stripe.com/dRm4gy9aEerE3UTeUsgEg08" data-offer-until="2027-01-10T23:59:59+01:00"
      data-video="assets/video/page-2.mp4"
      data-video-hls="assets/video/page-2/film.m3u8"
      data-needs="the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.">
@@ -39,6 +41,8 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   <symbol id="gf-play" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></symbol>
   <symbol id="gf-mark" viewBox="0 0 34 28"><path d="M1.5 7a4.3 4.3 0 0 1 4.3-4.3h6.6c1.1 0 2.2.4 3 1.2l1.7 1.6c.8.8 1.9 1.2 3 1.2h8.1A4.3 4.3 0 0 1 32.5 11v10.7a4.3 4.3 0 0 1-4.3 4.3H5.8a4.3 4.3 0 0 1-4.3-4.3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 12.2v8.8l7.4-4.4z" stroke-width="2" stroke-linejoin="round" style="fill:var(--gf-last,#2451c7);stroke:var(--gf-last,#2451c7)"/></symbol>
 </svg>
+
+<p class="gf-strip" data-gf-offer hidden><strong>New Year’s discount: €20 off</strong> <span>Ends in <b data-gf-left></b></span></p>
 
 <header class="gf-header" data-gf-header>
   <div class="gf-container gf-header-in">
@@ -260,11 +264,23 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
           <li>The creative system</li>
           <li>13 Instagram skills</li>
         </ul>
+        <div class="gf-deal" data-gf-offer hidden><p><strong>€20 off for New Year</strong>It’s already taken off when you get to the payment page.</p><div class="gf-clock" role="timer" aria-label="Time left"><span><b data-gf-d>0</b>days</span><span><b data-gf-h>0</b>hours</span><span><b data-gf-m>0</b>min</span><span><b data-gf-s>0</b>sec</span></div><p class="gf-until">Ends on Sunday 10 January 2027 at 23:59, Dutch time.</p></div>
         <a class="gf-btn gf-btn-wide" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
+        <p class="gf-back">7-day money-back guarantee</p>
         <p class="gf-note" data-gf-open hidden></p>
         <p class="gf-needs"><strong>What you need:</strong> <span data-gf-needs>the Claude desktop app with a paid plan and a Mac with macOS 13.5 or newer.</span></p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- The guarantee -->
+<section class="gf-sec gf-sure" id="gf-sure">
+  <div class="gf-container">
+    <p class="gf-ring" data-gf-in><svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="76"/><circle cx="80" cy="80" r="76" pathLength="100"/></svg><b>7</b><span>days</span></p>
+    <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>Don’t</span></span> <span class="gf-w"><span style="--i:1">like</span></span> <span class="gf-w"><span style="--i:2">your</span></span> <span class="gf-w"><span style="--i:3">reels?</span></span> <br><em><span class="gf-w"><span style="--i:4">Get</span></span> <span class="gf-w"><span style="--i:5">your</span></span> <span class="gf-w"><span style="--i:6">money</span></span> <span class="gf-w"><span style="--i:7">back.</span></span></em></h2>
+    <p class="gf-intro" data-gf-in style="--d:120ms">Make your first reels with it. If you don’t like what it makes, email us within 7 days of buying and we’ll refund every cent.</p>
+    <p class="gf-fine" data-gf-in style="--d:180ms">One refund per customer. After a refund you can no longer use the folder. <a href="info/#refunds">Read more about refunds</a></p>
   </div>
 </section>
 
@@ -284,10 +300,27 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
         <details><summary>What if I want to change something?<i aria-hidden="true"></i></summary><p>Just ask, like you’d ask a person: “make it shorter”, “use another voice” or “start with the pizza”.</p></details>
         <details><summary>Can I use the videos for my business or clients?<i aria-hidden="true"></i></summary><p>Yes. The videos are yours, and you can earn money with them. Only the folder itself isn’t for sharing or reselling.</p></details>
         <details><summary>Will my videos go viral?<i aria-hidden="true"></i></summary><p>Nobody can promise that. The folder uses what we learned from 53 reels, so every video starts with a strong opening. The rest depends on your topic, your account and a bit of luck.</p></details>
-        <details><summary>Can I get my money back?<i aria-hidden="true"></i></summary><p>If the folder doesn’t work as described and we can’t fix it, yes. You get the whole folder right away, so we don’t give refunds if you change your mind. In the EU and the UK you can still cancel within 14 days. <a href="info/#refunds">Read more about refunds</a></p></details>
+        <details><summary>Can I get my money back?<i aria-hidden="true"></i></summary><p>Yes. Email us within 7 days of buying and you get everything back, also if you just don’t like it. In the EU and the UK you can cancel within 14 days. <a href="info/#refunds">Read more about refunds</a></p></details>
     </div>
   </div>
+</section>
+
+<!-- The very last part: everything in one list. Every line is about what is really in the folder -->
+<section class="gf-sec gf-panel gf-dark gf-all" id="gf-all">
   <div class="gf-container">
+    <p class="gf-step" data-gf-in>For the ones who made it this far</p>
+    <h2 class="gf-h2" data-gf-in><span class="gf-w"><span>Still</span></span> <span class="gf-w"><span style="--i:1">scrolling?</span></span> <br><span class="gf-w"><span style="--i:2">Here’s</span></span> <span class="gf-w"><span style="--i:3">everything</span></span> <em><span class="gf-w"><span style="--i:4">you’ll</span></span> <span class="gf-w"><span style="--i:5">get.</span></span></em></h2>
+    <p class="gf-intro" data-gf-in style="--d:120ms">No more searching through tutorials, piecing together resources, or figuring everything out from scratch. It’s all here, ready for you.</p>
+    <ul>
+      <li data-gf-in style="--d:0ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>The Complete Creation System</h3><p>Three ways to animate: drawn scenes, 3D and film sets with real light. Plus springy movement, captions, music, sound effects and eight voices, so you have everything to bring your reels to life.</p></li>
+      <li data-gf-in style="--d:70ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>55 Ready-to-Use Scenes</h3><p>31 scenes to fill with your own words and pictures, and 24 from three complete example videos. Use them as your starting point and create your own variations.</p></li>
+      <li data-gf-in style="--d:0ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>The Creative Direction Playbook</h3><p>How to plan, structure and direct a video, from the opening hook to the last line. Claude follows it for you, with a cartoon presenter if you want one.</p></li>
+      <li data-gf-in style="--d:70ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Step-by-Step Setup Guide</h3><p>Go from a blank starting point to creating your first reel, with Claude guiding you through it.</p></li>
+      <li data-gf-in style="--d:0ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>13 Instagram Skills</h3><p>For everything around your reel: finding ideas, planning your week, carousels, stories, captions and replies.</p></li>
+      <li data-gf-in style="--d:70ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Future Fixes &amp; Improvements</h3><p>When the folder gets better, so does yours. Download the newest version with the link you already have.</p></li>
+      <li data-gf-in style="--d:0ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Commercial Usage Rights</h3><p>Create content for yourself or your clients, and use the videos in your commercial projects.</p></li>
+      <li data-gf-in style="--d:70ms"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.6l3.3 3.2L13 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>7-Day Money-Back Guarantee</h3><p>Try everything out. If it’s not the right fit, you’re covered.</p></li>
+    </ul>
     <div class="gf-again" data-gf-in>
       <a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill <svg class="gf-ico" aria-hidden="true"><use href="#gf-arrow"/></svg></a>
       <p>Pay once and use it whenever you want</p>
@@ -298,7 +331,7 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
 </main>
 
 <!-- On a phone this button is always at the bottom of the screen -->
-<div class="gf-stay"><p><span data-gf-product>The Reel Folder</span><b>Pay once</b></p><a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill</a></div>
+<div class="gf-stay"><p><span data-gf-product>The Reel Folder</span><b data-gf-once>Pay once</b><b data-gf-offer hidden>€20 off <i data-gf-short></i></b></p><a class="gf-btn" href="#gf-buy" data-gf-buy>Get the skill</a></div>
 
 <footer class="gf-footer">
   <div class="gf-container">
@@ -518,7 +551,23 @@ if (location.protocol !== 'file:') ['gf-serif', 'gf-serif-italic'].forEach(funct
   if (title && set.product && set.brand) title.textContent = set.product + ' by ' + set.brand;
   var link = (set.link || '').trim(), open = one('[data-gf-open]');
   if (!link) { open.hidden = false; open.innerHTML = '<span class="gf-todo">The payment link isn’t filled in yet.</span>'; }
-  all('[data-gf-buy]').forEach(function (a) { if (link) a.href = link; else a.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); });
+  /* the discount: every button goes to the page with the discount until the moment it ends, and a clock counts down to it */
+  var until = Date.parse(set.offerUntil || ''), deal = (set.offerLink || '').trim(), clock;
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function offer() {
+    var left = Math.floor((until - Date.now()) / 1000), on = !!(link && deal && left > 0), d = Math.floor(left / 86400), h = Math.floor(left / 3600) % 24, m = Math.floor(left / 60) % 60, s = left % 60;
+    if (root.classList.contains('gf-offered') !== on || !clock) {
+      root.classList.toggle('gf-offered', on); all('[data-gf-offer]').forEach(function (e) { e.hidden = !on; }); one('[data-gf-once]').hidden = on;
+      if (link) all('[data-gf-buy]').forEach(function (a) { a.href = on ? deal : link; });
+    }
+    if (!on) { clearInterval(clock); clock = clock || 1; return; }
+    clock = clock || setInterval(offer, 1000);
+    var time = two(h) + ':' + two(m) + ':' + two(s);
+    one('[data-gf-left]').textContent = (d ? d + (d === 1 ? ' day ' : ' days ') : '') + time; one('[data-gf-short]').textContent = (d ? d + 'd ' : '') + time;
+    one('[data-gf-d]').textContent = d; one('[data-gf-h]').textContent = two(h); one('[data-gf-m]').textContent = two(m); one('[data-gf-s]').textContent = two(s);
+  }
+  offer();
+  all('[data-gf-buy]').forEach(function (a) { if (link) return; a.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); }); });
 
   /* a longer name gets smaller letters, and a very long one goes over two lines, so it always fits */
   function fit() {
