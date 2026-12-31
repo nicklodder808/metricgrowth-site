@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-title="More information | {brand}">More information | The Growth Folder</title>
+<meta name="description" content="Using the dashboard, refunds, questions, company details, terms and privacy.">
+<meta name="theme-color" content="#02040f">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/page.css">
+<script src="../settings.js"></script>
+</head>
+<body class="plain">
+<svg class="sprite" aria-hidden="true" focusable="false">
+<symbol id="i-right" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-down" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-up" viewBox="0 0 16 16"><path d="M8 13V3M4 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M8.500 9.500H7A1.500 1.500 0 0 0 5.500 11v8A1.500 1.500 0 0 0 7 20.500h10a1.500 1.500 0 0 0 1.500-1.500v-8A1.500 1.500 0 0 0 17 9.500h-1.500M12 14.500V3.500M8.500 6.800L12 3.300l3.500 3.500" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="i-tick" viewBox="0 0 16 16"><path d="M3.2 8.6l3.1 3 6.5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-shield" viewBox="0 0 16 16"><path d="M8 1.6l5.2 1.9v4c0 3.2-2.1 5.6-5.2 6.9-3.1-1.3-5.2-3.7-5.2-6.9v-4zM5.6 8l1.7 1.7 3.2-3.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 16 16"><path d="M9 1.6L3.2 9.2h4.2L7 14.4l5.8-7.6H8.6z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+<symbol id="i-play" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5c3 3.7 5.5 6.6 5.5 10a5.5 5.5 0 0 1-11 0c0-3.4 2.500-6.300 5.500-10z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.700 4 5.200v13c3-.5 6-.2 8 1.300 2-1.500 5-1.800 8-1.300v-13c-3-.5-6-.2-8 1.300zM12 6.500v13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><path d="M13.500 4.700a1.600 1.600 0 1 0 0-.1zM12.500 8.500l-3 2-1 3M12.500 8.500l1 5-3 3-1 4M13.500 13.500l2.500 3 1 4M12.500 8.500l2.500 2.500 3 .8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.500 14.200A8 8 0 0 1 9.800 4.500a8 8 0 1 0 9.700 9.700z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.500 8A2.200 2.200 0 0 1 5.700 5.800h3.600c.6 0 1.100.2 1.500.6l1.400 1.500h6.100A2.200 2.200 0 0 1 20.500 10.100v6.900a2.200 2.200 0 0 1-2.200 2.200H5.700A2.200 2.200 0 0 1 3.500 17z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/></symbol>
+<symbol id="i-page" viewBox="0 0 24 24"><path d="M7.200 3.800h6.300L18 8.300v10.700a1.200 1.200 0 0 1-1.200 1.200H7.200A1.200 1.200 0 0 1 6 19V5a1.200 1.200 0 0 1 1.200-1.200zM13.300 4v4.500H18" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></symbol>
+<symbol id="i-lines" viewBox="0 0 24 24"><path d="M7.200 3.800h9.600A1.200 1.200 0 0 1 18 5v14a1.200 1.200 0 0 1-1.200 1.200H7.200A1.200 1.200 0 0 1 6 19V5a1.200 1.200 0 0 1 1.200-1.200zM9 8.500h6M9 12h6M9 15.500h3.500" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-rise" viewBox="0 0 24 24"><path d="M3.500 17.500h17M7.300 17.500a4.700 4.700 0 0 1 9.400 0M12 9.300V6.500M6 11.700l-1.700-1.700M18 11.700l1.700-1.700" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/></symbol>
+<symbol id="i-get" viewBox="0 0 16 16"><path d="M8 2.500v7.500M4.800 7l3.200 3.200L11.200 7M3 13.200h10" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-body" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.2" r="2.4"/><path d="M7.4 12.2c.5-1.9 2.2-2.8 4.6-2.8s4.1.9 4.6 2.8l1 4M6.4 16.2l1-4M9.5 12.4l.5 8.2M14.5 12.4l-.5 8.2"/></g></symbol>
+<symbol id="i-money" viewBox="0 0 24 24"><path d="m4 19.6 1.3-4.4h5.4l1.3 4.4zM12 19.6l1.3-4.4h5.4l1.3 4.4zM8 13.1l1.3-4.4h5.4l1.3 4.4zM12 3.4v2.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-goals" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4.3" transform="rotate(-28 12 12)"/><circle cx="19.6" cy="6.6" r="1.1" fill="currentColor"/></g></symbol>
+<symbol id="i-mark" viewBox="0 0 34 28"><path d="M1.500 7a4.300 4.300 0 0 1 4.300-4.300h6.600c1.100 0 2.200.4 3 1.200l1.700 1.600c.8.8 1.900 1.200 3 1.200h8.100A4.300 4.300 0 0 1 32.500 11v10.700a4.300 4.300 0 0 1-4.300 4.300H5.800a4.300 4.300 0 0 1-4.300-4.300z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 12.200v8.800l7.400-4.400z" fill="#ffb04a" stroke="#ffb04a" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+<a class="skip" href="#main">Go to the text</a>
+<header class="top"><div class="bar">
+  <a class="brand" href="../"><svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg><span><span data-set="brand">The Growth Folder</span></span></a>
+  <a class="soft" href="../">Back<svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a>
+</div></header>
+
+<main id="main" class="wrap info">
+<h1>More information</h1>
+<div class="info-in">
+<nav aria-label="On this page"><ul>
+  <li><a href="#using">Using the dashboard</a></li>
+  <li><a href="#refunds">Refunds</a></li>
+  <li><a href="#contact">Questions</a></li>
+  <li><a href="#company">Company details</a></li>
+  <li><a href="#terms">Terms</a></li>
+  <li><a href="#privacy">Privacy</a></li>
+  <li><a href="#licences">Licences</a></li>
+</ul></nav>
+<div class="info-text">
+
+<section id="using"><h2>Using the dashboard</h2>
+<p>The dashboard is for you, on all your own computers. Please don’t resell it, share it or give it away. Some parts were made by others and have their own licence. You’ll find those in the folder.</p>
+<h3>Opening it</h3>
+<p>It’s a folder that you download. Unzip it and put it somewhere it can stay, such as Documents. On Windows, <span class="one">right-click</span> it and choose Extract All. Then <span class="one">double-click</span> “Open <span data-set="product">Firstlight</span>”. It opens in your own browser, and it works without internet too.</p>
+<p>It’s made for Mac and Windows, but so far we’ve only tested it on a Mac. If it doesn’t work on your PC, email us within 7 days and you get your money back. It isn’t made for phones.</p>
+<h3>Changing it with Claude</h3>
+<p>You don’t have to: you can also press Begin and fill in everything yourself. If you want Claude to do it, you need the Claude app on your computer and your own paid Claude plan, which isn’t included in the price. In the app, click Code, choose Local and pick the folder. Then say what you want. Claude can make a mistake, so look at what it changed. In your dashboard you can undo it.</p>
+<p><span data-set="product">Firstlight</span> is an independent product. It isn’t made by Anthropic, the company behind Claude.</p>
+<h3>Your data is on your own computer</h3>
+<p>What you fill in is saved in the folder and in the browser you use, on that computer. There’s no account, so we can’t see it, and we can’t bring it back for you either. There’s also no lock: anybody who uses your computer can open it. Always use the same browser. If you clear it, what you filled in there is gone. So keep a copy now and then: open Settings and press “Keep a copy”. You can put that copy back, also on another computer. Two computers don’t update each other by themselves.</p>
+<h3>A drawing, not a doctor</h3>
+<p>The figure is a drawing based on averages. It comes close, but it isn’t you. Body fat and BMI are estimates and say nothing about how healthy one person is. Weight goals are for adults only. The dashboard gives no medical, financial or training advice. Talk to a doctor before you change a lot, and stop when something hurts.</p></section>
+
+<section id="refunds"><h2>Refunds</h2>
+<p>Try the dashboard for 7 days. If it isn’t for you, email us within 7 days of buying, from the email address you bought it with, and we refund everything you paid. You don’t have to give a reason. Each customer can use this once, and after a refund you can no longer use the dashboard.</p>
+<p>If you live in the EU or the UK, you can cancel within 14 days after buying. And if the dashboard doesn’t work as described and we can’t fix it, you get your money back. Ask through the receipt you got from Link, or email <a data-set="email" href="mailto:thegrowthfolder@metricgrowth.io">thegrowthfolder@metricgrowth.io</a>.</p></section>
+
+<section id="contact"><h2>Questions</h2>
+<p>Email <a data-set="email" href="mailto:thegrowthfolder@metricgrowth.io">thegrowthfolder@metricgrowth.io</a>. Is it about an order? Then use the email address you bought the dashboard with, so we can find it.</p></section>
+
+<section id="company"><h2>Company details</h2>
+<p><span data-set="brand">The Growth Folder</span> is a brand of Metric Growth.</p>
+<p>Metric Growth<br>Hertogdom Gelresingel 19<br>6071 XM Swalmen<br>The Netherlands</p>
+<p>KvK 42136499<br>VAT NL002467735B63</p></section>
+
+<section id="terms"><h2>Terms</h2>
+<p class="date">Last changed on 31 December 2026</p>
+<h3>1. What these terms are about</h3>
+<p>They apply when you buy <span data-set="product">Firstlight</span>, the dashboard on this website, from <span data-set="brand">The Growth Folder</span>. “Using the dashboard” and “Refunds” on this page are part of them.</p>
+<h3>2. What you buy</h3>
+<p>A dashboard that you download once, as a folder, and use in the browser of your own computer. You pay once, and it isn’t a subscription. You need a browser that’s up to date, like Chrome or Safari. So far we’ve only tested the dashboard on a Mac. To change it with Claude, you also need the Claude app and a paid Claude plan. Claude is made by another company, and you pay for it separately.</p>
+<h3>3. Price and payment</h3>
+<p>The payment page shows the price before you pay, and tax is included. A discount counts until the moment that’s on the sales page. The payment goes through Link, a service of Stripe. Link’s <a href="https://link.com/terms">own terms</a> also apply to your purchase.</p>
+<h3>4. Getting the dashboard</h3>
+<p>You can download it right after paying, and you also get the link by email. The link is for you only, so please don’t pass it on.</p>
+<h3>5. What you fill in</h3>
+<p>Your goals, numbers and notes are yours. They’re saved on your own computer, so keeping a copy of them is up to you.</p>
+<h3>6. What we can’t promise</h3>
+<p>The dashboard shows what you fill in. Nobody can promise that you reach a goal, a weight or an amount. It works together with programs from other companies, such as your browser and Claude, and those can change. If something doesn’t work, email us.</p>
+<h3>7. If something goes wrong</h3>
+<p>As far as the law allows, we’re not responsible for damage that comes from how you use the dashboard, and never for more than you paid. The rights the law gives you as a buyer always stay.</p>
+<h3>8. Changes and the law</h3>
+<p>We can change these terms. The version from the day you bought the dashboard counts for your purchase. Dutch law applies. If you’re a consumer in another country, you also keep the protection of the law where you live.</p></section>
+
+<section id="privacy"><h2>Privacy</h2>
+<p class="date">Last changed on 31 December 2026</p>
+<p>Metric Growth, the company behind <span data-set="brand">The Growth Folder</span>, is responsible for your data. We only use what we need to sell you the dashboard and to help you.</p>
+<h3>When you use the dashboard</h3>
+<p>We don’t see anything you fill in. Your goals, your weight, your money and your notes stay on your own computer, in the folder and in your browser. The dashboard doesn’t send them to us or to anybody else.</p>
+<p>If you use Claude, what you type goes to Claude, and so does what it reads in the folder. That’s under the privacy policy of Anthropic, the company that makes it.</p>
+<h3>When you visit this website</h3>
+<p>We don’t place cookies and we don’t track visitors. Cloudflare runs the website and handles technical data, such as your IP address, to show you the pages and keep them safe. If you turn the animations off or on, your browser remembers that choice. On the download page, it remembers that the download has started, so it doesn’t start twice. That’s gone when you close the page. We don’t see any of this.</p>
+<h3>When you buy the dashboard</h3>
+<p>You pay through Link, a service of Stripe. We can see your name, email address, country or address, what you bought and whether it’s paid. We don’t see your full card number. We use this to give you the dashboard, to help you, and for our bookkeeping. Cloudflare sends you the email with your download link. Your order number is part of that link, so the website can check with Stripe that the order is paid. You don’t get a newsletter from us. What Link does with your data is in <a href="https://link.com/privacy">its own privacy policy</a>.</p>
+<h3>When you email us</h3>
+<p>We use your email address and your message to answer you. Our mailbox is at Google.</p>
+<h3>How long we keep it</h3>
+<p>We keep the details of your order for as long as Dutch tax law asks, which is normally seven years. We delete emails when we no longer need them to help you.</p>
+<h3>Why we’re allowed to use it</h3>
+<p>We need your order details to give you what you bought, and the law asks us to keep our books. We answer your emails and keep the website safe because we and our visitors have a good reason to want that, which the law calls a legitimate interest.</p>
+<h3>Who else gets it</h3>
+<p>Only the companies named here that help us: Stripe, Cloudflare and Google. We don’t sell your data. These companies also work outside the EU, and have to protect your data there in the way EU law asks.</p>
+<h3>Your rights</h3>
+<p>You can ask to see your data, get a copy, or have it corrected or deleted. You can also object to how we use it, or ask us to use less of it. Email <a data-set="email" href="mailto:thegrowthfolder@metricgrowth.io">thegrowthfolder@metricgrowth.io</a> and you’ll hear from us within a month. Not happy with the answer? You can complain to the <a href="https://www.autoriteitpersoonsgegevens.nl/en">Dutch Data Protection Authority</a>, or to the one in your own country.</p></section>
+
+<section id="licences"><h2>Licences</h2>
+<p>The letters are Instrument Serif and Geist, both free under the SIL Open Font License. The 3D runs on three.js, free under the MIT License. You can read the full texts in <a href="../assets/licences.txt">licences.txt</a>.</p></section>
+
+</div>
+</div>
+</main>
+<script src="../assets/small.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+window.PAGE = {
+  product: 'Firstlight',
+  line: 'Your 2027, in light',
+  brand: 'The Growth Folder',
+  link: 'buy/',
+  until: '2027-01-11T00:00:00+01:00',
+  day: '10 January',
+  amount: '€20',
+  email: 'thegrowthfolder@metricgrowth.io',
+  address: 'https://metricgrowth.io/firstlight/',
+  video: '',
+  videoPieces: '',
+  videoPicture: '',
+  videoSize: '16 / 9',
+};

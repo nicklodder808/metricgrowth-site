@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-title="{product} by {brand}">Firstlight by The Growth Folder</title>
+<meta name="description" content="A 3D dashboard for your body, your money and your goals in 2027. Download it to your computer and make it yours with Claude.">
+<meta property="og:title" content="Set your 2027 goals. Watch them grow.">
+<meta property="og:description" content="Firstlight is a 3D dashboard for your body, money and goals. Download it to your computer and make it yours with Claude.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Growth Folder">
+<meta property="og:url" content="https://metricgrowth.io/firstlight/">
+<meta property="og:image" content="https://metricgrowth.io/firstlight/assets/pictures/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A dark figure in blue and gold light on a glowing card">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#02040f">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<script>/* the letters of the headline start loading right away, but not when the page is opened as a file: Safari would then drop them */
+if (location.protocol !== 'file:') ['serif', 'sans-400'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = ''; l.href = 'assets/fonts/' + f + '.woff2'; document.head.appendChild(l); });
+(function (r) { var own = null; try { own = localStorage.getItem('growthfolder-motion'); } catch (e) {} if (/[?&]move/.test(location.search)) { own = 'on'; try { localStorage.setItem('growthfolder-motion', 'on'); } catch (e) {} } r.className = 'js'; if (own ? own === 'off' : matchMedia('(prefers-reduced-motion: reduce)').matches) r.className += ' calm' + (own ? '' : ' asked'); setTimeout(function () { if (!window.pageReady) r.className = ''; }, 4000); })(document.documentElement);</script>
+<link rel="stylesheet" href="assets/page.css">
+<script src="settings.js"></script>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+<symbol id="i-right" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-down" viewBox="0 0 16 16"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-up" viewBox="0 0 16 16"><path d="M8 13V3M4 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M8.500 9.500H7A1.500 1.500 0 0 0 5.500 11v8A1.500 1.500 0 0 0 7 20.500h10a1.500 1.500 0 0 0 1.500-1.500v-8A1.500 1.500 0 0 0 17 9.500h-1.500M12 14.500V3.500M8.500 6.800L12 3.300l3.500 3.500" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="i-tick" viewBox="0 0 16 16"><path d="M3.2 8.6l3.1 3 6.5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-shield" viewBox="0 0 16 16"><path d="M8 1.6l5.2 1.9v4c0 3.2-2.1 5.6-5.2 6.9-3.1-1.3-5.2-3.7-5.2-6.9v-4zM5.6 8l1.7 1.7 3.2-3.3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 16 16"><path d="M9 1.6L3.2 9.2h4.2L7 14.4l5.8-7.6H8.6z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+<symbol id="i-play" viewBox="0 0 16 16"><path d="M5 3.2v9.6L13 8z" fill="currentColor" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5c3 3.7 5.5 6.6 5.5 10a5.5 5.5 0 0 1-11 0c0-3.4 2.500-6.300 5.500-10z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.500C10 5 7 4.700 4 5.200v13c3-.5 6-.2 8 1.300 2-1.500 5-1.800 8-1.300v-13c-3-.5-6-.2-8 1.300zM12 6.500v13" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><path d="M13.500 4.700a1.600 1.600 0 1 0 0-.1zM12.500 8.500l-3 2-1 3M12.500 8.500l1 5-3 3-1 4M13.500 13.500l2.500 3 1 4M12.500 8.500l2.500 2.500 3 .8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.500 14.200A8 8 0 0 1 9.800 4.500a8 8 0 1 0 9.700 9.700z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.500 8A2.200 2.200 0 0 1 5.700 5.800h3.600c.6 0 1.100.2 1.500.6l1.400 1.500h6.100A2.200 2.200 0 0 1 20.500 10.100v6.900a2.200 2.200 0 0 1-2.200 2.200H5.700A2.200 2.200 0 0 1 3.500 17z" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linejoin="round"/></symbol>
+<symbol id="i-page" viewBox="0 0 24 24"><path d="M7.200 3.800h6.300L18 8.300v10.700a1.200 1.200 0 0 1-1.200 1.200H7.200A1.200 1.200 0 0 1 6 19V5a1.200 1.200 0 0 1 1.200-1.200zM13.300 4v4.500H18" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"/></symbol>
+<symbol id="i-lines" viewBox="0 0 24 24"><path d="M7.200 3.800h9.600A1.200 1.200 0 0 1 18 5v14a1.200 1.200 0 0 1-1.200 1.200H7.200A1.200 1.200 0 0 1 6 19V5a1.200 1.200 0 0 1 1.200-1.200zM9 8.500h6M9 12h6M9 15.500h3.500" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-rise" viewBox="0 0 24 24"><path d="M3.500 17.500h17M7.300 17.500a4.700 4.700 0 0 1 9.400 0M12 9.300V6.500M6 11.700l-1.700-1.700M18 11.700l1.700-1.700" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round"/></symbol>
+<symbol id="i-get" viewBox="0 0 16 16"><path d="M8 2.500v7.500M4.800 7l3.200 3.200L11.200 7M3 13.200h10" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-body" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.2" r="2.4"/><path d="M7.4 12.2c.5-1.9 2.2-2.8 4.6-2.8s4.1.9 4.6 2.8l1 4M6.4 16.2l1-4M9.5 12.4l.5 8.2M14.5 12.4l-.5 8.2"/></g></symbol>
+<symbol id="i-money" viewBox="0 0 24 24"><path d="m4 19.6 1.3-4.4h5.4l1.3 4.4zM12 19.6l1.3-4.4h5.4l1.3 4.4zM8 13.1l1.3-4.4h5.4l1.3 4.4zM12 3.4v2.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-goals" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4.3" transform="rotate(-28 12 12)"/><circle cx="19.6" cy="6.6" r="1.1" fill="currentColor"/></g></symbol>
+<symbol id="i-mark" viewBox="0 0 34 28"><path d="M1.500 7a4.300 4.300 0 0 1 4.300-4.300h6.600c1.100 0 2.200.4 3 1.200l1.700 1.600c.8.8 1.900 1.200 3 1.200h8.100A4.300 4.300 0 0 1 32.500 11v10.700a4.300 4.300 0 0 1-4.300 4.300H5.800a4.300 4.300 0 0 1-4.300-4.300z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 12.200v8.800l7.400-4.400z" fill="#ffb04a" stroke="#ffb04a" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
+<canvas id="sky" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Go to the text</a>
+
+<p class="strip" data-offer hidden><b>Launch price: <span data-set="amount">€20</span> less until <span data-set="day">10 January</span></b> <span>Ends in <b data-left></b></span></p>
+
+<header class="top" data-top><div class="bar">
+  <a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg><span><span data-set="brand">The Growth Folder</span></span></a>
+  <a class="gold small" data-buy href="buy/">Get the dashboard <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a>
+</div></header>
+
+<main id="main">
+
+<section class="hero" id="top" data-dawn=".075" data-spot=".74 .50">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <h1>Set your 2027 goals. <em>Watch them grow.</em></h1>
+      <p class="sub"><span data-set="product">Firstlight</span> is a 3D dashboard for your body, money and goals. Download it to your computer and make it yours with Claude.</p>
+      <p class="go"><a class="gold big" data-buy href="buy/">Get the dashboard <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a></p>
+      <ul class="sure"><li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>7-day money-back guarantee</li><li><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg>Instant access</li></ul>
+      <p class="hold">Your device asks for less movement, so this page holds still. <button type="button" data-move>Let it move</button></p>
+      <div class="deal" data-offer hidden><p class="deal-top"><span data-set="amount">€20</span> less until <span data-set="day">10 January</span></p><div class="clock" role="timer" aria-label="Time left at the launch price"><span><b data-d>0</b>days</span><span><b data-h>0</b>hours</span><span><b data-m>0</b>min</span><span><b data-s>0</b>sec</span></div><p>It ends at 23:59 CET. After that it’s <span data-set="amount">€20</span> more.</p></div>
+      <p class="more"><a href="#how">See how it works <svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></p>
+    </div>
+    <div class="hero-show" data-glow>
+      <canvas class="glow" aria-hidden="true"></canvas>
+      <div class="card stand" data-body data-page="body">
+        <canvas class="fog" aria-hidden="true"></canvas>
+        <div class="world who pic on" data-world="body"><picture><source media="(max-width: 560px)" srcset="assets/pictures/still-hero-phone.webp"><img class="still still-up" src="assets/pictures/still-hero.webp" alt=""></picture><canvas class="art turn" data-view="hero" tabindex="0" role="img" aria-label="A figure in 3D that changes with the year, from your weight now to your goal. Drag it to turn it."></canvas><p class="aimed" data-aimed aria-hidden="true"><span>Your goal<b data-aim>80 kg</b></span></p></div>
+        <div class="world gold-tower pic" data-world="money" hidden><img class="still" src="assets/pictures/still-tower.webp" alt="" loading="lazy"><canvas class="art turn" data-view="gold" tabindex="0" role="img" aria-label="Your savings as a tower of gold bars in 3D. Drag it to turn it."></canvas></div>
+        <div class="world stars pic" data-world="goals" hidden><picture><source media="(max-width: 560px)" srcset="assets/pictures/still-stars-phone.webp"><img class="still" src="assets/pictures/still-stars.webp" alt="" loading="lazy"></picture><canvas class="art turn" data-view="stars" tabindex="0" role="img" aria-label="Your goals as planets around you, in 3D. The closer to you, the further you are."></canvas><div class="tags" data-tags aria-hidden="true"></div></div>
+        <p class="kilos"><i data-date>1 January</i><b data-kg>104</b><button type="button" class="unit" data-kg-unit>kg</button><span class="unit" data-of hidden>of 4<span> goals</span></span><small data-to-goal>24 kg to <em>your goal</em></small></p>
+        <div class="seg sexes" role="group" aria-label="Figure"><button type="button" data-sex="1" aria-pressed="false">Woman</button><button type="button" data-sex=".5" aria-pressed="false">In between</button><button type="button" data-sex="0" aria-pressed="true">Man</button></div>
+        <div class="picks seg" role="group" aria-label="Make the figure look like you"><button type="button" class="mine" data-pick="sex">Make it yours</button><button type="button" data-pick="sex" aria-pressed="false">Figure</button><button type="button" data-pick="cm" aria-pressed="false">Height</button><button type="button" data-pick="kg" aria-pressed="false">Weight</button><button type="button" data-pick="goal" aria-pressed="false">Goal</button><button type="button" class="ready" data-pick="year">Done</button></div>
+        <div class="stand-low">
+          <label class="slide aim year"><span class="lead"><span>Drag through your 2027</span><i>Example</i></span><input type="range" data-in="year" min="0" max="364" step="1" value="0" aria-label="The day of your year"><span class="months" aria-hidden="true"><i>J</i><i>F</i><i>M</i><i>A</i><i>M</i><i>J</i><i>J</i><i>A</i><i>S</i><i>O</i><i>N</i><i>D</i></span></label>
+          <label class="slide cm"><span>Height <b data-out="cm">182 cm</b></span><input type="range" data-in="cm" min="145" max="205" step="1" value="182"></label>
+          <label class="slide kg"><span><span>Weight<i> now</i></span> <b data-out="kg">104 kg</b></span><input type="range" data-in="kg" min="62" max="150" step=".5" value="104"></label>
+          <label class="slide goal"><span>My goal <b data-out="goal">80 kg</b></span><input type="range" class="warm" data-in="goal" min="62" max="150" step=".5" value="80"></label>
+          <label class="slide sex"><span>Man <b>Woman</b></span><input type="range" data-in="sex" min="0" max="1" step=".05" value="0" aria-label="Figure, from man to woman"></label>
+        </div>
+        <div class="dock" role="group" aria-label="Three pages of the dashboard"><button type="button" data-go="body" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-body"/></svg>Body</button><button type="button" data-go="money" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-money"/></svg>Money</button><button type="button" data-go="goals" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-goals"/></svg>Goals</button></div>
+      </div>
+      <p class="tiny">An example to play with. Only you can see what you fill in.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec film" data-film hidden><div class="wrap"><div class="film-in" data-glow><canvas class="glow" aria-hidden="true"></canvas><div class="card"><video data-film-video controls playsinline preload="none"></video></div></div></div></section>
+
+<section class="sec" id="inside" data-dawn=".05" data-power=".34" data-spot=".60 .60">
+  <div class="wrap">
+    <div class="head in"><h2>Six pages for your whole year.</h2><p>These are pictures of the real dashboard, filled in with an example.</p></div>
+    <div class="inside" data-window>
+      <div class="tabs" role="tablist" aria-label="The six pages" aria-orientation="vertical"><button type="button" role="tab" id="tab-today" aria-controls="page-today" aria-selected="true" tabindex="0"><b>Today</b><span>Your whole day on one page. Tick off what you’ve done.</span></button><button type="button" role="tab" id="tab-body" aria-controls="page-body" aria-selected="false" tabindex="-1"><b>Body</b><span>Your figure in 3D, your weight and your training.</span></button><button type="button" role="tab" id="tab-capital" aria-controls="page-capital" aria-selected="false" tabindex="-1"><b>Capital</b><span>Your savings as a tower of gold.</span></button><button type="button" role="tab" id="tab-week" aria-controls="page-week" aria-selected="false" tabindex="-1"><b>Week</b><span>Your days, and the hours each goal gets.</span></button><button type="button" role="tab" id="tab-year" aria-controls="page-year" aria-selected="false" tabindex="-1"><b>2027</b><span>Your goals as planets, with you in the middle.</span></button><button type="button" role="tab" id="tab-mind" aria-controls="page-mind" aria-selected="false" tabindex="-1"><b>Mind</b><span>A timer to focus, and a few words about your day.</span></button></div>
+      <div class="screen in" data-tilt><div class="screen-in"><div role="tabpanel" id="page-today" aria-labelledby="tab-today" class="on"><img src="assets/pictures/page-today.webp" loading="lazy" decoding="async" width="1800" height="1125" alt="The page Today: a greeting, the 3D figure, the gold tower, rings for this week, a glass of water, sleep and the next steps"></div><div role="tabpanel" id="page-body" aria-labelledby="tab-body"><img src="assets/pictures/page-body.webp" loading="lazy" decoding="async" width="1800" height="1125" alt="The page Body: a full 3D figure with a slider from the first day to the goal, the weight and today’s exercises"></div><div role="tabpanel" id="page-capital" aria-labelledby="tab-capital"><img src="assets/pictures/page-capital.webp" loading="lazy" decoding="async" width="1800" height="1125" alt="The page Capital: a tower of gold bars, a line that goes up and a list of what came in and went out"></div><div role="tabpanel" id="page-week" aria-labelledby="tab-week"><img src="assets/pictures/page-week.webp" loading="lazy" decoding="async" width="1800" height="1125" alt="The page Week: an empty week to fill in yourself, and a glass for each goal that fills up with its hours"></div><div role="tabpanel" id="page-year" aria-labelledby="tab-year"><img src="assets/pictures/page-year.webp" loading="lazy" decoding="async" width="1800" height="1125" alt="The page 2027: a sun with a name, and six goals as planets around it"></div><div role="tabpanel" id="page-mind" aria-labelledby="tab-mind"><img src="assets/pictures/page-mind.webp" loading="lazy" decoding="async" width="1800" height="1125" alt="The page Mind: a big timer of 25 minutes, a tree of light and five weeks of days"></div></div></div>
+    </div>
+    <ul class="parts" data-parts tabindex="0" aria-label="The six pages, close up"><li><span class="part"><img src="assets/pictures/part-today.webp" loading="lazy" decoding="async" width="960" height="1200" alt="Close-up of the page Today: a greeting with the 3D figure, the savings as a tower of gold and the week in three rings"></span><h3>Today</h3><p>Your whole day on one page. Tick off what you’ve done.</p></li><li><span class="part"><img src="assets/pictures/part-body.webp" loading="lazy" decoding="async" width="960" height="1200" alt="Close-up of the page Body: the 3D figure with its goal weight, and the weight since January"></span><h3>Body</h3><p>Your figure in 3D, your weight and your training.</p></li><li><span class="part"><img src="assets/pictures/part-capital.webp" loading="lazy" decoding="async" width="960" height="1200" alt="Close-up of the page Capital: the tower of gold bars with €13,265, and a line that shows the way up"></span><h3>Capital</h3><p>Your savings as a tower of gold.</p></li><li><span class="part"><img src="assets/pictures/part-week.webp" loading="lazy" decoding="async" width="960" height="1200" alt="Close-up of the page Week: seven empty days to fill in yourself"></span><h3>Week</h3><p>Your days, and the hours each goal gets.</p></li><li><span class="part"><img src="assets/pictures/part-year.webp" loading="lazy" decoding="async" width="960" height="1200" alt="Close-up of the page 2027: a sun with a name, and six goals as planets around it"></span><h3>2027</h3><p>Your goals as planets, with you in the middle.</p></li><li><span class="part"><img src="assets/pictures/part-mind.webp" loading="lazy" decoding="async" width="960" height="1200" alt="Close-up of the page Mind: a big timer of 25 minutes, and a tree of light"></span><h3>Mind</h3><p>A timer to focus, and a few words about your day.</p></li></ul>
+  </div>
+</section>
+
+<section class="sec" id="try" data-dawn=".045" data-spot=".28 .70">
+  <div class="wrap">
+    <div class="head in"><h2>Try it before you buy it.</h2><p>These are real parts of the dashboard. Press the buttons and see what happens.</p></div>
+    <div class="bento" data-glow>
+      <canvas class="glow" aria-hidden="true"></canvas>
+      <article class="card toy toy-tower" data-key="tower">
+        <div class="pic"><img class="still" src="assets/pictures/still-tower.webp" loading="lazy" width="760" height="1240" alt=""><canvas class="art turn" data-view="tower" tabindex="0" role="img" aria-label="A tower of gold bars in 3D. Drag it to turn it."></canvas></div>
+        <div class="say"><h3>Save money, build your tower</h3><p>Your savings goal is a tower of 100 gold bars. In this example every bar is €50.</p></div>
+        <div class="act"><p class="count" aria-live="polite"><b data-saved>€3,100</b><span data-bars>62 of 100 bars</span></p><button type="button" class="tap" data-do="save"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span>Save €50</span></button></div>
+      </article>
+      <article class="card toy toy-planet" data-key="planet">
+        <div class="pic"><img class="still" src="assets/pictures/still-planet.webp" loading="lazy" width="700" height="640" alt=""><canvas class="art turn" data-view="planet" tabindex="0" role="img" aria-label="A goal as a planet in 3D, with a small moon for every step"></canvas></div>
+        <div class="say"><h3>Reach a goal, light up a planet</h3><p>Every goal is a planet. With each step you finish, it grows and more lights go on.</p></div>
+        <div class="act"><p class="count small" aria-live="polite"><b>Run a first 10K</b><span data-step>Next: Run 1 km</span></p><button type="button" class="tap" data-do="step"><svg class="i" aria-hidden="true"><use href="#i-tick"/></svg><span>Step done</span></button></div>
+      </article>
+      <article class="card toy toy-water" data-key="water">
+        <div class="pic"><img class="still" src="assets/pictures/still-water.webp" loading="lazy" width="420" height="640" alt=""><canvas class="art" data-view="water" role="img" aria-label="A glass of water in 3D that fills up"></canvas></div>
+        <div class="say"><h3>Drink water, fill the glass</h3><p>Eight glasses, and it’s full.</p></div>
+        <div class="act"><p class="count small" aria-live="polite"><b data-glasses>3 of 8</b><span data-glass-say>glasses today</span></p><button type="button" class="tap" data-do="drink"><svg class="i" aria-hidden="true"><use href="#i-drop"/></svg><span>Drink a glass</span></button></div>
+      </article>
+    </div>
+    <div class="ask in"><a class="gold big" data-buy href="buy/">Get the dashboard <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a><p class="ends" data-offer hidden><span data-set="amount">€20</span> less<span class="until"> until <span data-set="day">10 January</span></span>. Ends in <b data-left></b></p><ul class="sure"><li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>7-day money-back guarantee</li><li><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg>Instant access</li></ul></div>
+  </div>
+</section>
+
+<section class="sec" id="how" data-dawn=".10" data-spot=".74 .74">
+  <div class="wrap">
+    <div class="head in"><h2>This is how it works.</h2><p>No code. No app store. Three steps.</p></div>
+    <ol class="steps" data-glow data-run>
+      <canvas class="glow" aria-hidden="true"></canvas>
+      <li class="card in" data-key="open"><div class="mini open" aria-hidden="true"><span class="lap"><img src="assets/pictures/page-today.webp" loading="lazy" decoding="async" width="1800" height="1125" alt=""></span><span class="folder"><b><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg><span><span data-set="product">Firstlight</span></span></b><i class="on"><svg class="i" aria-hidden="true"><use href="#i-rise"/></svg><span>Open <span data-set="product">Firstlight</span></span></i><i><svg class="i" aria-hidden="true"><use href="#i-page"/></svg><span>Start here</span></i><i><svg class="i" aria-hidden="true"><use href="#i-lines"/></svg><span>my-year</span></i></span></div><p class="nr" aria-hidden="true">1</p><h3>Download it and open it</h3><p>Right after paying you get one small folder. Unzip it, <span class="one">double-click</span> “Open <span data-set="product">Firstlight</span>”, and it opens in your own browser.</p></li>
+      <li class="card in" data-key="want"><div class="mini say-it" role="group" aria-label="Try it: pick a few goals"><p class="tell"><small>You tell Claude</small><span data-tell data-own aria-live="polite">In 2027 I want to save money, run a race and sleep better. And make the blue a bit darker.</span></p><div class="want"><button type="button" class="soft" data-want aria-pressed="false">Save money</button><button type="button" class="soft" data-want aria-pressed="false">Get stronger</button><button type="button" class="soft" data-want aria-pressed="false">Run a race</button><button type="button" class="soft" data-want aria-pressed="false">Learn a language</button><button type="button" class="soft" data-want aria-pressed="false">Read more</button><button type="button" class="soft" data-want aria-pressed="false">Sleep better</button></div></div><p class="nr" aria-hidden="true">2</p><h3>Make it yours with Claude</h3><p>Say what you want in your own words: your goals, your savings, even other colours. Claude changes your dashboard for you.</p></li>
+      <li class="card in" data-key="tap"><div class="mini done" role="group" aria-label="Try it: tap what you have done"><button type="button" class="tile" data-habit aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-drop"/></svg><span>Drink water</span></button><button type="button" class="tile" data-habit aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg><span>Ten pages</span></button><button type="button" class="tile" data-habit aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-walk"/></svg><span>A walk</span></button></div><p class="nr" aria-hidden="true">3</p><h3>Tick off what you’ve done</h3><p>A workout, a glass of water, ten pages. You see it change right away.</p></li>
+    </ol>
+    <p class="with">For step 2 you need the Claude app on your computer, with a paid Claude plan. No Claude? Then you fill it in yourself, in a few short steps.</p>
+  </div>
+</section>
+
+<section class="sec sky" id="goal" data-dawn=".02" data-power=".06" data-spot=".5 .5">
+  <div class="wrap mid in">
+    <h2>What do you want from 2027?</h2><p>Type one goal, or tap a planet. Every step brings it closer to you.</p>
+    <form class="wish" data-wish><label class="hide" for="wish">Your goal for 2027</label><input id="wish" type="text" maxlength="60" autocomplete="off" enterkeyhint="go" placeholder="Run a marathon"><button type="submit" class="tap"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span>Add it</span></button><p class="full" data-full role="status"></p></form>
+  </div>
+  <div class="space" data-space>
+    <picture><source media="(max-width: 960px)" srcset="assets/pictures/still-space-phone.webp"><img class="still" src="assets/pictures/still-space.webp" loading="lazy" width="1440" height="734" alt=""></picture><canvas class="art turn" data-view="space" tabindex="0" role="img" aria-label="A sun with your goals as planets around it. Drag it to turn it."></canvas>
+    <div class="names" data-names><button type="button" data-planet="race" style="--x:43.1%;--y:36.8%;--px:41.7%;--py:32%">Run a race</button><button type="button" data-planet="language" style="--x:25.7%;--y:33%;--px:18.7%;--py:55.5%">Learn a language</button><button type="button" data-planet="books" style="--x:66.8%;--y:38.6%;--px:73.9%;--py:34.9%">Read 24 books</button><button type="button" data-planet="trip" style="--x:67.7%;--y:89.8%;--px:68.4%;--py:87.6%">Take the big trip</button><button type="button" data-planet="sleep" style="--x:71.8%;--y:65.1%;--px:76.7%;--py:65.3%">Sleep better</button><button type="button" data-planet="save" style="--x:25.4%;--y:76.1%;--px:22.1%;--py:76.2%">Save €5,000</button><p class="you" style="--x:50%;--y:48.6%;--px:50%;--py:49.9%">You</p></div>
+    <div class="card path" data-path hidden><p class="path-top"><b data-path-name>Run a race</b><span data-path-say>Tap each step when it’s done.</span></p><ol data-path-steps></ol><button type="button" class="link" data-back>See all goals</button></div>
+  </div>
+  <p class="tiny">This is only to try. Nobody else sees what you type.</p>
+</section>
+
+<section class="sec" id="who" data-dawn=".15" data-spot=".5 .66">
+  <div class="wrap mid in"><h2>Every goal. Every body.</h2><p>Run a first 10K, buy a home or just sleep better. It works with your body and your goal.</p></div>
+  <div class="line-up" data-line-up><div class="line-up-in"><picture><source media="(max-width: 960px)" srcset="assets/pictures/still-people-phone.webp"><img class="still" src="assets/pictures/still-people.webp" loading="lazy" width="1440" height="560" alt=""></picture><canvas class="art" data-view="people" role="img" aria-label="Five people in 3D, tall and short, light and heavy, next to each other"></canvas>
+    <ul class="who-names"><li><button type="button" data-person="0">Run a first 10K</button></li><li><button type="button" data-person="1" class="on">Buy a home</button></li><li><button type="button" data-person="2">Feel strong</button></li><li><button type="button" data-person="3">Speak Spanish</button></li><li><button type="button" data-person="4">Sleep better</button></li></ul></div></div>
+  <div class="wrap"><p class="tiny">Kilos or pounds, centimetres or feet, and 42 currencies.</p><div class="ask in"><a class="gold big" data-buy href="buy/">Get the dashboard <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a><p class="ends" data-offer hidden><span data-set="amount">€20</span> less<span class="until"> until <span data-set="day">10 January</span></span>. Ends in <b data-left></b></p><ul class="sure"><li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>7-day money-back guarantee</li><li><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg>Instant access</li></ul></div></div>
+</section>
+
+<section class="sec" id="more" data-dawn=".04" data-power=".34" data-spot=".72 .62">
+  <div class="wrap">
+    <div class="grow">
+      <div class="grow-text in"><h2>For the days you don’t feel like it.</h2><p>Then one line about your day is enough. Your tree of light gets a gold leaf. Set the timer, work on one thing until it rings, and it gets a blue one.</p><p class="count"><b data-leaves>214</b><span>leaves on this tree</span></p></div>
+      <div class="pic tree"><img class="still" src="assets/pictures/still-tree.webp" loading="lazy" width="1240" height="1240" alt=""><canvas class="art turn" data-view="tree" tabindex="0" role="img" aria-label="A tree made of threads of light, with gold and blue leaves. Drag it to turn it."></canvas></div>
+    </div>
+    <div class="four" data-glow>
+      <canvas class="glow" aria-hidden="true"></canvas>
+      <article class="card in" data-key="train"><div class="pic"><img class="still" src="assets/pictures/still-train.webp" loading="lazy" width="560" height="560" alt=""><canvas class="art turn" data-view="train" tabindex="0" role="img" aria-label="The figure doing an exercise, with the muscles that work lit up"></canvas><p class="ex" data-ex><b>Squat</b><span><i>Front thighs</i><i>Glutes</i></span></p><button type="button" class="soft" data-exercise aria-label="Next exercise">Next<svg class="i" aria-hidden="true"><use href="#i-right"/></svg></button></div><h3>See what you train</h3><p>The figure shows you the exercise and lights up the muscles that work.</p></article>
+      <article class="card in" data-key="hours"><div class="pic"><img class="still" src="assets/pictures/still-hours.webp" loading="lazy" width="560" height="560" alt=""><canvas class="art turn" data-view="hours" tabindex="0" role="img" aria-label="Columns of light, one for every goal, filled with the hours it gets this week"></canvas></div><h3>See where your hours go</h3><p>Plan your week, drag things around, and see how many hours each goal gets.</p></article>
+      <article class="card in" data-key="habits"><div class="pic days" role="group" aria-label="Try it: tap today"><div class="row"><span>Ten pages</span><p><i></i><i></i><i></i><i></i><i></i><i></i><button type="button" data-today="6" aria-pressed="false" aria-label="Ten pages, today"></button></p><b data-row>6 days in a row</b></div><div class="row"><span>A walk</span><p><i></i><i class="no"></i><i></i><i></i><i></i><i></i><button type="button" data-today="4" aria-pressed="false" aria-label="A walk, today"></button></p><b data-row>4 days in a row</b></div><div class="row"><span>No phone in bed</span><p><i></i><i></i><i></i><i></i><i></i><i></i><button type="button" data-today="6" aria-pressed="false" aria-label="No phone in bed, today"></button></p><b data-row>6 days in a row</b></div></div><h3>Keep small habits</h3><p>Tick off what you did today. The tile turns gold, and your days in a row add up.</p></article>
+      <article class="card in" data-key="sun"><div class="pic sunny"><img class="still" src="assets/pictures/still-sun.webp" loading="lazy" width="560" height="560" alt=""><canvas class="art" data-view="sun" role="img" aria-label="A sunrise"></canvas><p class="serif">You said you would, and you did.</p></div><h3>Enjoy it when you get there</h3><p>Reach a goal, and your whole screen becomes a sunrise.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec box" id="get" data-dawn=".16" data-spot=".5 .5">
+  <div class="dawn" aria-hidden="true"><img class="still" src="assets/pictures/still-dawn.webp" loading="lazy" width="1440" height="900" alt=""><canvas class="art" data-view="dawn"></canvas></div>
+  <div class="wrap box-in">
+    <div class="box-text in"><h2>Your 2027 can start today.</h2><p>Download it, make it yours, and take your first step.</p>
+      <div class="both" aria-hidden="true"><img class="on-side l" src="assets/pictures/page-capital.webp" loading="lazy" width="1800" height="1125" alt=""><img class="on-side r" src="assets/pictures/page-year.webp" loading="lazy" width="1800" height="1125" alt=""><img class="on-lap" src="assets/pictures/page-body.webp" loading="lazy" width="1800" height="1125" alt=""><span class="folder"><b><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg><span><span data-set="product">Firstlight</span></span></b><i class="on"><svg class="i" aria-hidden="true"><use href="#i-rise"/></svg><span>Open <span data-set="product">Firstlight</span></span></i><i><svg class="i" aria-hidden="true"><use href="#i-page"/></svg><span>Start here</span></i><i><svg class="i" aria-hidden="true"><use href="#i-lines"/></svg><span>my-year</span></i></span></div>
+      <div class="tried" data-tried hidden><p><b>You’ve already started.</b> This is what you did on this page:</p><ul data-tried-list></ul><p>This was only to try. In the dashboard, what you do stays and keeps growing.</p></div>
+    </div>
+    <div class="card buy in">
+      <h3><span data-set="product">Firstlight</span></h3><p>Yours for 2027 and the years after.</p>
+      <ul class="ticks"><li><svg class="i" aria-hidden="true"><use href="#i-tick"/></svg>Your body in 3D, now and at your goal</li><li><svg class="i" aria-hidden="true"><use href="#i-tick"/></svg>A tower of gold for your savings</li><li><svg class="i" aria-hidden="true"><use href="#i-tick"/></svg>Your goals as planets around you</li><li><svg class="i" aria-hidden="true"><use href="#i-tick"/></svg>Your week, your training and your habits</li><li><svg class="i" aria-hidden="true"><use href="#i-tick"/></svg>A focus timer and a tree of light</li><li><svg class="i" aria-hidden="true"><use href="#i-tick"/></svg>Yours to change with Claude, just by asking</li></ul>
+      <div class="deal" data-offer hidden><p class="deal-top">Launch price: <span class="one"><span data-set="amount">€20</span> less until <span data-set="day">10 January</span></span></p><div class="clock" role="timer" aria-label="Time left at the launch price"><span><b data-d>0</b>days</span><span><b data-h>0</b>hours</span><span><b data-m>0</b>min</span><span><b data-s>0</b>sec</span></div></div>
+      <a class="gold big two" data-buy href="buy/"><span>Get the dashboard <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></span><small>Pay once, no subscription</small></a>
+      <p class="before">You see the price before you pay.</p>
+      <ul class="sure"><li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>7-day money-back guarantee</li><li><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg>Instant access</li></ul>
+      <p class="need">What you need: a computer with an <span class="one">up-to-date</span> browser, like Chrome or Safari.</p>
+      <p class="need more-need">To change it with Claude, you also need the Claude app and a paid Claude plan (not included). No Claude? You fill it in yourself.</p>
+    </div>
+    <p class="tiny">The dashboard shows what you fill in. It gives no medical, financial or training advice, and nobody can promise you a result. <span data-set="product">Firstlight</span> is an independent product. It isn’t made by Anthropic, the company behind Claude.</p>
+  </div>
+</section>
+
+<section class="sec" id="guarantee" data-dawn=".09" data-spot=".30 .62">
+  <div class="wrap promise">
+    <div class="ring" data-ring aria-hidden="true"><svg viewBox="0 0 240 240"><circle cx="120" cy="120" r="104" pathLength="700" transform="rotate(-86.00 120 120)" style="--n:0"/><circle cx="120" cy="120" r="104" pathLength="700" transform="rotate(-34.57 120 120)" style="--n:1"/><circle cx="120" cy="120" r="104" pathLength="700" transform="rotate(16.86 120 120)" style="--n:2"/><circle cx="120" cy="120" r="104" pathLength="700" transform="rotate(68.29 120 120)" style="--n:3"/><circle cx="120" cy="120" r="104" pathLength="700" transform="rotate(119.71 120 120)" style="--n:4"/><circle cx="120" cy="120" r="104" pathLength="700" transform="rotate(171.14 120 120)" style="--n:5"/><circle cx="120" cy="120" r="104" pathLength="700" transform="rotate(222.57 120 120)" style="--n:6"/></svg><p><b>7</b>days</p></div>
+    <div class="in"><h2>Not for you? Get your money back.</h2><p>Use it for a week. If you don’t like it, email us within 7 days of buying and we’ll refund every cent.</p><p class="tiny left">One refund per customer. After a refund you can no longer use the dashboard.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="questions" data-dawn=".03" data-power=".28" data-spot=".78 .66">
+  <div class="wrap ask-us">
+    <div class="in"><h2>Good to know before you buy.</h2><p>Can’t find your question? Email us at <a data-set="email" href="mailto:thegrowthfolder@metricgrowth.io">thegrowthfolder@metricgrowth.io</a>.</p></div>
+    <div class="faq">
+      <details><summary>What do I get?<i aria-hidden="true"></i></summary><p>One small folder that you download. In it are the dashboard, a guide of one page, and two small files for Claude. The dashboard has six pages: Today, Body, Capital for your savings, Week, 2027 for your goals, and Mind. The 3D in it changes with what you do.</p></details>
+      <details><summary>How do I make it mine with Claude?<i aria-hidden="true"></i></summary><p>Claude is an AI app that you talk to by typing. Open it on your computer, click Code, choose Local and pick the folder. Then say what you want. For example: “My name is Lisa, I want to save 5,000 euros and run 10K, and make the blue a bit darker.” Go back to your dashboard and it’s there. Not what you <span class="one">meant? Press Undo.</span></p></details>
+      <details><summary>What can Claude change?<i aria-hidden="true"></i></summary><p>Your name, your height and weight, your goals, your savings, your habits, your training days, your week and your to-dos. The colours too: choose another blue and another orange, and the 3D changes with them. What you’ve already ticked off stays. The six pages themselves stay as they are, and they’re in English.</p></details>
+      <details><summary>Do I need Claude?<i aria-hidden="true"></i></summary><p>No. You can fill in everything yourself. You press Begin and go through a few short steps. If you want to do it with Claude, you need the Claude app on your computer and a paid Claude plan. Pro is enough. You pay for that plan separately, because Claude is made by another company.</p></details>
+      <details><summary>Does it work on my phone?<i aria-hidden="true"></i></summary><p>It’s made for a computer. You can buy it on your phone, and you get the link by email too. Open that email on your computer and download it there.</p></details>
+      <details><summary>Does it work on Windows?<i aria-hidden="true"></i></summary><p>It’s made for Mac and Windows, but so far we’ve only tested it on a Mac. If it doesn’t work on your PC, email us within 7 days and you get your money back.</p></details>
+      <details><summary>Do I need an account or a subscription?<i aria-hidden="true"></i></summary><p>Not for the dashboard. You pay once, and there’s no account and no password. Only Claude asks for a paid plan, if you want to use it.</p></details>
+      <details><summary>Who can see what I fill in?<i aria-hidden="true"></i></summary><p>Only you. It stays on your own computer, in the folder and in your browser. Nothing is sent to us, so we can’t see your weight, your savings or your goals. What you tell Claude goes to Claude, like in any other chat. There’s no lock on the dashboard, so on a computer you share, others could open it too.</p></details>
+      <details><summary>Can I use it on two computers?<i aria-hidden="true"></i></summary><p>Yes, with one extra step. What you fill in is saved on one computer. To carry on somewhere else, you save it as a file and open that file on your other computer. Keep that file as a copy too, and always use the same browser. If you clear the data of your browser, what you filled in there is gone.</p></details>
+      <details><summary>Does it connect to my bank or my watch?<i aria-hidden="true"></i></summary><p>No. You fill in everything yourself, and most things take one click. So you never have to share a login or a bank account.</p></details>
+      <details><summary>Do I have to fill in my weight or my savings?<i aria-hidden="true"></i></summary><p>No. You can leave out both. The dashboard then works for your goals, your week and your habits.</p></details>
+      <details><summary>Is the 3D figure really me?<i aria-hidden="true"></i></summary><p>It’s a drawing that takes on your height, your weight and your build. It’s based on averages, so it comes close, but it isn’t a scan. The change towards your goal is drawn a little bigger than in real life, so you can see it. It’s there to show your progress, not to judge your body.</p></details>
+      <details><summary>Will I reach my goals with it?<i aria-hidden="true"></i></summary><p>Nobody can promise that. The dashboard shows you where you are and makes every step visible. The steps are still yours.</p></details>
+      <details><summary>Can I start later in the year?<i aria-hidden="true"></i></summary><p>Yes, on any day. You choose the date for each goal yourself. And when 2027 is over, the dashboard keeps working.</p></details>
+      <details><summary>Can I get my money back?<i aria-hidden="true"></i></summary><p>Yes. Email us within 7 days of buying, also if you just don’t like it. In the EU and the UK you can cancel within 14 days. <a href="info/#refunds">Read more about refunds</a></p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="all" data-dawn=".07" data-spot=".40 .74">
+  <div class="wrap">
+    <div class="head in"><h2>Still scrolling? Here’s everything you’ll get.</h2><p>All of this is yours, <span class="one">from the first day.</span></p></div>
+    <ul class="all"><li class="in"><img src="assets/pictures/all-body.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>Your body in 3D</h3><p>Fill in your height, weight and build. See yourself now, and at your goal.</p></li><li class="in"><img src="assets/pictures/all-gold.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>A tower of gold</h3><p>100 gold bars for your savings goal. Each time you save, it gets taller.</p></li><li class="in"><img src="assets/pictures/all-goals.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>Goals as planets</h3><p>All your goals, turning around you. Every step brings one closer and makes it brighter.</p></li><li class="in"><img src="assets/pictures/all-train.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>29 exercises</h3><p>See each movement in 3D, with the muscles that work lit up.</p></li><li class="in"><img src="assets/pictures/all-week.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>Your week</h3><p>Plan your days, and see how many hours each goal gets.</p></li><li class="in"><img src="assets/pictures/all-focus.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>A focus timer</h3><p>Pick a goal, start the timer and do only that. When it rings, your tree gets a blue leaf.</p></li><li class="in"><img src="assets/pictures/all-water.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>Water, sleep and habits</h3><p>One click each. The glass fills up, and the tile turns gold.</p></li><li class="in"><img src="assets/pictures/all-claude.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>Yours with Claude</h3><p>Say what you want: another goal, another colour. Claude changes it for you.</p></li><li class="in"><img src="assets/pictures/all-folder.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>One small folder</h3><p>Double-click, and your dashboard opens. It works without internet too.</p></li><li class="in"><img src="assets/pictures/all-guide.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>A guide of one page</h3><p>From the download to your own dashboard, in plain steps.</p></li><li class="in"><img src="assets/pictures/all-yours.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>Only yours</h3><p>No account and no subscription. What you fill in stays on your own computer.</p></li><li class="in"><img src="assets/pictures/all-back.webp" loading="lazy" decoding="async" width="72" height="72" alt=""><h3>7-day money-back guarantee</h3><p>Not for you? Email us within 7 days and you get every cent back.</p></li></ul>
+    <div class="ask in"><a class="gold big" data-buy href="buy/">Get the dashboard <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a><p class="ends" data-offer hidden><span data-set="amount">€20</span> less<span class="until"> until <span data-set="day">10 January</span></span>. Ends in <b data-left></b></p><ul class="sure"><li><svg class="i" aria-hidden="true"><use href="#i-shield"/></svg>7-day money-back guarantee</li><li><svg class="i" aria-hidden="true"><use href="#i-bolt"/></svg>Instant access</li></ul></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" data-dawn=".20" data-spot=".5 .9">
+  <div class="wrap">
+    <div class="foot-top"><div><a class="brand" href="#top"><svg class="mark" aria-hidden="true"><use href="#i-mark"/></svg><span><span data-set="brand">The Growth Folder</span></span></a><p>Digital tools you buy once and keep.</p></div>
+      <nav aria-label="More information"><h2>More information</h2><ul><li><a href="info/#using">Using the dashboard</a></li><li><a href="info/#refunds">Refunds</a></li><li><a href="info/#contact">Questions</a></li><li><a href="info/#company">Company details</a></li><li><a href="info/#terms">Terms</a></li><li><a href="info/#privacy">Privacy</a></li></ul></nav>
+      <p class="quiet"><button type="button" class="link" data-calm aria-pressed="false">Stop the animations</button><a href="#top">Back to the top <svg class="i" aria-hidden="true"><use href="#i-up"/></svg></a></p></div>
+    <p class="giant" aria-hidden="true"><span data-set="brand">The Growth Folder</span></p>
+  </div>
+</footer>
+
+<div class="foot-bar" data-foot-bar><p><b><span data-set="product">Firstlight</span></b><span data-offer hidden><i>Launch price: </i><span data-set="amount">€20</span> less</span></p><a class="gold" data-buy href="buy/">Get the dashboard</a></div>
+
+<dialog class="won" data-won aria-labelledby="won"><canvas class="art" data-view="won" aria-hidden="true"></canvas><div class="won-in"><p>Goal reached</p><h2 id="won" data-won-goal>Run a race</h2><p>You said you would, and you did.</p><p class="won-go"><a class="gold big" data-buy href="buy/">Get the dashboard <svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a><button type="button" class="soft" data-won-close>Look at the rest</button></p><p class="won-say">In the dashboard you get a sunrise like this for every goal you reach.</p></div></dialog>
+
+<script src="assets/page.js" defer></script>
+</body>
+</html>
